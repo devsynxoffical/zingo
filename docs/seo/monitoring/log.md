@@ -515,3 +515,42 @@ Every 12 hours a scheduled run pulls Search Console data, compares it with the p
   - the cost guide
   - `/listing-coordinator-virtual-assistant`
   - `/real-estate-transaction-coordinator-services`
+
+## 2026-11-29 12:40 UTC: 12-hour run #23
+- **Deployment:** live (run 37, `c9cfc91`); no new deploy.
+- **Search Console:**
+  - **Nov 28: 254 impressions (record so far, more than double Nov 27's 120)**, 0 clicks, position 15.6. Still incomplete.
+  - **The state rules pages brought about 200 of the 254 impressions**, all on their first day indexed:
+
+    | Page | Impressions | Position |
+    |---|---|---|
+    | Georgia | 24 | 4.4 |
+    | North Carolina | 16 | 5.2 |
+    | Colorado | 22 | 6.0 |
+    | Arizona | 3 | 6.0 |
+    | New York | 8 | 8.8 |
+    | Texas | 33 | 9.8 |
+    | Hub | 19 | 12.3 |
+    | Florida | 34 | 15.1 |
+    | California | 24 | 18.9 |
+
+  - Most of these queries are anonymized in GSC.
+  - The redirected Florida URLs still collect 41 impressions while Google consolidates them.
+  - **The new guides are ranking:**
+    - PM VA cost guide:
+      - "how much does a virtual assistant for a property management company cost?" at 7
+      - "offshore real estate virtual assistant cost" at 14
+      - "property management virtual assistant cost" at 21 (49 when the general guide ranked)
+    - TC fees guide: 17 impressions across about 10 fee queries; "who pays the transaction coordinator fee" at 26.
+- **Indexing:**
+  - All 8 state rules pages are indexed (the 5 not inspected before were confirmed today, crawled 27 Nov).
+  - **Listing coordinator: unknown → discovered**, found from the property management page.
+  - TC services flipped to unknown again.
+- **Change:** none.
+  - The state pages have one day of data and mostly hidden queries. Rewriting their titles for click-through rate now would be guesswork.
+  - The cost guide still has 3 uncrawled edits.
+- **Next:** after 7 days of data (around 4 Dec), review state-page CTR at positions 4 to 10. If it is still 0, test titles that name the question, for example "Can an Unlicensed Assistant Make Calls in Georgia?".
+- **Owner:** request indexing in GSC for:
+  - `/listing-coordinator-virtual-assistant` (now discovered)
+  - `/real-estate-transaction-coordinator-services`
+  - the cost guide

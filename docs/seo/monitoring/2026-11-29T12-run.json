@@ -1,0 +1,42 @@
+{
+  "run": "2026-11-29T12:40Z #23",
+  "deploy": {"run": 37, "sha": "c9cfc91", "status": "success"},
+  "gsc_daily": {"2026-11-23": [92,4], "2026-11-24": [62,0], "2026-11-25": [81,0], "2026-11-26": [75,1], "2026-11-27": [120,0], "2026-11-28": [254,0,"incomplete, avg position 15.6"]},
+  "gsc_daily_format": "[impressions, clicks]",
+  "pages_nov28": {
+    "/real-estate-assistant-rules/florida": [34, 15.1],
+    "/blog/unlicensed-real-estate-assistant-florida (301)": [34, 19.9],
+    "/real-estate-assistant-rules/texas": [33, 9.8],
+    "/real-estate-assistant-rules/california": [24, 18.9],
+    "/real-estate-assistant-rules/georgia": [24, 4.4],
+    "/real-estate-assistant-rules/colorado": [22, 6.0],
+    "/real-estate-assistant-rules": [19, 12.3],
+    "/blog/transaction-coordinator-fees": [17, 46.5],
+    "/real-estate-assistant-rules/north-carolina": [16, 5.2],
+    "/blog/property-management-virtual-assistant-cost": [9, 23.6],
+    "/real-estate-assistant-rules/new-york": [8, 8.8],
+    "/blog/florida-real-estate-cold-calling-laws (301)": [7, 17.1],
+    "/real-estate-assistant-rules/arizona": [3, 6.0]
+  },
+  "pages_format": "[impressions, position]",
+  "rules_pages_share": "about 200 of 254 impressions; most queries anonymized in GSC",
+  "notable_queries_nov28_29": [
+    ["how much does a virtual assistant for a property management company cost?", "PM VA cost guide", 1, 7],
+    ["offshore real estate virtual assistant cost", "PM VA cost guide", 1, 14],
+    ["property management virtual assistant cost", "PM VA cost guide", 1, 21, "was 49 on the general cost guide"],
+    ["who pays the transaction coordinator fee", "TC fees guide", 3, 26],
+    ["transaction coordinator sop template", "TC checklist tool", 2, 36.5]
+  ],
+  "query_row_format": "[query, page, impressions, position]",
+  "inspection": {
+    "/real-estate-assistant-rules/georgia": "indexed, crawled 2026-11-27",
+    "/real-estate-assistant-rules/north-carolina": "indexed, crawled 2026-11-27",
+    "/real-estate-assistant-rules/colorado": "indexed, crawled 2026-11-27",
+    "/real-estate-assistant-rules/arizona": "indexed, crawled 2026-11-27",
+    "/real-estate-assistant-rules/california": "indexed, crawled 2026-11-27",
+    "/listing-coordinator-virtual-assistant": "DISCOVERED (was unknown), referrer /virtual-property-management-services",
+    "/real-estate-transaction-coordinator-services": "unknown (state flips)",
+    "/blog/real-estate-virtual-assistant-cost": "indexed, last crawled 2026-11-18"
+  },
+  "change": "none"
+}
