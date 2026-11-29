@@ -122,6 +122,8 @@
     </div>
 </section>
 
+@include('partials.at-a-glance', ['glance' => 'tc'])
+
 <!-- ===================== ABOUT / OVERVIEW ===================== -->
 <section class="sp-section">
     <div class="container">

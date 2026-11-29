@@ -5,6 +5,8 @@
             'Zingo Assist is headquartered in St. Petersburg, Florida, and supports agents, teams, investors and property managers across Tampa Bay, from Pinellas and Hillsborough to Pasco, Manatee and Sarasota counties.',
             'Get a trained real estate virtual assistant who understands Florida transactions, Stellar MLS listings and Florida calling rules. Start with a free 2-day trial.',
         ],
+        'glance' => 'tampa',
+        'updated' => 'November 2026',
         'answer' => 'Zingo Assist provides remote <strong>real estate virtual assistants to agents, teams, investors and property managers in Tampa, St. Petersburg, Clearwater and the wider Tampa Bay area</strong>. Our St. Petersburg-based team handles CRM and lead follow-up, listing coordination for Stellar MLS, Florida transaction paperwork, compliant cold calling and property management support, with a free 2-day trial.',
         'overview' => [
             'image' => 'assets/images/services/Real estate solution.jpg',

@@ -10,6 +10,7 @@
         'hero_points' => ['Free 2-day trial', 'MLS-ready listing packets', 'Weekly seller reports'],
         'cta' => 'Get a Listing Coordinator',
         'form_title' => 'Get a listing coordinator',
+        'glance' => 'listing',
         'answer' => 'A <strong>listing coordinator</strong> manages the tasks that get a property on the market and keep it there: collecting seller documents and disclosures, preparing MLS input, scheduling photos and signage, writing listing descriptions for agent approval, tracking showings and feedback, and sending sellers regular updates. A <strong>virtual listing coordinator</strong> does this remotely under the listing agent&#39;s supervision, and hands the file to a transaction coordinator once an offer is accepted.',
         'overview' => [
             'image' => 'assets/images/services/crmm.jpg',

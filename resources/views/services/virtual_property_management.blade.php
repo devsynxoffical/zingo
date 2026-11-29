@@ -86,6 +86,7 @@
             <h1 class="sp-hero-title" data-aos="fade-up" data-aos-duration="700">
                 Property Management Virtual Assistants <span class="sp-hero-title-highlight">for US Landlords and PM Companies</span>
             </h1>
+            <p class="sp-hero-updated" data-aos="fade-up">Updated: November 2026</p>
 
             <p class="sp-hero-desc" data-aos="fade-up" data-aos-delay="150" data-aos-duration="700">
                 Trained virtual assistants for landlords, property managers and PM companies. They answer tenant and applicant calls, open and chase maintenance tickets, send rent reminders, keep AppFolio or Buildium up to date and prepare owner reports, so you can manage more doors without hiring in-house.
@@ -105,6 +106,17 @@
         </div>
     </div>
 </section>
+
+<section class="sp-section" style="padding-bottom: 0;">
+    <div class="container">
+        <div class="sp-answer" data-aos="fade-up">
+            <span class="sp-answer-label">Quick answer</span>
+            <p>A <strong>property management virtual assistant</strong> is a remote assistant who answers tenant calls and emails, logs work orders and dispatches vendors, sends rent reminders, handles leasing inquiries and books showings, and keeps your property management software up to date. In-person showings and inspections stay with you or your leasing agent. Zingo Assist provides trained property management VAs to US landlords and property managers, with a free 2-day trial.</p>
+        </div>
+    </div>
+</section>
+
+@include('partials.at-a-glance', ['glance' => 'pm'])
 
 <!-- ===================== ABOUT / OVERVIEW ===================== -->
 <section class="sp-section">

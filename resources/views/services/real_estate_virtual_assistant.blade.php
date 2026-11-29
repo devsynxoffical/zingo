@@ -5,6 +5,8 @@
             'Hire a trained real estate virtual assistant who already knows the work: CRM updates, listing coordination, lead follow-up, ISA calling, transaction paperwork and social media. Zingo Assist gives agents, teams, brokers and investors dedicated remote support so you can spend your time on appointments and closings.',
             'Start with a free 2-day trial and scale from part-time help to a full-time assistant as your business grows.',
         ],
+        'glance' => 'hub',
+        'updated' => 'November 2026',
         'answer' => 'A <strong>real estate virtual assistant</strong> is a remote professional who handles the administrative, marketing and lead-management work behind a real estate business, such as CRM updates, lead follow-up calls, listing input, showing scheduling, transaction paperwork and social media, so the licensed agent can focus on clients, appointments and negotiations. Zingo Assist provides trained real estate VAs to US agents, teams, brokers, investors and property managers, with a free 2-day trial.',
         'overview' => [
             'image' => 'assets/images/services/arooba.png',
@@ -148,6 +150,7 @@
             'title' => 'Explore More Real Estate Services',
             'items' => [
                 ['VA Tasks Checklist (PDF)', route('blog.re_va_tasks_checklist')],
+                ['VA SOP Template (8 Examples)', route('blog.re_va_sop')],
                 ['Real Estate ISA Services', route('service.real_estate_isa')],
                 ['Listing Coordinator', route('service.listing_coordinator')],
                 ['Expired & FSBO Calling', route('service.expired_fsbo_calling')],

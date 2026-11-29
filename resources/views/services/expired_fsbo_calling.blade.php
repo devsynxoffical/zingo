@@ -10,6 +10,8 @@
         'cta' => 'Book More Listing Appointments',
         'form_title' => 'Start calling expireds this week',
         'form_button' => 'Get My Free Trial',
+        'glance' => 'expired',
+        'updated' => 'November 2026',
         'answer' => '<strong>Expired and FSBO cold calling</strong> is outbound prospecting to homeowners whose listing expired or was withdrawn, or who are trying to sell without an agent. A caller checks motivation and timeline, handles common objections with an approved script, and books a listing appointment for the agent. Zingo Assist provides trained callers who work your lists inside your dialer and CRM, follow Do Not Call and calling-hour rules, and start with a free 2-day trial.',
         'overview' => [
             'image' => 'assets/images/services/cold_calling.jpg',

@@ -240,6 +240,11 @@ class WebController extends Controller
         return view('blog.tc_fees');
     }
 
+    public function re_va_sop()
+    {
+        return view('blog.re_va_sop');
+    }
+
 
 
     private function assistantRules(): array
@@ -343,6 +348,7 @@ class WebController extends Controller
             'blog.re_va_cost' => ['blog.re_va_cost', '0.7', 'monthly'],
             'blog.pm_va_cost' => ['blog.pm_va_cost', '0.7', 'monthly'],
             'blog.tc_fees' => ['blog.tc_fees', '0.7', 'monthly'],
+            'blog.re_va_sop' => ['blog.re_va_sop', '0.7', 'monthly'],
             'blog.tc_checklist' => ['blog.tc_checklist', '0.7', 'monthly'],
             'blog.speed_to_lead' => ['blog.speed_to_lead', '0.7', 'monthly'],
             'blog.isa_scripts_expired_fsbo' => ['blog.isa_scripts_expired_fsbo', '0.7', 'monthly'],

@@ -104,6 +104,17 @@
     </div>
 </section>
 
+<section class="sp-section" style="padding-bottom: 0;">
+    <div class="container">
+        <div class="sp-answer" data-aos="fade-up">
+            <span class="sp-answer-label">Quick answer</span>
+            <p><strong>Real estate cold calling services</strong> provide trained callers who prospect homeowners for an agent or broker, such as expired listings, FSBO sellers and circle prospecting, check interest and timeline with an approved script, and book listing or buyer appointments on the agent&#39;s calendar. Zingo Assist callers work inside your dialer and CRM, call only lists scrubbed against Do Not Call registries, and start with a free 2-day trial.</p>
+        </div>
+    </div>
+</section>
+
+@include('partials.at-a-glance', ['glance' => 'cold'])
+
 <!-- ===================== ABOUT / OVERVIEW ===================== -->
 <section class="sp-section">
     <div class="container">

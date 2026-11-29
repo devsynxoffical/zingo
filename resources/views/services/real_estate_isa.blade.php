@@ -7,6 +7,7 @@
             'Outsourced real estate inside sales agents (ISAs) who call your new leads fast, qualify buyers and sellers, nurture your database and book appointments straight into your calendar, so your agents spend their time in front of clients instead of on the phone.',
             'Zingo Assist ISAs work your CRM, your scripts and your lead sources. Start with a free 2-day trial.',
         ],
+        'glance' => 'isa',
         'answer' => 'A <strong>real estate ISA (inside sales agent)</strong> is a phone-based specialist who converts leads into appointments for agents. The ISA calls new online leads quickly, qualifies their timeline, motivation and financing, follows up with older leads on a schedule, and books qualified buyers and sellers with an agent. An <strong>outsourced ISA service</strong> provides a trained remote ISA so a team does not need to recruit, train and manage one in-house.',
         'overview' => [
             'image' => 'assets/images/services/virtual_assistant.jpg',

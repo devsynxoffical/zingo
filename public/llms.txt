@@ -1,45 +1,61 @@
 # Zingo Assist
 
-> Zingo Assist is a US virtual assistant agency (office: 7901 4th St N Ste 23684, St. Petersburg, FL 33702; phone +1 424-542-7170) that supplies trained remote assistants to real estate agents, brokers, investors, property managers and small businesses. Every engagement can start with a free 2-day trial.
+> Zingo Assist (https://zingoassist.us) supplies trained remote assistants to US real estate agents, teams, brokers, investors and property managers: real estate virtual assistants, inside sales agents (ISAs), transaction coordinators, listing coordinators, cold callers, property management assistants and investor assistants. The team is US-managed from St. Petersburg, Florida, assistants are scheduled around the client's US business hours, and every engagement can start with a free 2-day trial.
 
-Core specialties: real estate virtual assistants, real estate cold calling (agents, wholesalers, investors), transaction coordination, virtual property management, lead generation, CRM management, and real estate digital marketing / SEO / web development.
+## Key facts
+- Company: Zingo Assist, 7901 4th St N Ste 23684, St. Petersburg, FL 33702, USA. Phone +1 424-542-7170. Email sales@zingoassist.us.
+- Serves: real estate agents, teams, brokerages, investors, wholesalers, landlords and property management companies in the United States.
+- Typical market cost of a real estate virtual assistant in 2026: $8 to $15 per hour through a managed offshore agency (about $1,300 to $2,400 a month full-time) and $25 to $45 per hour for a US-based assistant. These are market ranges, not a Zingo price list; Zingo quotes after a free consultation.
+- Transaction coordinators commonly charge $300 to $600 per closed file; an hourly virtual coordinator costs the same hourly ranges as above.
+- Free 2-day trial before any commitment.
+- Unlicensed assistants support the licensed agent; what they may do depends on the state (see rules below).
 
 ## Real estate services
-- [Real Estate Virtual Assistant](https://zingoassist.us/real-estate-virtual-assistant): dedicated VAs for agents and teams (admin, CRM, listings, ISA calling, transaction support).
-- [Real Estate ISA Services](https://zingoassist.us/real-estate-isa-services): outsourced inside sales agents for lead response, qualification, nurture and appointment setting.
-- [Listing Coordinator Virtual Assistant](https://zingoassist.us/listing-coordinator-virtual-assistant): MLS input, photos, listing copy, showing feedback and seller updates.
-- [Expired & FSBO Cold Calling](https://zingoassist.us/expired-fsbo-cold-calling-services): callers who book listing appointments from expired and FSBO lists.
-- [Real Estate VA ROI Calculator](https://zingoassist.us/real-estate-va-roi-calculator): estimate monthly cost, hours freed and break-even closings.
-- [Real Estate Cold Calling Services](https://zingoassist.us/real-estate-cold-calling-services): outbound prospecting and appointment setting for agents and brokers.
+- [Real Estate Virtual Assistant](https://zingoassist.us/real-estate-virtual-assistant): dedicated VAs for CRM updates, lead follow-up, listing input, showing scheduling, transaction paperwork and marketing.
+- [Real Estate ISA Services](https://zingoassist.us/real-estate-isa-services): outsourced inside sales agents for speed-to-lead calls, qualification, nurture and appointment setting.
+- [Transaction Coordinator Services](https://zingoassist.us/real-estate-transaction-coordinator-services): contract-to-close coordination of deadlines, documents, lender and title.
+- [Listing Coordinator Virtual Assistant](https://zingoassist.us/listing-coordinator-virtual-assistant): seller documents, MLS input, photos and signage, showings feedback and weekly seller updates.
+- [Real Estate Cold Calling Services](https://zingoassist.us/real-estate-cold-calling-services): DNC-scrubbed prospecting calls that book listing and buyer appointments.
+- [Expired and FSBO Cold Calling](https://zingoassist.us/expired-fsbo-cold-calling-services): calling expired, withdrawn and for-sale-by-owner listings.
 - [Wholesale Real Estate Cold Calling](https://zingoassist.us/wholesale-real-estate-cold-calling): motivated-seller calling for wholesalers and investors.
-- [Real Estate Transaction Coordinator Services](https://zingoassist.us/real-estate-transaction-coordinator-services): contract-to-close coordination.
-- [Virtual Property Management Services](https://zingoassist.us/virtual-property-management-services): tenant communication, rent reminders, maintenance coordination.
-- [Real Estate VA – Tampa & St. Petersburg, FL](https://zingoassist.us/real-estate-virtual-assistant-tampa-st-petersburg-fl): local page for Tampa Bay agents.
-- [Real Estate SEO](https://zingoassist.us/real-estate-seo-services), [Real Estate Digital Marketing](https://zingoassist.us/real-estate-digital-marketing-agency), [Real Estate Web Development](https://zingoassist.us/real-estate-web-development-services)
-
-## Business support services
-- [Virtual Business Assistance](https://zingoassist.us/virtual-business-assistance-services)
-- [Personal Assistance](https://zingoassist.us/personal-assistance-services)
-- [Lead Generation](https://zingoassist.us/lead-generation-services)
-- [CRM Management](https://zingoassist.us/crm-management-services)
+- [Virtual Assistant for Real Estate Investors](https://zingoassist.us/real-estate-investor-virtual-assistant): list building, skip tracing coordination, CRM follow-up, comps and dispositions.
+- [Property Management Virtual Assistant](https://zingoassist.us/virtual-property-management-services): tenant communication, work orders and vendors, rent reminders and leasing support in AppFolio, Buildium, Rent Manager or Yardi.
+- [Real Estate Virtual Assistant, Tampa and St. Petersburg, FL](https://zingoassist.us/real-estate-virtual-assistant-tampa-st-petersburg-fl)
 - [All services](https://zingoassist.us/our-services)
 
+## Unlicensed real estate assistant rules by state (reviewed November 2026)
+- [Rules by state, overview and comparison](https://zingoassist.us/real-estate-assistant-rules)
+- [Florida](https://zingoassist.us/real-estate-assistant-rules/florida): administrative work under a licensee's supervision is allowed; no showing, negotiating or commission share. Calls follow the Florida Telephone Solicitation Act (8 a.m. to 8 p.m., no more than three calls in 24 hours on the same subject).
+- [Texas](https://zingoassist.us/real-estate-assistant-rules/texas): an unlicensed assistant may not call people to find out whether they want to buy, sell or lease, even to set an appointment; office work and arranging showings for the agent are allowed.
+- [California](https://zingoassist.us/real-estate-assistant-rules/california): limited cold contacts to gauge general interest are allowed with the broker's consent; no soliciting a specific property, showing, or discussing price or terms.
+- [Georgia](https://zingoassist.us/real-estate-assistant-rules/georgia): only ministerial duties without discretion; a written agreement with each assistant is required (GREC Rule 520-1-.07).
+- [North Carolina](https://zingoassist.us/real-estate-assistant-rules/north-carolina): administrative tasks under supervision; showing property for sale needs a license, showing broker-managed rentals is allowed.
+- [Arizona](https://zingoassist.us/real-estate-assistant-rules/arizona): no activity that requires a license; brokers must keep written policies (Substantive Policy Statement 2025.02).
+- [New York](https://zingoassist.us/real-estate-assistant-rules/new-york): office activities such as phones, scheduling appointments and showings for the licensee, closing documents and signs; no commission sharing.
+- [Colorado](https://zingoassist.us/real-estate-assistant-rules/colorado): Real Estate Administrative Professionals (CP-20) may do clerical work and, if authorized by the seller or listing broker, provide access and conduct showings or open houses; no advice or negotiation.
+
 ## Guides
-- [How Much Does a Real Estate Virtual Assistant Cost?](https://zingoassist.us/blog/real-estate-virtual-assistant-cost)
+- [How Much Does a Real Estate Virtual Assistant Cost in 2026?](https://zingoassist.us/blog/real-estate-virtual-assistant-cost)
+- [Property Management Virtual Assistant Cost in 2026](https://zingoassist.us/blog/property-management-virtual-assistant-cost)
+- [Transaction Coordinator Fees in 2026: What TCs Charge](https://zingoassist.us/blog/transaction-coordinator-fees)
 - [Transaction Coordinator vs Virtual Assistant](https://zingoassist.us/blog/transaction-coordinator-vs-virtual-assistant)
-- [What Can an Unlicensed Real Estate Assistant Do in Florida?](https://zingoassist.us/blog/unlicensed-real-estate-assistant-florida)
-- [Florida Real Estate Cold Calling Laws (TCPA, FTSA, DNC)](https://zingoassist.us/blog/florida-real-estate-cold-calling-laws)
-- [What Can an Unlicensed Real Estate Assistant Do? Rules by state](https://zingoassist.us/blog/what-can-an-unlicensed-real-estate-assistant-do)
-- [Can an Unlicensed Assistant Make Cold Calls in Texas?](https://zingoassist.us/blog/can-an-unlicensed-assistant-make-cold-calls-in-texas)
-- [Transaction Coordinator Checklist: Contract to Close](https://zingoassist.us/blog/transaction-coordinator-checklist)
 - [Speed to Lead in Real Estate: How Fast Should You Respond?](https://zingoassist.us/blog/speed-to-lead-real-estate)
 - [ISA Scripts for Expired and FSBO Leads](https://zingoassist.us/blog/isa-scripts-expired-fsbo-leads)
 - [How Top Teams Use a Virtual Assistant in Follow Up Boss](https://zingoassist.us/blog/follow-up-boss-virtual-assistant)
+- [Real Estate Virtual Assistant SOP Template (8 Examples)](https://zingoassist.us/blog/real-estate-virtual-assistant-sop-template)
 - [Real Estate Virtual Assistant Tasks Checklist (free PDF)](https://zingoassist.us/blog/real-estate-virtual-assistant-tasks-checklist)
+- [10 Tasks to Outsource to a Virtual Assistant](https://zingoassist.us/blog/tasks-to-outsource-to-a-virtual-assistant)
 - [10 Signs You Need a Virtual Assistant](https://zingoassist.us/blog/10-signs-you-need-a-virtual-assistant)
-- [FAQ](https://zingoassist.us/faq)
+- [Why Use a VA Instead of Hiring Full-Time Staff?](https://zingoassist.us/blog/va-vs-full-time)
+- [All guides](https://zingoassist.us/blog)
+
+## Free tools
+- [Transaction Coordinator Checklist and Contract-to-Close Template](https://zingoassist.us/tools/transaction-coordinator-checklist): 34 steps, online with progress saving or as a printable PDF.
+- [Real Estate VA ROI Calculator](https://zingoassist.us/real-estate-va-roi-calculator): estimate monthly cost, hours freed and break-even closings.
 
 ## Company
 - [About Zingo Assist](https://zingoassist.us/about-us)
-- [Editorial policy](https://zingoassist.us/editorial-policy): how our guides are researched, fact-checked, sourced and updated.
-- [Contact / free consultation](https://zingoassist.us/contact-us)
+- [Editorial policy](https://zingoassist.us/editorial-policy): how guides are researched, sourced and reviewed.
+- [FAQ](https://zingoassist.us/faq)
+- [Contact](https://zingoassist.us/contact-us)
+- [Site map](https://zingoassist.us/sitemap)

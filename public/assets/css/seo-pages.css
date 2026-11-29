@@ -326,3 +326,18 @@ body { overflow-x: hidden; }
 .rl-state-name { font-weight: 700; color: #1f1235; font-size: 17px; }
 .rl-state-reg { font-size: 13px; color: #6b1a4c; }
 .rl-state-go { margin-top: 6px; font-size: 13.5px; font-weight: 600; color: #A52673; }
+
+/* At a glance key facts (AEO / GEO) */
+.sp-glance-section { padding-top: 40px; padding-bottom: 0; }
+.sp-glance { max-width: 900px; margin: 0 auto; background: #fff; border-radius: 14px; box-shadow: 0 10px 30px rgba(31, 18, 53, .08); padding: 26px 30px; }
+.sp-glance-title { font-size: 22px; margin: 0 0 14px; color: #1f1235; }
+.sp-glance-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.sp-glance-table th { width: 26%; text-align: left; vertical-align: top; padding: 11px 14px 11px 0; color: #A52673; font-weight: 600; border-bottom: 1px solid #f0e6ee; }
+.sp-glance-table td { padding: 11px 0; color: #333; line-height: 1.6; border-bottom: 1px solid #f0e6ee; }
+.sp-glance-table tr:last-child th, .sp-glance-table tr:last-child td { border-bottom: 0; }
+@media (max-width: 575px) {
+    .sp-glance { padding: 20px 18px; }
+    .sp-glance-table th, .sp-glance-table td { display: block; width: 100%; padding: 0; border: 0; }
+    .sp-glance-table th { padding-top: 12px; }
+    .sp-glance-table td { padding-bottom: 12px; border-bottom: 1px solid #f0e6ee; }
+}

@@ -247,6 +247,24 @@
                 </div>
 
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+                    <a href="{{ route('blog.re_va_sop') }}" class="bp-post-card">
+                        <div class="bp-post-img">
+                            <img src="{{ asset('assets/images/blog/Handling Administrative Tasks.jpg') }}" alt="Real Estate Virtual Assistant SOP Template" loading="lazy">
+                            <div class="bp-post-category">Real Estate</div>
+                        </div>
+                        <div class="bp-post-body">
+                            <div class="bp-post-meta-sm">
+                                <span><i class="fas fa-calendar"></i> Nov 29, 2026</span>
+                                <span><i class="fas fa-clock"></i> 8 min read</span>
+                            </div>
+                            <h3 class="bp-post-title">Real Estate Virtual Assistant SOP Template (8 Examples)</h3>
+                            <p class="bp-post-excerpt">A one-page SOP template plus eight example procedures for lead follow-up, CRM rules, listings, transactions and daily reports.</p>
+                            <span class="bp-post-link">Read More <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.pm_va_cost') }}" class="bp-post-card">
                         <div class="bp-post-img">
                             <img src="{{ asset('assets/images/blog/Managing Customer Relations.jpg') }}" alt="Property Management Virtual Assistant Cost in 2026" loading="lazy">

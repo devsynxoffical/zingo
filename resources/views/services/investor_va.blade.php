@@ -10,6 +10,7 @@
         'hero_points' => ['Free 2-day trial', 'Works in REsimpli, Podio and more', 'Part-time or full-time'],
         'cta' => 'Get an Investor VA',
         'form_title' => 'Get a real estate investor VA',
+        'glance' => 'investor',
         'answer' => 'A <strong>virtual assistant for real estate investors</strong> handles the repeatable work behind every deal: building and cleaning seller lists, coordinating skip tracing, logging and following up leads in your CRM, pulling comps for your review, marketing deals to your buyers list, and tracking each property through title and closing. You and your acquisitions team keep the negotiations and decisions.',
         'overview' => [
             'image' => 'assets/images/services/Real estate solution.jpg',

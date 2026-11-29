@@ -74,6 +74,10 @@
 </section>
 @endif
 
+@if (!empty($page['glance']))
+@include('partials.at-a-glance', ['glance' => $page['glance']])
+@endif
+
 @if (!empty($page['overview']))
 <section class="sp-section">
     <div class="container">

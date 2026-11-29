@@ -137,6 +137,18 @@
             </div>
         </div>
     </section>
+
+<section class="sp-section" style="padding-bottom: 0;">
+    <div class="container">
+        <div class="sp-answer" data-aos="fade-up">
+            <span class="sp-answer-label">Quick answer</span>
+            <p>Zingo Assist provides trained remote assistants to US real estate agents, teams, investors and property managers: real estate virtual assistants, ISAs, transaction and listing coordinators, cold callers and property management VAs. The team is US-managed from St. Petersburg, FL, and every engagement can start with a free 2-day trial.</p>
+        </div>
+    </div>
+</section>
+
+    @include('partials.at-a-glance', ['glance' => 'home'])
+
     <!--~~~~~~~~~ End Banner ~~~~~~~~~-->
 
 
