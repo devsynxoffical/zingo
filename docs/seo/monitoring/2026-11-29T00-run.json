@@ -1,0 +1,25 @@
+{
+  "run": "2026-11-29T00:40Z #22",
+  "deploy": {"run": 37, "sha": "c9cfc91", "status": "success"},
+  "gsc_daily": {"2026-11-23": [92,4], "2026-11-24": [62,0], "2026-11-25": [81,0], "2026-11-26": [75,1], "2026-11-27": [120,0], "2026-11-28": [120,0,"incomplete, avg position 14.5"]},
+  "gsc_daily_format": "[impressions, clicks]",
+  "notable_queries_nov28_29": [
+    ["closing coordinator checklist", "old /blog/transaction-coordinator-checklist URL (301)", 1, 10],
+    ["closing coordinator checklist", "/tools/transaction-coordinator-checklist", 1, 18],
+    ["closing coordinator checklist", "TC template PDF", 1, 28],
+    ["virtual real estate assistant pricing", "PM VA cost guide", 1, 22],
+    ["transaction coordinator fees per transaction", "TC fees guide (first appearance)", 1, 68],
+    ["how to price transaction coordinator services", "TC fees guide", 1, 63],
+    ["can an unlicensed assistant call leads texas", "Texas rules page", 1, 30]
+  ],
+  "query_row_format": "[query, page, impressions, position]",
+  "cannibalization": "closing coordinator checklist: 3 URLs (old 301 URL, tools page, PDF). The old URL redirects to the tools page, so this should consolidate as Google processes the 301. No action.",
+  "inspection": {
+    "/real-estate-virtual-assistant": "indexed, crawled 2026-11-18",
+    "/real-estate-isa-services": "indexed, crawled 2026-11-18",
+    "/blog/real-estate-virtual-assistant-cost": "indexed, last crawled 2026-11-18",
+    "/real-estate-transaction-coordinator-services": "discovered, not indexed",
+    "/listing-coordinator-virtual-assistant": "unknown"
+  },
+  "change": "none"
+}

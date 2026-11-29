@@ -493,3 +493,25 @@ Every 12 hours a scheduled run pulls Search Console data, compares it with the p
 - **Next:** check when the cost guide is recrawled, then its pricing-query positions over 14 days.
 - **Owner:**
   - Request indexing in GSC for `/blog/real-estate-virtual-assistant-cost` (changed 3 times since its last crawl), `/listing-coordinator-virtual-assistant` and `/real-estate-transaction-coordinator-services`.
+
+## 2026-11-29 00:40 UTC: 12-hour run #22
+- **Deployment:** live; run 37 (`c9cfc91`, packages FAQ) succeeded.
+- **Search Console:**
+  - **Nov 27 is final at 120 impressions** (record so far).
+  - **Nov 28 already has 120 impressions** (still incomplete), with **average position 14.5, the best of any day so far**. Clicks are 0 on both days.
+  - First appearances:
+    - TC fees guide: "transaction coordinator fees per transaction" (68) and "how to price transaction coordinator services" (63).
+    - PM VA cost guide: "virtual real estate assistant pricing" (22).
+  - The Texas query → Texas page at 30. It moves day to day: 17, 21, 30.
+  - Cannibalization: "closing coordinator checklist" shows on the old `/blog/transaction-coordinator-checklist` URL (10), the tools page (18) and the PDF (28). The old URL 301s to the tools page, so this should consolidate. No action.
+- **Indexing:**
+  - No change. TC services: discovered. Listing coordinator: unknown.
+  - The cost guide is still on its 18 Nov crawl.
+- **Change:** none. The cost guide changed in each of the last two runs and has not been recrawled. The other signals are either too new or resolve themselves (the 301 consolidation).
+- **Next:**
+  - Check whether the "closing coordinator checklist" impressions move to the tools page.
+  - Check the cost guide recrawl.
+- **Owner:** request indexing in GSC for:
+  - the cost guide
+  - `/listing-coordinator-virtual-assistant`
+  - `/real-estate-transaction-coordinator-services`
