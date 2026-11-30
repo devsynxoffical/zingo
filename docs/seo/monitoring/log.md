@@ -554,3 +554,33 @@ Every 12 hours a scheduled run pulls Search Console data, compares it with the p
   - `/listing-coordinator-virtual-assistant` (now discovered)
   - `/real-estate-transaction-coordinator-services`
   - the cost guide
+
+## 2026-11-30 00:40 UTC: 12-hour run #24
+- **Deployment:** live; run 38 (`e6e3c50`: at-a-glance tables, llms.txt, SOP post) succeeded.
+- **Search Console:**
+  - **Nov 28 is final at 257 impressions** (record so far), 0 clicks, position 15.6.
+  - Nov 29 shows 47 (incomplete).
+  - The rules pages keep carrying impressions:
+    - Florida 42 (13.1), Texas 35 (9.6), Georgia 30 (4.5), California 29 (18.4).
+    - Hub 24 (12), Colorado 22 (6), North Carolina 16 (5.2).
+  - The Florida rules page ranks **#1** for the MLS-credentials quiz question.
+  - TC fees: 27 impressions at 47.5 average.
+- **Indexing:**
+  - **TC services: now INDEXED** (crawled 29 Nov 20:03) after more than 10 days stuck at discovered or unknown.
+  - Listing coordinator: discovered.
+  - Cold calling: discovered (its state flips).
+  - The SOP post is unknown (1 day old).
+  - The cost guide is still on its 18 Nov crawl.
+- **Change (C29), landing task 1:** rewrote 9 generic H2s on `/real-estate-transaction-coordinator-services` as search questions:
+  - "What Are Real Estate Transaction Coordinator Services?"
+  - "What Does a Virtual Transaction Coordinator Handle?"
+  - "How Does Transaction Coordination Work, Step by Step?"
+  - "How Much Does a Virtual Transaction Coordinator Cost?"
+  - and others.
+  - **Checks:** 52/52 URLs return 200, one H1, valid JSON-LD; no horizontal scroll.
+- **Daily blog:** the next post (ISA vs VA) is due in the 12:40 UTC run.
+- **Owner:** request indexing in GSC for:
+  - `/blog/real-estate-virtual-assistant-sop-template`
+  - `/listing-coordinator-virtual-assistant`
+  - `/real-estate-cold-calling-services`
+  - `/blog/real-estate-virtual-assistant-cost`

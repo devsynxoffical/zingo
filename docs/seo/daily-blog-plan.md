@@ -99,7 +99,7 @@ The evidence column cites the GSC query (and position) or the cluster gap. The f
 - **Quick answers** added where missing: cold calling, PM, home.
 - **"Updated: November 2026"** added to the hub, expired/FSBO, wholesale, PM and Tampa pages.
 - **Next landing tasks** (one per day, alongside the post):
-  1. TC page: replace the generic "About / Core Components" H2s with question H2s ("How much does a transaction coordinator cost?", "What does a virtual TC do each week?").
+  1. ~~TC page: question H2s~~ **Done 30 Nov (C29).**
   2. Cold calling page: the same H2 rewrite plus a compliance FAQ for Texas and Florida.
   3. Home: a short "How it works" in 3 steps and links to the 3 most-searched guides.
   4. Each money page: a "Related guides" block linking its cluster posts from the calendar.

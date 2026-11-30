@@ -3,7 +3,7 @@
         'quote_href' => '#lead-final',
         'pricing' => [
             'label' => 'Pricing',
-            'title' => 'Virtual Transaction Coordinator Pricing',
+            'title' => 'How Much Does a Virtual Transaction Coordinator Cost?',
             'desc' => 'How transaction coordination is typically priced in 2026: per closed file or by the hour.',
             'plans' => [
                 ['Per-file coordinator', '$300 – $600', 'per closed transaction', 'Pay only when a deal closes. Simple for agents with a few files a month.', 'Most common'],
@@ -14,7 +14,7 @@
         ],
         'day' => [
             'label' => 'A typical day',
-            'title' => 'A Day With Your Virtual Transaction Coordinator',
+            'title' => 'What Does a Virtual Transaction Coordinator Do All Day?',
             'desc' => 'A sample schedule for a coordinator managing several files from contract to close.',
             'items' => [
                 ['8:30', '<strong>Deadline check:</strong> review every open file for today&#39;s and this week&#39;s contingency dates.'],
@@ -28,7 +28,7 @@
         ],
         'tools' => [
             'label' => 'Tools',
-            'title' => 'Transaction Tools We Work In',
+            'title' => 'Which Transaction Tools Do Our Coordinators Use?',
             'items' => [
                 ['dotloop', 'Loops, document collection and e-signatures'],
                 ['SkySlope', 'Transaction files and broker compliance'],
@@ -135,7 +135,7 @@
             </div>
             <div class="col-lg-6" data-aos="fade-left" data-aos-duration="700">
                 <span class="sp-about-label">Overview</span>
-                <h2 class="sp-about-title">About Real Estate Transaction Coordination</h2>
+                <h2 class="sp-about-title">What Are Real Estate Transaction Coordinator Services?</h2>
                 <p class="sp-about-text">
                     Real estate professionals deal with countless tasks behind the scenes. From drafting files to meeting contractual deadlines and managing client communication, the workload can be overwhelming. This is where Real Estate Transaction Coordinator services become essential.
                 </p>
@@ -166,7 +166,7 @@
     <div class="container">
         <div class="sp-section-header" data-aos="fade-up">
             <span class="sp-label">Key Features</span>
-            <h2 class="sp-section-title">Core Components of Our Coordination Services</h2>
+            <h2 class="sp-section-title">What Does a Virtual Transaction Coordinator Handle?</h2>
         </div>
         <div class="row g-4">
             <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
@@ -220,7 +220,7 @@
     <div class="container">
         <div class="sp-section-header" data-aos="fade-up">
             <span class="sp-label">Why Us</span>
-            <h2 class="sp-section-title">Why Choose ZingoAssist for Coordination Services?</h2>
+            <h2 class="sp-section-title">Why Hire a Virtual Transaction Coordinator From Zingo Assist?</h2>
             <p class="sp-section-desc">Choosing the right partner for Real Estate Transaction Coordinator services can dramatically improve your business efficiency. Here is why agents and brokers trust ZingoAssist:</p>
         </div>
         <div class="row g-4">
@@ -287,7 +287,7 @@
     <div class="container">
         <div class="sp-section-header" data-aos="fade-up">
             <span class="sp-label">Process</span>
-            <h2 class="sp-section-title">Our Coordination Services in Action</h2>
+            <h2 class="sp-section-title">How Does Transaction Coordination Work, Step by Step?</h2>
         </div>
         <div class="sp-timeline">
             <div class="sp-timeline-item" data-aos="fade-up" data-aos-delay="0">
@@ -383,7 +383,7 @@
     <div class="container">
         <div class="sp-section-header" data-aos="fade-up">
             <span class="sp-label">Advantages</span>
-            <h2 class="sp-section-title">Benefits of Professional Transaction Coordination</h2>
+            <h2 class="sp-section-title">What Are the Benefits of a Transaction Coordinator?</h2>
         </div>
         <div class="row g-4">
             <div class="col-lg-6" data-aos="fade-up" data-aos-delay="0">
@@ -442,7 +442,7 @@
     <div class="container">
         <div class="sp-section-header" data-aos="fade-up">
             <span class="sp-label">FAQs</span>
-            <h2 class="sp-section-title">FAQs</h2>
+            <h2 class="sp-section-title">Transaction Coordinator FAQs</h2>
         </div>
         <div class="sp-faq-wrap" data-aos="fade-up" data-aos-delay="100">
             <div class="sp-faq">

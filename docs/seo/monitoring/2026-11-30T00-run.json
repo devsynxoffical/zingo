@@ -1,0 +1,17 @@
+{
+  "run": "2026-11-30T00:40Z #24",
+  "deploy": {"run": 38, "sha": "e6e3c50", "status": "success"},
+  "gsc_daily": {"2026-11-24": [62,0], "2026-11-25": [81,0], "2026-11-26": [75,1], "2026-11-27": [120,0], "2026-11-28": [257,0], "2026-11-29": [47,0,"incomplete"]},
+  "gsc_daily_format": "[impressions, clicks]",
+  "pages_nov28_29": {"/real-estate-assistant-rules/florida": [42,13.1], "/real-estate-assistant-rules/texas": [35,9.6], "/real-estate-assistant-rules/georgia": [30,4.5], "/real-estate-assistant-rules/california": [29,18.4], "/blog/transaction-coordinator-fees": [27,47.5], "/real-estate-assistant-rules": [24,12], "/real-estate-assistant-rules/colorado": [22,6], "/real-estate-assistant-rules/north-carolina": [16,5.2], "/blog/property-management-virtual-assistant-cost": [11,25.6]},
+  "pages_format": "[impressions, position]",
+  "notable_queries": [["the user id and login credentials of an mls subscriber can be shared with an unlicensed assistant.", "Florida rules page", 1, 1], ["transaction coordinator fee only paid at closing", "TC fees", 1, 38], ["how much does a property management answering service cost", "PM cost", 1, 38]],
+  "inspection": {
+    "/real-estate-transaction-coordinator-services": "INDEXED, crawled 2026-11-29 20:03 (was discovered/unknown for 10+ days)",
+    "/listing-coordinator-virtual-assistant": "discovered",
+    "/real-estate-cold-calling-services": "discovered (state flips)",
+    "/blog/real-estate-virtual-assistant-sop-template": "unknown (published 29 Nov)",
+    "/blog/real-estate-virtual-assistant-cost": "indexed, last crawled 2026-11-18"
+  },
+  "change": "C29: question H2s on TC services page"
+}
