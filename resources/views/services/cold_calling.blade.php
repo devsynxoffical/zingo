@@ -55,13 +55,13 @@
         'description' => 'Real estate cold calling for agents and brokers: expired, FSBO and circle prospecting calls, appointment setting and CRM updates. Free 2-day trial.',
         'breadcrumbs' => [['Services', route('service')]],
         'faqs' => [
-            ['What are cold calling services?', 'Cold calling services involve reaching out to potential clients directly to generate leads, appointments, or sales opportunities.'],
-            ['How does ZingoAssist handle real estate cold calling?', 'We use professional scripts, targeted lists, and skilled agents to generate qualified leads for real estate agents and brokers.'],
-            ['Do you provide B2B cold calling services?', 'Yes, our B2B cold calling services help businesses connect with other companies and generate high-quality leads.'],
-            ['How do you ensure lead quality?', 'We qualify leads using buyer personas, call scoring, and strict criteria to ensure only relevant contacts are delivered.'],
-            ['Can you integrate with my CRM system?', 'Absolutely. Our services include seamless CRM integration for efficient lead management.'],
-            ['How quickly can I see results?', 'Most clients see measurable results within 4–6 weeks of campaign launch.'],
-            ['What industries do you serve?', 'We serve real estate, finance, B2B, e-commerce, and professional services.'],
+            ['What is real estate cold calling?', 'Real estate cold calling is outbound prospecting where a trained caller contacts homeowners, expired listings, FSBO sellers or geographic farm contacts using an approved script to gauge interest, check timeline and book a listing or buyer appointment for the agent.'],
+            ['Is cold calling legal for real estate agents?', 'Yes, when campaigns follow the federal TCPA, the National Do Not Call Registry and state rules. Florida agents must also follow the Florida Telephone Solicitation Act (calling hours 8 a.m. to 8 p.m., no more than three calls on the same subject within 24 hours). Texas unlicensed callers may not call to find out whether someone wants to buy or sell; that activity requires a license under TREC rules.'],
+            ['Can an unlicensed real estate assistant make cold calls in Florida?', 'In Florida, an unlicensed assistant may make calls under a licensee\'s supervision but may not solicit listings, discuss price or value, or represent themselves as an agent. Calls must respect the Florida Telephone Solicitation Act calling hours and frequency limits.'],
+            ['Can an unlicensed assistant make cold calls in Texas?', 'In Texas, an unlicensed assistant may not call homeowners to find out whether they want to buy or sell, even to set an appointment. That activity requires a license under TREC rules.'],
+            ['What lists do you call?', 'We call expired listings, FSBO sellers, circle-prospecting geographic farms, past clients, sphere contacts and investor-focused lists such as pre-foreclosures. All lists are scrubbed against the National Do Not Call Registry and state registries before each session.'],
+            ['How quickly can I see results?', 'Most agents see the first appointments set in the first week. Volume and quality build over 30 to 60 days as the caller learns your scripts, handles objections and identifies your best-converting lead types.'],
+            ['What dialer and CRM do you work in?', 'We work in Mojo, Vulcan7, REDX, BatchDialer and PhoneBurner for dialing, and log every call in Follow Up Boss, kvCORE, BoldTrail, Lofty and most other real estate CRMs.'],
         ],
     ])
 @endpush
@@ -126,7 +126,7 @@
             </div>
             <div class="col-lg-6" data-aos="fade-left" data-aos-duration="700">
                 <span class="sp-about-label">Overview</span>
-                <h2 class="sp-about-title">What Are Cold Calling Services?</h2>
+                <h2 class="sp-about-title">What Are Real Estate Cold Calling Services?</h2>
                 <p class="sp-about-text">
                     Cold calling services involve reaching out to potential clients who may not yet be aware of your services or products. At ZingoAssist, we specialize in real estate cold calling services that help agents and businesses generate qualified leads, set appointments, and close deals faster.
                 </p>
@@ -150,7 +150,7 @@
     <div class="container">
         <div class="sp-section-header" data-aos="fade-up">
             <span class="sp-label">Key Features</span>
-            <h2 class="sp-section-title">Core Components of Our Cold Calling Services</h2>
+            <h2 class="sp-section-title">What Does a Real Estate Cold Caller Do for You?</h2>
             <p class="sp-section-desc">Professional outreach strategies designed to fill your sales pipeline.</p>
         </div>
         <div class="row g-4">
@@ -205,7 +205,7 @@
     <div class="container">
         <div class="sp-section-header" data-aos="fade-up">
             <span class="sp-label">Why Us</span>
-            <h2 class="sp-section-title">Why Choose ZingoAssist for Real Estate Cold Calling Services?</h2>
+            <h2 class="sp-section-title">Why Do Real Estate Agents Outsource Cold Calling?</h2>
         </div>
         <div class="row g-4">
             <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
@@ -280,7 +280,7 @@
     <div class="container">
         <div class="sp-section-header" data-aos="fade-up">
             <span class="sp-label">Workflow</span>
-            <h2 class="sp-section-title">How Our Cold Calling Process Works</h2>
+            <h2 class="sp-section-title">How Does Real Estate Cold Calling Work, Step by Step?</h2>
         </div>
         <div class="sp-timeline">
             <div class="sp-timeline-item" data-aos="fade-up" data-aos-delay="0">
@@ -554,6 +554,42 @@
 
 @include('partials.role-extras', ['x' => $x])
 
+<!-- ===================== COMPLIANCE ===================== -->
+<section class="sp-section">
+    <div class="container">
+        <div class="sp-section-header" data-aos="fade-up">
+            <span class="sp-label">Legal &amp; Compliance</span>
+            <h2 class="sp-section-title">Is Cold Calling Legal in Florida and Texas?</h2>
+        </div>
+        <div class="row" data-aos="fade-up" data-aos-delay="80">
+            <div class="col-lg-10 offset-lg-1">
+                <p>Yes. Cold calling is legal when campaigns comply with the federal Telephone Consumer Protection Act (TCPA) and the National Do Not Call Registry. All lists we call are scrubbed against the DNC Registry before each session. State rules add further requirements that agents and their callers must follow.</p>
+                <div class="row mt-4">
+                    <div class="col-md-6 mb-4">
+                        <div class="sp-benefit" style="height:100%;">
+                            <div class="sp-benefit-icon"><i class="fas fa-sun"></i></div>
+                            <div>
+                                <h4 class="sp-benefit-title">Florida (FTSA)</h4>
+                                <p class="sp-benefit-text">The Florida Telephone Solicitation Act limits calls to 8&nbsp;a.m.&ndash;8&nbsp;p.m. in the called party&rsquo;s time zone and no more than three calls on the same subject within 24 hours. An unlicensed assistant may call under a licensee&rsquo;s supervision but may not solicit listings, discuss price or value, or represent themselves as an agent. <a href="{{ route('rules.state', 'florida') }}#cold-calling-laws">Florida cold calling rules &rarr;</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="sp-benefit" style="height:100%;">
+                            <div class="sp-benefit-icon"><i class="fas fa-star"></i></div>
+                            <div>
+                                <h4 class="sp-benefit-title">Texas (TREC)</h4>
+                                <p class="sp-benefit-text">Texas TREC rules prohibit an unlicensed assistant from calling homeowners to find out whether they want to buy or sell, even to set an appointment. That activity requires a real estate license. <a href="{{ route('rules.state', 'texas') }}">Texas unlicensed assistant rules &rarr;</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="small text-muted mt-2"><em>This is a general overview, not legal advice. Consult a licensed attorney or your state real estate commission for guidance on your specific situation.</em></p>
+            </div>
+        </div>
+    </div>
+</section>
+
 <!-- ===================== FAQ ===================== -->
 <section class="sp-section">
     <div class="container">
@@ -564,47 +600,47 @@
         <div class="sp-faq-wrap" data-aos="fade-up" data-aos-delay="100">
             <div class="sp-faq">
                 <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">What are cold calling services?</h4>
+                    <h4 class="sp-faq-q">What is real estate cold calling?</h4>
                     <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
                 </div>
                 <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">Cold calling services involve reaching out to potential clients directly to generate leads, appointments, or sales opportunities.</div>
+                    <div class="sp-faq-body-inner">Real estate cold calling is outbound prospecting where a trained caller contacts homeowners, expired listings, FSBO sellers or geographic farm contacts using an approved script to gauge interest, check timeline and book a listing or buyer appointment for the agent.</div>
                 </div>
             </div>
             <div class="sp-faq">
                 <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">How does ZingoAssist handle real estate cold calling?</h4>
+                    <h4 class="sp-faq-q">Is cold calling legal for real estate agents?</h4>
                     <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
                 </div>
                 <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">We use professional scripts, targeted lists, and skilled agents to generate qualified leads for real estate agents and brokers.</div>
+                    <div class="sp-faq-body-inner">Yes, when campaigns follow the federal TCPA, the National Do Not Call Registry and state rules. Florida agents must also follow the Florida Telephone Solicitation Act (calling hours 8&nbsp;a.m. to 8&nbsp;p.m., no more than three calls on the same subject within 24 hours). Texas unlicensed callers may not call to find out whether someone wants to buy or sell; that activity requires a license under TREC rules.</div>
                 </div>
             </div>
             <div class="sp-faq">
                 <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">Do you provide B2B cold calling services?</h4>
+                    <h4 class="sp-faq-q">Can an unlicensed real estate assistant make cold calls in Florida?</h4>
                     <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
                 </div>
                 <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">Yes, our B2B cold calling services help businesses connect with other companies and generate high-quality leads.</div>
+                    <div class="sp-faq-body-inner">In Florida, an unlicensed assistant may make calls under a licensee&rsquo;s supervision but may not solicit listings, discuss price or value, or represent themselves as an agent. Calls must respect the Florida Telephone Solicitation Act calling hours and frequency limits. <a href="{{ route('rules.state', 'florida') }}#cold-calling-laws">See Florida cold calling rules</a>.</div>
                 </div>
             </div>
             <div class="sp-faq">
                 <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">How do you ensure lead quality?</h4>
+                    <h4 class="sp-faq-q">Can an unlicensed assistant make cold calls in Texas?</h4>
                     <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
                 </div>
                 <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">We qualify leads using buyer personas, call scoring, and strict criteria to ensure only relevant contacts are delivered.</div>
+                    <div class="sp-faq-body-inner">In Texas, an unlicensed assistant may not call homeowners to find out whether they want to buy or sell, even to set an appointment. That activity requires a license under TREC rules. <a href="{{ route('rules.state', 'texas') }}">See Texas unlicensed assistant rules</a>.</div>
                 </div>
             </div>
             <div class="sp-faq">
                 <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">Can you integrate with my CRM system?</h4>
+                    <h4 class="sp-faq-q">What lists do you call?</h4>
                     <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
                 </div>
                 <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">Absolutely. Our services include seamless CRM integration for efficient lead management.</div>
+                    <div class="sp-faq-body-inner">We call expired listings, FSBO sellers, circle-prospecting geographic farms, past clients, sphere contacts and investor-focused lists such as pre-foreclosures. All lists are scrubbed against the National Do Not Call Registry and state registries before each session.</div>
                 </div>
             </div>
             <div class="sp-faq">
@@ -613,16 +649,16 @@
                     <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
                 </div>
                 <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">Most clients see measurable results within 4–6 weeks of campaign launch.</div>
+                    <div class="sp-faq-body-inner">Most agents see the first appointments set in the first week. Volume and quality build over 30 to 60 days as the caller learns your scripts, handles objections and identifies your best-converting lead types.</div>
                 </div>
             </div>
             <div class="sp-faq">
                 <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">What industries do you serve?</h4>
+                    <h4 class="sp-faq-q">What dialer and CRM do you work in?</h4>
                     <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
                 </div>
                 <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">We serve real estate, finance, B2B, e-commerce, and professional services.</div>
+                    <div class="sp-faq-body-inner">We work in Mojo, Vulcan7, REDX, BatchDialer and PhoneBurner for dialing, and log every call in Follow Up Boss, kvCORE, BoldTrail, Lofty and most other real estate CRMs.</div>
                 </div>
             </div>
         </div>

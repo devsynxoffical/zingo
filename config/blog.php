@@ -16,6 +16,7 @@ return [
         ['route' => 'blog.tc_fees', 'title' => "Transaction Coordinator Fees in 2026: What TCs Charge", 'image' => 'assets/images/blog/Report Preparations and Presentations.jpg', 'topic' => 're'],
         ['route' => 'blog.re_va_cost', 'title' => "How Much Does a Real Estate Virtual Assistant Cost in 2026?", 'image' => 'assets/images/blog/need a VA.jpg', 'topic' => 're'],
         ['route' => 'blog.tc_vs_va', 'title' => "Transaction Coordinator vs Virtual Assistant: Which Do You Need?", 'image' => 'assets/images/blog/Research.jpg', 'topic' => 're'],
+        ['route' => 'blog.isa_vs_va', 'title' => "Real Estate ISA vs Virtual Assistant: Which Do You Need?", 'image' => 'assets/images/blog/Organizing Meetings and Appointments.jpg', 'topic' => 're'],
         ['route' => 'blog.seo_strategies', 'title' => "SEO Strategies That Zingo Assist Swears By for Small Businesses", 'image' => 'assets/images/blog/need a VA.jpg', 'topic' => 'mk', 'noindex' => true],
         ['route' => 'blog.free_va_trial', 'title' => "Free 2-Day VA Trial: What to Expect from Zingo Assist", 'image' => 'assets/images/blog/need a VA.jpg', 'topic' => 'va'],
         ['route' => 'blog.web_dev_trends_2025', 'title' => "Web Development Trends 2025: Stay Ahead with Zingo Assist", 'image' => 'assets/images/blog/Virtual Assistant vs In-House Employees Which is Best for Your Business.jpg', 'topic' => 'mk', 'noindex' => true],

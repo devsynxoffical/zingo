@@ -310,6 +310,11 @@ class WebController extends Controller
         return view('blog.tc_vs_va');
     }
 
+    public function isa_vs_va()
+    {
+        return view('blog.isa_vs_va');
+    }
+
 
     /**
      * XML sitemap. lastmod comes from the view file's modification time so it
@@ -355,6 +360,7 @@ class WebController extends Controller
             'blog.follow_up_boss_va' => ['blog.follow_up_boss_va', '0.7', 'monthly'],
             'blog.re_va_tasks_checklist' => ['blog.re_va_tasks_checklist', '0.7', 'monthly'],
             'blog.tc_vs_va' => ['blog.tc_vs_va', '0.7', 'monthly'],
+            'blog.isa_vs_va' => ['blog.isa_vs_va', '0.7', 'monthly'],
             'blog.ten_signs_need_virtual_assistant' => ['blog.ten_signs_need_virtual_assistant', '0.6', 'monthly'],
             'blog.benefits_outsourcing_business_tasks' => ['blog.benefits_outsourcing_business_tasks', '0.6', 'monthly'],
             'blog.va_vs_full_time' => ['blog.va_vs_full_time', '0.6', 'monthly'],

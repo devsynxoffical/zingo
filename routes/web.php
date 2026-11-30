@@ -38,6 +38,7 @@ Route::controller(WebController::class)->group(function () {
     Route::get('/blog/content-marketing-tips', 'content_marketing_tips')->name('blog.content_marketing_tips');
     Route::get('/blog/optimize-website-seo', 'optimize_website_seo')->name('blog.optimize_website_seo');
     Route::get('/blog/10-signs-you-need-a-virtual-assistant', 'ten_signs_need_virtual_assistant')->name('blog.ten_signs_need_virtual_assistant');
+    Route::get('/blog/real-estate-isa-vs-virtual-assistant', 'isa_vs_va')->name('blog.isa_vs_va');
     Route::get('/blog/benefits-outsourcing-business-tasks', 'benefits_outsourcing_business_tasks')->name('blog.benefits_outsourcing_business_tasks');
     Route::get('/contact-us', 'contact')->name('contact');
     Route::get('/our-services', 'service')->name('service');

@@ -584,3 +584,10 @@ Every 12 hours a scheduled run pulls Search Console data, compares it with the p
   - `/listing-coordinator-virtual-assistant`
   - `/real-estate-cold-calling-services`
   - `/blog/real-estate-virtual-assistant-cost`
+
+## 2026-11-30 12:40 UTC: 12-hour run #25 (manual / daily blog #2)
+- **Deployment:** pending this push.
+- **Change (C30, daily blog #2):** Published "Real Estate ISA vs Virtual Assistant: Which Do You Need?" at `/blog/real-estate-isa-vs-virtual-assistant`. Targets GSC queries: ISA page queries at 38–55, ISA vs VA gap in content cluster. Quick answer, comparison table, cost table, 5 FAQs with schema, sources section, wired into routes, `WebController::sitemapPages()`, `config/blog.php`, `blog.blade.php`, and `public/llms.txt`. Added internal backlinks from `/real-estate-isa-services` and `/blog/real-estate-virtual-assistant-cost`.
+- **Change (C31, landing task #2):** Cold calling page `/real-estate-cold-calling-services`: rewrote 4 generic H2s to question format; replaced 7 generic schema and accordion FAQs with 7 real estate-specific FAQs including Florida and Texas compliance; added compliance section with FTSA and TREC rules and links to the state guides.
+- **Indexing:** IndexNow to be submitted after push.
+- **Owner:** Request indexing in GSC for `/blog/real-estate-isa-vs-virtual-assistant` and `/real-estate-cold-calling-services`.
