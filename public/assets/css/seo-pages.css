@@ -272,6 +272,9 @@
 /* Prevent the off-canvas mobile menu from creating horizontal page scroll */
 body { overflow-x: hidden; }
 @supports (overflow: clip) { body { overflow-x: clip; } }
+/* Slide-in animations (AOS fade-left/right) start 100px off-screen; on phones that widened the page to 490px and caused sideways scrolling. Clip at the root, which (unlike hidden) keeps position: sticky working. */
+html { overflow-x: hidden; }
+@supports (overflow: clip) { html { overflow-x: clip; } }
 
 /* ===== Checklist post ===== */
 .ck-download { display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; background: linear-gradient(135deg, #2a1236, #6b1a4c 55%, #A52673); border-radius: 16px; padding: 22px 26px; margin: 6px 0 28px; }
