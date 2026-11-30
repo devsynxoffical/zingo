@@ -97,6 +97,9 @@
     </div>
 </section>
 
+@include('partials.quick-answer', ['answer' => '<strong>Zingo Assist</strong> is a virtual assistant company based in St. Petersburg, Florida, that provides trained remote assistants to <strong>US real estate agents, teams, brokers, investors and property managers</strong>. Our assistants handle lead follow-up and ISA calls, transaction and listing coordination, cold calling, property management support and CRM work, and every engagement can start with a free 2-day trial.'])
+@include('partials.at-a-glance', ['glance' => 'about'])
+
 <!-- ==================== VISION & MISSION ==================== -->
 <section class="ap-section">
     <div class="container">
@@ -188,7 +191,7 @@
                     <p class="ap-service-text">
                         Our personal assistance services help busy professionals manage schedules, communications, and administrative tasks efficiently. From managing calendars to handling correspondence, we provide reliable support to keep you organized.
                     </p>
-                    <a href="{{ route('service.personal_assistance') }}" class="ap-service-link">
+                    <a href="{{ route('service') }}" class="ap-service-link">
                         Learn More <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>

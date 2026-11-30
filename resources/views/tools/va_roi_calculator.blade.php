@@ -8,7 +8,7 @@
 @endphp
 @extends('layout.main')
 
-@section('title', 'Real Estate Virtual Assistant ROI & Cost Calculator')
+@section('title', 'Real Estate VA ROI Calculator: Will a VA Pay for Itself?')
 @section('meta_description', 'Free calculator: estimate what a real estate virtual assistant costs per month, the hours it frees and the extra closings it takes to pay for itself.')
 
 @push('css')
@@ -74,6 +74,9 @@
         </div>
     </div>
 </section>
+
+@include('partials.quick-answer', ['answer' => 'This free calculator estimates whether a real estate virtual assistant <strong>pays for itself</strong>: enter the assistant\'s hours and hourly rate, the hours of your time it frees, how much of that time you reinvest in prospecting, your average commission and your hours per closing. It returns the monthly cost, break-even closings per year and your estimated net return. For typical rates, see the <a href="' . route('blog.re_va_cost') . '">real estate VA cost guide</a>.'])
+@include('partials.at-a-glance', ['glance' => 'roi'])
 
 <section class="sp-section" id="calculator">
     <div class="container">

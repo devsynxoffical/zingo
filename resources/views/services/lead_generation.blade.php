@@ -11,13 +11,13 @@
         'description' => 'Lead generation services that research, qualify and nurture prospects for B2B companies and real estate professionals, delivered straight into your CRM.',
         'breadcrumbs' => [['Services', route('service')]],
         'faqs' => [
-            ['1. What are lead generation services?', 'It helps businesses attract, qualify, and nurture potential customers using marketing strategies, campaigns, and data analysis.'],
-            ['2. How do ZingoAssist lead generation services work?', 'We create targeted campaigns, capture leads through optimized landing pages, nurture prospects with automated workflows, and provide CRM integration for efficient management.'],
-            ['3. Do you provide B2B lead generation services?', 'Yes, our B2B lead generation services are designed to generate qualified leads for businesses that sell products or services to other companies.'],
-            ['4. How do you ensure lead quality?', 'We use buyer personas, lead scoring, and targeted campaigns to ensure only relevant and high-potential prospects are delivered.'],
-            ['5. Can you integrate with my CRM system?', 'Absolutely. Our services include full CRM integration for seamless lead management and follow-ups.'],
-            ['6. How quickly can I see results?', 'Lead generation timelines vary by campaign and industry. Most clients see measurable results within 4–6 weeks of campaign launch.'],
-            ['7. What industries do you serve?', 'We provide services for technology, finance, healthcare, education, retail, and professional services.'],
+            ['What are lead generation services?', 'It helps businesses attract, qualify, and nurture potential customers using marketing strategies, campaigns, and data analysis.'],
+            ['How do Zingo Assist lead generation services work?', 'We create targeted campaigns, capture leads through optimized landing pages, nurture prospects with automated workflows, and provide CRM integration for efficient management.'],
+            ['Do you provide B2B lead generation services?', 'Yes, our B2B lead generation services are designed to generate qualified leads for businesses that sell products or services to other companies.'],
+            ['How do you ensure lead quality?', 'We use buyer personas, lead scoring, and targeted campaigns to ensure only relevant and high-potential prospects are delivered.'],
+            ['Can you integrate with my CRM system?', 'Absolutely. Our services include full CRM integration for seamless lead management and follow-ups.'],
+            ['How quickly can I see results?', 'Lead generation timelines vary by campaign and industry. Most clients see measurable results within 4–6 weeks of campaign launch.'],
+            ['What industries do you serve?', 'We provide services for technology, finance, healthcare, education, retail, and professional services.'],
         ],
     ])
 @endpush
@@ -41,10 +41,10 @@
             </h1>
 
             <p class="sp-hero-desc" data-aos="fade-up" data-aos-delay="150" data-aos-duration="700">
-                Looking to drive high-quality leads and grow your business? Our lead generation services at ZingoAssist are designed to help businesses attract, engage, and convert potential customers into loyal clients. Whether you're a B2B enterprise or a B2C company, our data-driven strategies ensure you receive a consistent flow of qualified leads that fuel business growth.
+                Looking to drive high-quality leads and grow your business? Our lead generation services at Zingo Assist are designed to help businesses attract, engage, and convert potential customers into loyal clients. Whether you're a B2B enterprise or a B2C company, our data-driven strategies ensure you receive a consistent flow of qualified leads that fuel business growth.
             </p>
             <p class="sp-hero-desc" data-aos="fade-up" data-aos-delay="200" data-aos-duration="700">
-                With our expert team, advanced tools, and proven methodologies, ZingoAssist ensures that your lead generation services deliver measurable results and a strong return on investment.
+                With our expert team, advanced tools, and proven methodologies, Zingo Assist ensures that your lead generation services deliver measurable results and a strong return on investment.
             </p>
 
             <div class="sp-hero-actions" data-aos="fade-up" data-aos-delay="300" data-aos-duration="700">
@@ -59,6 +59,9 @@
     </div>
 </section>
 
+@include('partials.quick-answer', ['answer' => 'Lead generation services find, contact and qualify potential customers for you and hand over <strong>sales-ready leads and booked appointments</strong>. Zingo Assist builds and researches prospect lists, runs outbound calls and email, qualifies each lead against your criteria and logs everything in your CRM, for <strong>real estate agents, teams and investors</strong> and for <strong>B2B companies</strong>. Real estate clients usually start with our <a href="' . route('service.real_estate_isa') . '">ISA</a> or <a href="' . route('service.cold_calling') . '">cold calling</a> services.'])
+@include('partials.at-a-glance', ['glance' => 'leadgen'])
+
 <!-- ===================== ABOUT / OVERVIEW ===================== -->
 <section class="sp-section">
     <div class="container">
@@ -72,7 +75,7 @@
                 <span class="sp-about-label">Overview</span>
                 <h2 class="sp-about-title">What Are Lead Generation Services?</h2>
                 <p class="sp-about-text">
-                    Lead generation services are the backbone of modern marketing. They help businesses identify potential customers, engage them effectively, and guide them through the buying journey. At ZingoAssist, we specialize in creating targeted campaigns that attract prospects most likely to convert into sales.
+                    Lead generation services are the backbone of modern marketing. They help businesses identify potential customers, engage them effectively, and guide them through the buying journey. At Zingo Assist, we specialize in creating targeted campaigns that attract prospects most likely to convert into sales.
                 </p>
                 <p class="sp-about-text zingo-related"><strong>Real estate team with more leads than time? Our <a href="{{ route('service.real_estate_isa') }}">real estate ISAs</a> call and qualify them. Real estate investor? Our <a href="{{ route('service.wholesale_cold_calling') }}">wholesale cold calling team</a> finds and qualifies motivated sellers from your lists.</strong></p>
                 <p class="sp-about-text">
@@ -138,8 +141,8 @@
     <div class="container">
         <div class="sp-section-header" data-aos="fade-up">
             <span class="sp-label">Why Us</span>
-            <h2 class="sp-section-title">Why Choose ZingoAssist for Lead Generation Services?</h2>
-            <p class="sp-section-desc">Choosing the right partner for the services is essential. Here's why ZingoAssist is trusted by businesses:</p>
+            <h2 class="sp-section-title">Why choose Zingo Assist for lead generation?</h2>
+            <p class="sp-section-desc">Choosing the right partner for the services is essential. Here's why Zingo Assist is trusted by businesses:</p>
         </div>
         <div class="row g-4">
             <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
@@ -257,12 +260,12 @@
     <div class="container">
         <div class="sp-section-header" data-aos="fade-up">
             <span class="sp-label">About</span>
-            <h2 class="sp-section-title">About ZingoAssist</h2>
+            <h2 class="sp-section-title">About Zingo Assist</h2>
         </div>
         <div class="row justify-content-center">
             <div class="col-lg-10" data-aos="fade-up" data-aos-delay="100">
                 <p class="sp-about-text text-center">
-                    ZingoAssist specializes in helping businesses grow with lead generation services that deliver measurable results. Our team of marketing experts, data analysts, and campaign managers work together to generate high-quality leads for your business.
+                    Zingo Assist specializes in helping businesses grow with lead generation services that deliver measurable results. Our team of marketing experts, data analysts, and campaign managers work together to generate high-quality leads for your business.
                 </p>
                 <p class="sp-about-text text-center">
                     We understand that every business is unique, which is why our services are customized to your industry, target audience, and growth objectives. Our mission is to help businesses attract, engage, and convert prospects into loyal customers, ensuring sustainable growth.
@@ -277,7 +280,7 @@
     <div class="container">
         <div class="sp-section-header" data-aos="fade-up">
             <span class="sp-label">Differentiators</span>
-            <h2 class="sp-section-title">Why Our Service Stand Out</h2>
+            <h2 class="sp-section-title">Why Our Service Stands Out</h2>
         </div>
         <div class="row g-4">
             <div class="col-lg-6" data-aos="fade-up" data-aos-delay="0">
@@ -326,7 +329,7 @@
                 </div>
             </div>
         </div>
-        <p class="text-center mt-4" style="color: var(--sp-body); font-style: italic;" data-aos="fade-up">By partnering with ZingoAssist, you are choosing a team dedicated to delivering results and maximizing the value of your marketing efforts.</p>
+        <p class="text-center mt-4" style="color: var(--sp-body); font-style: italic;" data-aos="fade-up">By partnering with Zingo Assist, you are choosing a team dedicated to delivering results and maximizing the value of your marketing efforts.</p>
     </div>
 </section>
 
@@ -377,7 +380,7 @@
                 </div>
             </div>
         </div>
-        <p class="text-center mt-4" style="color: var(--sp-body);" data-aos="fade-up">No matter the industry, ZingoAssist crafts strategies that ensure your business generates high-quality leads efficiently.</p>
+        <p class="text-center mt-4" style="color: var(--sp-body);" data-aos="fade-up">No matter the industry, Zingo Assist crafts strategies that ensure your business generates high-quality leads efficiently.</p>
     </div>
 </section>
 
@@ -391,19 +394,19 @@
         <div class="row g-4">
             <div class="col-lg-6" data-aos="fade-up" data-aos-delay="0">
                 <div class="sp-testimonial">
-                    <p class="sp-testimonial-text">"ZingoAssist completely transformed our B2B lead generation process. Our pipeline is now full of qualified leads, and our sales team is closing deals faster."</p>
+                    <p class="sp-testimonial-text">"Zingo Assist completely transformed our B2B lead generation process. Our pipeline is now full of qualified leads, and our sales team is closing deals faster."</p>
                     <p class="sp-testimonial-author">— John D., CEO</p>
                 </div>
             </div>
             <div class="col-lg-6" data-aos="fade-up" data-aos-delay="80">
                 <div class="sp-testimonial">
-                    <p class="sp-testimonial-text">"The team at ZingoAssist provided exceptional guidance and results. Their services are professional, thorough, and highly effective."</p>
+                    <p class="sp-testimonial-text">"The team at Zingo Assist provided exceptional guidance and results. Their services are professional, thorough, and highly effective."</p>
                     <p class="sp-testimonial-author">— Sarah P., Marketing Director</p>
                 </div>
             </div>
             <div class="col-lg-6" data-aos="fade-up" data-aos-delay="0">
                 <div class="sp-testimonial">
-                    <p class="sp-testimonial-text">"Thanks to ZingoAssist, we now have a reliable system to capture, qualify, and nurture leads. Our business growth has been remarkable."</p>
+                    <p class="sp-testimonial-text">"Thanks to Zingo Assist, we now have a reliable system to capture, qualify, and nurture leads. Our business growth has been remarkable."</p>
                     <p class="sp-testimonial-author">— Michael R., Sales Manager</p>
                 </div>
             </div>
@@ -493,7 +496,7 @@
         <div class="sp-faq-wrap" data-aos="fade-up" data-aos-delay="100">
             <div class="sp-faq">
                 <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">1. What are lead generation services?</h4>
+                    <h4 class="sp-faq-q">What are lead generation services?</h4>
                     <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
                 </div>
                 <div class="sp-faq-body">
@@ -502,7 +505,7 @@
             </div>
             <div class="sp-faq">
                 <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">2. How do ZingoAssist lead generation services work?</h4>
+                    <h4 class="sp-faq-q">How do Zingo Assist lead generation services work?</h4>
                     <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
                 </div>
                 <div class="sp-faq-body">
@@ -511,7 +514,7 @@
             </div>
             <div class="sp-faq">
                 <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">3. Do you provide B2B lead generation services?</h4>
+                    <h4 class="sp-faq-q">Do you provide B2B lead generation services?</h4>
                     <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
                 </div>
                 <div class="sp-faq-body">
@@ -520,7 +523,7 @@
             </div>
             <div class="sp-faq">
                 <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">4. How do you ensure lead quality?</h4>
+                    <h4 class="sp-faq-q">How do you ensure lead quality?</h4>
                     <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
                 </div>
                 <div class="sp-faq-body">
@@ -529,7 +532,7 @@
             </div>
             <div class="sp-faq">
                 <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">5. Can you integrate with my CRM system?</h4>
+                    <h4 class="sp-faq-q">Can you integrate with my CRM system?</h4>
                     <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
                 </div>
                 <div class="sp-faq-body">
@@ -538,7 +541,7 @@
             </div>
             <div class="sp-faq">
                 <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">6. How quickly can I see results?</h4>
+                    <h4 class="sp-faq-q">How quickly can I see results?</h4>
                     <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
                 </div>
                 <div class="sp-faq-body">
@@ -547,7 +550,7 @@
             </div>
             <div class="sp-faq">
                 <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">7. What industries do you serve?</h4>
+                    <h4 class="sp-faq-q">What industries do you serve?</h4>
                     <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
                 </div>
                 <div class="sp-faq-body">
@@ -562,11 +565,11 @@
 <section class="sp-section" style="padding-bottom: 100px;">
     <div class="container">
         <div class="sp-cta" data-aos="fade-up" data-aos-duration="700">
-            <h2 class="sp-cta-title">Get Started with ZingoAssist</h2>
+            <h2 class="sp-cta-title">Get Started with Zingo Assist</h2>
             <p class="sp-cta-text">
-                Whether you're looking for B2B lead generation services or general lead gen services, ZingoAssist delivers customized strategies that ensure measurable results. Our team combines creative content, precision targeting, and data-driven insights to help your business grow.
+                Whether you're looking for B2B lead generation services or general lead gen services, Zingo Assist delivers customized strategies that ensure measurable results. Our team combines creative content, precision targeting, and data-driven insights to help your business grow.
             </p>
-            <p class="sp-cta-text">Partner with ZingoAssist today to:</p>
+            <p class="sp-cta-text">Partner with Zingo Assist today to:</p>
             <ul class="sp-cta-list">
                 <li><i class="fas fa-check-circle"></i> Drive high-quality leads</li>
                 <li><i class="fas fa-check-circle"></i> Increase conversions</li>

@@ -149,4 +149,62 @@ return [
             ['Trial', $trial],
         ],
     ],
+    'leadgen' => [
+        'title' => 'Lead generation services at a glance',
+        'rows' => [
+            ['What it is', 'A done-for-you service that finds, researches, contacts and qualifies prospects, then delivers sales-ready leads and booked appointments into your CRM.'],
+            ['Best for', 'Real estate agents, teams and investors, and B2B companies that need a steady pipeline without hiring an in-house sales development team.'],
+            ['What is included', 'List building and research, outbound calls and email, lead qualification, appointment setting, nurture follow-up and CRM logging.'],
+            ['Real estate options', '<a href="' . route('service.real_estate_isa') . '">ISA services</a>, <a href="' . route('service.cold_calling') . '">real estate cold calling</a>, <a href="' . route('service.expired_fsbo_calling') . '">expired and FSBO calling</a>, <a href="' . route('service.wholesale_cold_calling') . '">wholesale cold calling</a>.'],
+            ['Tools', 'Your CRM (Follow Up Boss, HubSpot, Salesforce and others), dialers, LinkedIn and email outreach tools.'],
+            ['Compliance', 'Outbound calls follow the TCPA and Do Not Call rules; some states limit what unlicensed callers may do. See <a href="' . route('rules.hub') . '">rules by state</a>.'],
+            ['Coverage', $coverage],
+            ['Trial', $trial],
+        ],
+    ],
+    'crm' => [
+        'title' => 'CRM management services at a glance',
+        'rows' => [
+            ['What it is', 'A virtual CRM administrator who keeps your contacts, pipeline stages, tags and follow-up tasks clean and current.'],
+            ['Typical tasks', 'Data entry and cleanup, deduplication, lead routing, pipeline and tag maintenance, follow-up reminders, simple automations and weekly reports.'],
+            ['CRMs supported', 'Follow Up Boss, kvCORE / BoldTrail, Lofty, HubSpot, Salesforce, Zoho and similar platforms.'],
+            ['Best for', 'Real estate teams and small businesses whose CRM is full of stale or duplicate records and missed follow-ups.'],
+            ['Coverage', $coverage],
+            ['Trial', $trial],
+        ],
+    ],
+    'services' => [
+        'title' => 'Zingo Assist services at a glance',
+        'rows' => [
+            ['Core focus', 'Remote virtual assistants for US real estate agents, teams, investors and property managers.'],
+            ['Real estate roles', '<a href="' . route('service.real_estate_virtual_assistant') . '">Real estate VA</a>, <a href="' . route('service.real_estate_isa') . '">ISA</a>, <a href="' . route('service.real_estate_transaction_coordinator') . '">transaction coordinator</a>, <a href="' . route('service.listing_coordinator') . '">listing coordinator</a>, <a href="' . route('service.virtual_property_management') . '">property management VA</a>, <a href="' . route('service.investor_va') . '">investor VA</a>.'],
+            ['Calling and leads', '<a href="' . route('service.cold_calling') . '">Cold calling</a>, <a href="' . route('service.expired_fsbo_calling') . '">expired and FSBO calling</a>, <a href="' . route('service.wholesale_cold_calling') . '">wholesale calling</a>, <a href="' . route('service.lead_generation') . '">lead generation</a>.'],
+            ['Business support', '<a href="' . route('service.crm_management') . '">CRM management</a> and general administrative support.'],
+            ['Typical cost', $cost],
+            ['Coverage', $coverage],
+            ['Trial', $trial],
+        ],
+    ],
+    'about' => [
+        'title' => 'Zingo Assist company facts',
+        'rows' => [
+            ['Company', 'Zingo Assist, a virtual assistant company for US real estate professionals.'],
+            ['Based in', 'St. Petersburg, Florida (Eastern Time).'],
+            ['Serves', 'Real estate agents, teams, brokers, investors and property managers across the United States.'],
+            ['Services', 'Real estate virtual assistants, ISAs, transaction and listing coordinators, cold calling, property management VAs, lead generation and CRM management.'],
+            ['Contact', '<a href="mailto:sales@zingoassist.us">sales@zingoassist.us</a> or the <a href="' . route('contact') . '">contact page</a>.'],
+            ['Editorial standards', 'Guides are researched against primary sources and reviewed under our <a href="' . route('editorial') . '">editorial policy</a>.'],
+            ['Trial', $trial],
+        ],
+    ],
+    'roi' => [
+        'title' => 'VA ROI calculator at a glance',
+        'rows' => [
+            ['What it does', 'Estimates what a real estate virtual assistant costs each month, the hours it frees for you and whether the extra closings from that time pay for the assistant.'],
+            ['Inputs', 'Assistant hours per week and hourly rate, hours of your time freed, share of that time reinvested in prospecting, average commission per closing, and your hours per closing.'],
+            ['Results', 'Assistant cost per month, your hours freed per month, break-even closings per year, extra closings per year and estimated net return per year.'],
+            ['Pricing benchmarks', 'For typical hourly and monthly rates, see the <a href="' . route('blog.re_va_cost') . '">real estate virtual assistant cost guide</a>.'],
+            ['Cost', 'Free, no sign-up.'],
+        ],
+    ],
 ];
