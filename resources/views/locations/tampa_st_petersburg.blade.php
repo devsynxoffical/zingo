@@ -34,7 +34,7 @@
                 ['fa-file-signature', 'Transaction Coordination', 'Contract-to-close tracking for Florida deals: inspection and financing deadlines, condo and HOA documents, and title communication. <a href="' . route('service.real_estate_transaction_coordinator') . '">Learn more</a>.'],
                 ['fa-building', 'Virtual Property Management', 'Tenant communication, rent reminders and maintenance coordination for long-term and seasonal rentals. <a href="' . route('service.virtual_property_management') . '">Learn more</a>.'],
                 ['fa-chart-line', 'Real Estate SEO & Marketing', 'Rank for Tampa Bay neighborhood searches and turn traffic into leads. <a href="' . route('service.search_seo') . '">Real estate SEO</a>.'],
-                ['fa-calculator', 'Bookkeeping', 'Commission tracking, expense categorization and monthly reports for agents and small brokerages. <a href="' . route('service.bookkeeping_accountant') . '">Learn more</a>.'],
+                ['fa-calculator', 'Bookkeeping', 'Commission tracking, expense categorization and monthly reports for agents and small brokerages.'],
             ],
         ],
         'table' => [

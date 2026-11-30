@@ -40,10 +40,10 @@
             </h1>
 
             <p class="sp-hero-desc" data-aos="fade-up" data-aos-delay="150" data-aos-duration="700">
-                Maximize your customer relationships and streamline your business operations with ZingoAssist CRM Management Services. Our professional CRM solutions help businesses of all sizes manage client data efficiently, automate workflows, and improve communication across teams. Whether you are a small business or a large enterprise, our Management Services are designed to enhance productivity, boost sales performance, and create long-lasting customer relationships.
+                Maximize your customer relationships and streamline your business operations with Zingo Assist CRM Management Services. Our professional CRM solutions help businesses of all sizes manage client data efficiently, automate workflows, and improve communication across teams. Whether you are a small business or a large enterprise, our Management Services are designed to enhance productivity, boost sales performance, and create long-lasting customer relationships.
             </p>
             <p class="sp-hero-desc" data-aos="fade-up" data-aos-delay="200" data-aos-duration="700">
-                With our expert team, advanced CRM tools, and tailored strategies, ZingoAssist ensures your CRM system is not just a database but a powerful engine that drives business growth and customer satisfaction.
+                With our expert team, advanced CRM tools, and tailored strategies, Zingo Assist ensures your CRM system is not just a database but a powerful engine that drives business growth and customer satisfaction.
             </p>
 
             <div class="sp-hero-actions" data-aos="fade-up" data-aos-delay="300" data-aos-duration="700">
@@ -58,6 +58,9 @@
     </div>
 </section>
 
+@include('partials.quick-answer', ['answer' => 'CRM management services keep your customer relationship management system accurate and working: a <strong>virtual CRM administrator</strong> enters and cleans data, removes duplicates, routes new leads, maintains pipeline stages and tags, sets follow-up tasks and reports on activity. Zingo Assist supports <strong>Follow Up Boss, kvCORE / BoldTrail, Lofty, HubSpot, Salesforce, Zoho</strong> and similar CRMs, so no lead is lost to a stale database.'])
+@include('partials.at-a-glance', ['glance' => 'crm'])
+
 <!-- ===================== ABOUT / OVERVIEW ===================== -->
 <section class="sp-section">
     <div class="container">
@@ -71,7 +74,7 @@
                 <span class="sp-about-label">Overview</span>
                 <h2 class="sp-about-title">What Are CRM Management Services?</h2>
                 <p class="sp-about-text">
-                    CRM Management Services involve the planning, implementation, and continuous optimization of a Customer Relationship Management system to streamline business processes. At ZingoAssist, we specialize in offering comprehensive CRM solutions that include data management, workflow automation, sales tracking, customer support integration, and analytics.
+                    CRM Management Services involve the planning, implementation, and continuous optimization of a Customer Relationship Management system to streamline business processes. At Zingo Assist, we specialize in offering comprehensive CRM solutions that include data management, workflow automation, sales tracking, customer support integration, and analytics.
                 </p>
                 <p class="sp-about-text">
                     Our CRM Management Services focus on improving efficiency, enabling informed decision-making, and enhancing customer engagement. By centralizing customer data and automating repetitive tasks, businesses can focus on strategic growth rather than manual administration.
@@ -119,7 +122,7 @@
                 <div class="sp-card">
                     <div class="sp-card-icon"><i class="fas fa-sync-alt"></i></div>
                     <h3 class="sp-card-title">Workflow Automation</h3>
-                    <p class="sp-card-text">Manual workflows consume time and reduce productivity. ZingoAssist CRM Management Services automate routine processes such as follow-up reminders, task assignments, lead scoring, and customer notifications. Automation ensures that your team can focus on high-value activities, increasing efficiency and reducing human error.</p>
+                    <p class="sp-card-text">Manual workflows consume time and reduce productivity. Zingo Assist CRM Management Services automate routine processes such as follow-up reminders, task assignments, lead scoring, and customer notifications. Automation ensures that your team can focus on high-value activities, increasing efficiency and reducing human error.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
@@ -166,8 +169,8 @@
     <div class="container">
         <div class="sp-section-header" data-aos="fade-up">
             <span class="sp-label">Why Us</span>
-            <h2 class="sp-section-title">Why Choose ZingoAssist for CRM Management Services?</h2>
-            <p class="sp-section-desc">Choosing the right partner for CRM Management Services can make all the difference in operational efficiency and customer satisfaction. Here's why businesses trust ZingoAssist:</p>
+            <h2 class="sp-section-title">Why choose Zingo Assist for CRM management?</h2>
+            <p class="sp-section-desc">Choosing the right partner for CRM Management Services can make all the difference in operational efficiency and customer satisfaction. Here's why businesses trust Zingo Assist:</p>
         </div>
         <div class="row g-4">
             <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
@@ -418,9 +421,9 @@
 <section class="sp-section" style="padding-bottom: 100px;">
     <div class="container">
         <div class="sp-cta" data-aos="fade-up" data-aos-duration="700">
-            <h2 class="sp-cta-title">Get Started with ZingoAssist</h2>
+            <h2 class="sp-cta-title">Get Started with Zingo Assist</h2>
             <p class="sp-cta-text">
-                Whether you are looking for full CRM implementation, process automation, or field service management, ZingoAssist provides CRM Management Services that streamline operations, improve customer relationships, and drive business growth.
+                Whether you are looking for full CRM implementation, process automation, or field service management, Zingo Assist provides CRM Management Services that streamline operations, improve customer relationships, and drive business growth.
             </p>
             <p class="sp-cta-text">Partner with us today to:</p>
             <ul class="sp-cta-list">

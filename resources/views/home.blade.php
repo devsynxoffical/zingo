@@ -202,7 +202,7 @@
                             <p class="text-secondary mb-4" style="line-height: 1.8;">
                                 By hiring a virtual personal assistant through Zingo Assist, businesses can focus on core strategic goals while we manage routine administrative tasks. Our virtual assistants are trained to work across multiple tools, software, and platforms, ensuring seamless integration with your existing workflows.
                             </p>
-                            <a href="{{ route('service.virtual_business_assistance') }}" class="btn--base">Learn More<span class="za-sr-only"> about virtual assistant services</span></a>
+                            <a href="{{ route('service') }}" class="btn--base">Learn More<span class="za-sr-only"> about our virtual assistant services</span></a>
                         </div>
                     </div>
                 </div>
