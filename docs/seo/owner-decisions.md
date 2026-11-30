@@ -13,3 +13,4 @@ Record confirmed owner decisions here. The scheduled SEO tasks only build owner-
 | 2026-11-30 | GA4: postponed | Owner has no GA4 access yet. Tracking code stays off until a measurement ID is provided. |
 | 2026-11-30 | Pricing: keep market ranges | No verified Zingo price list. Keep labelled 2026 market ranges plus "request a quote"; do not publish invented prices. |
 | 2026-11-30 | Testimonials: keep | Owner confirms testimonials already on the site are real. Keep them; do not add new ones without a real source. |
+| 2026-11-30 | Deploy directly, no approval step | Owner (ranarehan77736-hash) asked that every verified change is pushed straight to `main` and goes live without asking first. Commits are authored as `ranarehan77736-hash <ranarehan77736@gmail.com>` with no Claude attribution. |
