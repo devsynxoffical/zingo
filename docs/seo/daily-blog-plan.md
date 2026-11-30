@@ -1,5 +1,9 @@
 # Daily blog, indexing and AEO/GEO plan (from 29 Nov 2026)
 
+> **PAUSED BY OWNER (30 Nov 2026).** All scheduled and automated SEO runs for this repository are stopped until the owner records a new decision in `docs/seo/owner-decisions.md`. Do not commit, push, deploy, publish blog posts or edit pages. If you are a scheduled task, end the run without changes.
+>
+> Before any future work: `main` was rewritten on 30 Nov 2026. Run `git fetch origin && git reset --hard origin/main` first; never merge the old history back in.
+
 The owner asked on 29 Nov to drop the 7-day rule, publish a blog post every day, and work on the landing pages and on AEO and GEO.
 
 ## Where we start (honest baseline, GSC)
