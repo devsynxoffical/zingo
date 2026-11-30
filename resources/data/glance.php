@@ -150,13 +150,14 @@ return [
         ],
     ],
     'leadgen' => [
-        'title' => 'Lead generation services at a glance',
+        'title' => 'Real estate lead generation at a glance',
         'rows' => [
             ['What it is', 'A done-for-you service that finds, researches, contacts and qualifies prospects, then delivers sales-ready leads and booked appointments into your CRM.'],
-            ['Best for', 'Real estate agents, teams and investors, and B2B companies that need a steady pipeline without hiring an in-house sales development team.'],
-            ['What is included', 'List building and research, outbound calls and email, lead qualification, appointment setting, nurture follow-up and CRM logging.'],
+            ['Best for', 'Real estate agents, teams, brokerages and investors who need a steady flow of appointments without hiring in-house callers. B2B campaigns are also available.'],
+            ['Lead sources', 'Expired and FSBO listings, absentee owners, pre-foreclosure and probate lists, past clients and sphere, and online leads from your website or portals.'],
+            ['What is included', 'List building and research, outbound calls and texts, lead qualification, appointment setting, nurture follow-up and CRM logging.'],
             ['Real estate options', '<a href="' . route('service.real_estate_isa') . '">ISA services</a>, <a href="' . route('service.cold_calling') . '">real estate cold calling</a>, <a href="' . route('service.expired_fsbo_calling') . '">expired and FSBO calling</a>, <a href="' . route('service.wholesale_cold_calling') . '">wholesale cold calling</a>.'],
-            ['Tools', 'Your CRM (Follow Up Boss, HubSpot, Salesforce and others), dialers, LinkedIn and email outreach tools.'],
+            ['Tools', 'Your CRM (Follow Up Boss, kvCORE / BoldTrail, Lofty and others), dialers such as Mojo, BatchDialer and PhoneBurner, and list tools such as PropStream.'],
             ['Compliance', 'Outbound calls follow the TCPA and Do Not Call rules; some states limit what unlicensed callers may do. See <a href="' . route('rules.hub') . '">rules by state</a>.'],
             ['Coverage', $coverage],
             ['Trial', $trial],
@@ -179,7 +180,7 @@ return [
             ['Core focus', 'Remote virtual assistants for US real estate agents, teams, investors and property managers.'],
             ['Real estate roles', '<a href="' . route('service.real_estate_virtual_assistant') . '">Real estate VA</a>, <a href="' . route('service.real_estate_isa') . '">ISA</a>, <a href="' . route('service.real_estate_transaction_coordinator') . '">transaction coordinator</a>, <a href="' . route('service.listing_coordinator') . '">listing coordinator</a>, <a href="' . route('service.virtual_property_management') . '">property management VA</a>, <a href="' . route('service.investor_va') . '">investor VA</a>.'],
             ['Calling and leads', '<a href="' . route('service.cold_calling') . '">Cold calling</a>, <a href="' . route('service.expired_fsbo_calling') . '">expired and FSBO calling</a>, <a href="' . route('service.wholesale_cold_calling') . '">wholesale calling</a>, <a href="' . route('service.lead_generation') . '">lead generation</a>.'],
-            ['Business support', '<a href="' . route('service.crm_management') . '">CRM management</a> and general administrative support.'],
+            ['Business support', '<a href="' . route('service.crm_management') . '">Real estate CRM management</a> and administrative support for agents and teams.'],
             ['Typical cost', $cost],
             ['Coverage', $coverage],
             ['Trial', $trial],
@@ -188,7 +189,7 @@ return [
     'about' => [
         'title' => 'Zingo Assist company facts',
         'rows' => [
-            ['Company', 'Zingo Assist, a virtual assistant company for US real estate professionals.'],
+            ['Company', 'Zingo Assist, a real estate virtual assistant company for US agents, teams, investors and property managers.'],
             ['Based in', 'St. Petersburg, Florida (Eastern Time).'],
             ['Serves', 'Real estate agents, teams, brokers, investors and property managers across the United States.'],
             ['Services', 'Real estate virtual assistants, ISAs, transaction and listing coordinators, cold calling, property management VAs, lead generation and CRM management.'],

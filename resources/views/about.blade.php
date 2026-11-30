@@ -1,7 +1,7 @@
 @extends('layout.main')
 
-@section('title', 'About Zingo Assist | US Virtual Assistant Agency')
-@section('meta_description', 'Zingo Assist is a St. Petersburg, FL virtual assistant agency helping real estate professionals and small businesses delegate admin, calls and marketing.')
+@section('title', 'About Zingo Assist | Real Estate Virtual Assistant Company')
+@section('meta_description', 'Zingo Assist is a St. Petersburg, FL real estate VA company helping US agents, teams, investors and property managers delegate admin and calls.')
 
 @push('schema')
     @include('partials.schema-page', [

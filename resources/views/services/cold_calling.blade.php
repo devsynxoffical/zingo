@@ -622,7 +622,7 @@
                     <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
                 </div>
                 <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">In Florida, an unlicensed assistant may make calls under a licensee&rsquo;s supervision but may not solicit listings, discuss price or value, or represent themselves as an agent. Calls must respect the Florida Telephone Solicitation Act calling hours and frequency limits. <a href="{{ route('rules.state', 'florida') }}#cold-calling-laws">See Florida cold calling rules</a>.</div>
+                    <div class="sp-faq-body-inner">In Florida, an unlicensed assistant may make calls under a licensee's supervision but may not solicit listings, discuss price or value, or represent themselves as an agent. Calls must respect the Florida Telephone Solicitation Act calling hours and frequency limits. <a href="{{ route('rules.state', 'florida') }}#cold-calling-laws">See Florida cold calling rules</a>.</div>
                 </div>
             </div>
             <div class="sp-faq">

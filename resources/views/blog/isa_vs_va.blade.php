@@ -24,7 +24,6 @@
 
 @push('css')
 <link rel="stylesheet" href="{{ asset('assets/css/blog-page.css') }}">
-<link rel="stylesheet" href="{{ $assetVersion('assets/css/seo-pages.css') }}">
 @endpush
 
 @section('content')

@@ -1,7 +1,7 @@
 @extends('layout.main')
 
-@section('title', 'CRM Management Services | Virtual CRM Admin | Zingo Assist')
-@section('meta_description', 'CRM management services: data cleanup, pipeline setup, automation and daily CRM administration for HubSpot, Salesforce, Follow Up Boss and kvCORE users.')
+@section('title', 'Real Estate CRM Management Services | Zingo Assist')
+@section('meta_description', 'Real estate CRM management: a virtual CRM admin for data cleanup, lead routing, pipelines and follow-up tasks in Follow Up Boss, kvCORE, Lofty and more.')
 
 @push('schema')
     @include('partials.schema-page', [

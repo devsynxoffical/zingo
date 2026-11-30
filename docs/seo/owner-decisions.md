@@ -9,3 +9,7 @@ Record confirmed owner decisions here. The scheduled SEO tasks only build owner-
 | Date | Decision | Details |
 |---|---|---|
 | 2026-11-30 | Pause all scheduled SEO runs | Owner asked to stop the automated agent. No commits, pushes or deploys until a new entry here resumes it. |
+| 2026-11-30 | Positioning: real estate virtual assistants only | Zingo targets US real estate agents, teams, brokers, investors and property managers. General VA services stay noindexed; no general-VA landing pages. Lead generation and CRM pages are real estate first (B2B mentioned only as secondary). |
+| 2026-11-30 | GA4: postponed | Owner has no GA4 access yet. Tracking code stays off until a measurement ID is provided. |
+| 2026-11-30 | Pricing: keep market ranges | No verified Zingo price list. Keep labelled 2026 market ranges plus "request a quote"; do not publish invented prices. |
+| 2026-11-30 | Testimonials: keep | Owner confirms testimonials already on the site are real. Keep them; do not add new ones without a real source. |

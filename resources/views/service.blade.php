@@ -1,7 +1,7 @@
 @php
     $faqs = [
         ['What virtual assistant services does Zingo Assist offer?', 'Real estate virtual assistants, inside sales agents (ISAs), transaction coordinators, listing coordinators, real estate cold calling (including expired, FSBO and wholesale calling), property management assistants, investor assistants, lead generation and CRM management.'],
-        ['Who are your virtual assistant services for?', 'Mainly US real estate agents, teams, brokers, investors and property managers, plus small businesses that need lead generation or CRM support.'],
+        ['Who are your virtual assistant services for?', 'US real estate agents, teams, brokers, investors and property managers.'],
         ['How much do your virtual assistant services cost?', 'Pricing depends on the role and hours. Typical 2026 market ranges are about $8 to $15 an hour for a managed offshore assistant and $25 to $45 an hour for a US-based assistant. See the <a href="' . route('blog.re_va_cost') . '">cost guide</a> or <a href="' . route('contact') . '">ask for a quote</a>.'],
         ['Can I try a virtual assistant before committing?', 'Yes. Every service can start with a <a href="' . route('blog.free_va_trial') . '">free 2-day trial</a>, and most clients start within 24 to 48 hours of being matched.'],
         ['Which service should I start with?', 'If leads go unanswered, start with an ISA. If paperwork and deadlines slip, start with a transaction coordinator. If admin and CRM work pile up, start with a general real estate virtual assistant.'],
@@ -9,7 +9,7 @@
 @endphp
 @extends('layout.main')
 
-@section('title', 'Virtual Assistant Services for Businesses | Zingo Assist')
+@section('title', 'Our Services: ISA, TC, Cold Calling & More | Zingo Assist')
 @section('meta_description', 'Zingo Assist virtual assistant services: real estate VAs, ISAs, transaction coordinators, cold calling, property management, lead generation and CRM.')
 
 @push('schema')
