@@ -256,7 +256,7 @@ class WebController extends Controller
     {
         $d = $this->assistantRules();
 
-        return view('rules.hub', ['states' => $d['states'], 'federal' => $d['federal'], 'reviewed' => $d['reviewed']]);
+        return view('rules.hub', ['states' => $d['states'], 'tasks' => $d['tasks'], 'federal' => $d['federal'], 'reviewed' => $d['reviewed']]);
     }
 
     public function rules_state(string $state)

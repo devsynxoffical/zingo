@@ -583,6 +583,24 @@
                             </div>
                         </div>
                     </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="sp-benefit" style="height:100%;">
+                            <div class="sp-benefit-icon"><i class="fas fa-water"></i></div>
+                            <div>
+                                <h4 class="sp-benefit-title">California (DRE)</h4>
+                                <p class="sp-benefit-text">California&rsquo;s DRE lets an unlicensed assistant make limited cold contacts to gauge general interest in the broker&rsquo;s services, with the broker&rsquo;s consent, but not solicit a specific property, try to persuade anyone to use the broker, or discuss price or terms. <a href="{{ route('rules.state', 'california') }}">California unlicensed assistant rules &rarr;</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="sp-benefit" style="height:100%;">
+                            <div class="sp-benefit-icon"><i class="fas fa-map"></i></div>
+                            <div>
+                                <h4 class="sp-benefit-title">Other states</h4>
+                                <p class="sp-benefit-text">Georgia, North Carolina, Arizona, New York and Colorado each set their own limits on what unlicensed callers may do. <a href="{{ route('rules.hub') }}">Compare assistant rules by state &rarr;</a></p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
                 <p class="small text-muted mt-2"><em>This is a general overview, not legal advice. Consult a licensed attorney or your state real estate commission for guidance on your specific situation.</em></p>
             </div>

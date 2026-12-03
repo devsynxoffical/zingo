@@ -1,12 +1,15 @@
 @php
     $verdictClass = ['Yes' => 'rl-yes', 'Limited' => 'rl-lim', 'No' => 'rl-no', 'Not addressed' => 'rl-na'];
     // columns for the comparison table: index into $tasks
-    $cols = [1 => 'Cold calls', 3 => 'Showings', 4 => 'Open houses', 7 => 'Commission pay'];
+    $cols = [0 => 'Scheduling', 1 => 'Cold calls', 2 => 'Property questions', 3 => 'Showings', 4 => 'Open houses', 5 => 'MLS entry', 6 => 'Contract paperwork', 7 => 'Commission pay'];
     $faqs = [
         ['What can an unlicensed real estate assistant do?', 'In most states an unlicensed assistant can do administrative and clerical work under a licensed agent or broker: answering and forwarding calls, scheduling appointments, entering data into the CRM, preparing documents and marketing for the licensee to approve, tracking deadlines and keeping files in order. The exact list depends on the state.'],
         ['Can an unlicensed assistant show property?', 'Generally no. Texas, Florida, California, New York and North Carolina treat showing property for sale as licensed activity. Colorado is an exception: an administrative professional may show property if the seller or listing broker authorizes it, and North Carolina allows showing rentals the broker manages.'],
         ['Can an unlicensed assistant make cold calls?', 'It depends on the state. Texas does not allow unlicensed assistants to call people to find out whether they want to buy, sell or lease. California allows limited cold contacting to gauge general interest with the broker&#39;s consent. Many states do not address it, so treat prospecting as licensed work unless your broker confirms otherwise.'],
         ['Can an unlicensed assistant call leads in Texas?', 'Not to prospect. TREC says an unlicensed assistant may not call people to find out whether they want to buy, sell or lease, even just to set an appointment with an agent. The assistant may arrange a showing appointment for the license holder who will show the property and may confirm the advertised size, price and terms if they say they are unlicensed. See <a href="' . route('rules.state', 'texas') . '">Texas unlicensed assistant rules</a> for the full list and sources.'],
+        ['Can an unlicensed assistant hold an open house?', 'Only in a few states and only within limits. In Florida an unlicensed assistant may be present for security and to hand out brochures; California allows placing signs, greeting the public, handing out preprinted materials and arranging appointments with the licensee, with the principal&#39;s consent; Colorado allows open houses if the seller or listing broker authorizes it. In Texas hosting an open house is licensed activity. See each <a href="' . route('rules.state', 'florida') . '">state page</a> for details.'],
+        ['Can an unlicensed assistant enter listings in the MLS?', 'In Florida, yes: FREC&#39;s list of permitted activities includes submitting listings and changes to the MLS. In Texas, MLS data entry is allowed only at a license holder&#39;s direction. MLS rules on assistant logins vary, so follow your MLS policy and never share your own login.'],
+        ['Do these rules apply to virtual and offshore assistants?', 'Yes. A virtual assistant is an unlicensed assistant who works remotely, so the same state rules apply no matter where they are located. Most permitted work, such as CRM updates, scheduling, listing input and transaction paperwork, is done remotely anyway.'],
         ['Can an unlicensed assistant be paid a commission?', 'No. Florida, California, Texas and New York bar paying unlicensed people for licensed work or sharing commissions with them, and Colorado warns that closing-contingent pay may violate RESPA. Pay hourly or a salary.'],
         ['Who is responsible for what an unlicensed assistant does?', 'The licensed agent and the supervising broker. State regulators discipline licensees when an unlicensed assistant performs licensed activity, and the assistant can also face penalties.'],
     ];
@@ -63,7 +66,7 @@
                                 <span class="user">By : <a href="{{ route('editorial') }}">Zingo Assist Editorial Team</a></span>
                                 <span class="category two">Last reviewed: {{ $reviewed }}</span>
                             </div>
-                            <h1 class="title">Unlicensed Real Estate Assistant Rules by State</h1>
+                            <h1 class="title">What Can an Unlicensed Real Estate Assistant Do? Rules by State</h1>
 
                             <div class="guide-summary">
                                 <h2>Quick answer</h2>
@@ -95,6 +98,22 @@
                                 </table>
                             </div>
                             <p style="font-size:14px;">"Limited" means allowed only under conditions; "Not addressed" means the official guidance we reviewed does not cover it. Open each state for the details and sources.</p>
+
+                            <h2>What an unlicensed assistant can do, task by task</h2>
+                            <p>How the eight states treat each common assistant task, based on the official guidance linked on each state page.</p>
+                            <ul class="guide-list">
+                                @foreach ($tasks as $ti => $taskName)
+                                    @php
+                                        $by = [];
+                                        foreach ($states as $slug => $st) { $by[$st['tasks'][$ti][0]][] = '<a href="' . route('rules.state', $slug) . '">' . e($st['name']) . '</a>'; }
+                                    @endphp
+                                    <li><strong>{{ $taskName }}:</strong>
+                                        @foreach (['Yes' => 'allowed in', 'Limited' => 'limited in', 'No' => 'not allowed in', 'Not addressed' => 'not addressed in'] as $v => $label)
+                                            @if (!empty($by[$v])){{ $label }} {!! implode(', ', $by[$v]) !!}@if (!$loop->last && collect(array_slice(['Yes','Limited','No','Not addressed'], $loop->index + 1))->contains(fn ($x) => !empty($by[$x]))); @endif @endif
+                                        @endforeach
+                                    </li>
+                                @endforeach
+                            </ul>
 
                             <h2>The common ground in every state</h2>
                             <ul class="guide-list">
