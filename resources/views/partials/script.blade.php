@@ -14,10 +14,6 @@
 <script src="{{ asset('assets/js/jquery-3.6.0.min.js') }}"></script>
 <!-- bootstrap js -->
 <script src="{{ asset('assets/js/bootstrap.min.js') }}"></script>
-<!-- swipper js -->
-<script src="{{ asset('assets/js/swiper.min.js') }}"></script>
-<!-- lightcase js-->
-<script src="{{ asset('assets/js/lightcase.js') }}"></script>
 <!-- odometer js -->
 <script src="{{ asset('assets/js/odometer.min.js') }}"></script>
 <!-- viewport js -->
@@ -26,12 +22,8 @@
 <script src="{{ asset('assets/js/aos.js') }}"></script>
 <!-- nice select js -->
 <script src="{{ asset('assets/js/jquery.nice-select.js') }}"></script>
-<!-- isotope js -->
-<script src="{{ asset('assets/js/isotope.pkgd.min.js') }}"></script>
-<!-- tweenMax js -->
-<script src="{{ asset('assets/js/TweenMax.min.js') }}"></script>
 <!-- main -->
-<script src="{{ asset('assets/js/main.js') }}"></script>
+<script src="{{ asset('assets/js/main.js') }}?v={{ @filemtime(public_path('assets/js/main.js')) }}"></script>
 <script>
     // Lead forms use a native <select>; undo the theme's global nice-select styling on them.
     jQuery(function ($) { if ($.fn.niceSelect) { $('.lead-form select').niceSelect('destroy'); } });

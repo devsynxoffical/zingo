@@ -1,3 +1,6 @@
+// Swiper is not loaded (no sliders on the site); keep the slider setup below harmless.
+if (typeof window.Swiper === 'undefined') { window.Swiper = function () { return this; }; }
+
 (function ($) {
   "user strict";
 
@@ -16,9 +19,10 @@
 AOS.init();
 
 
-$('.video').lightcase();
-
-$('.img-popup').lightcase();
+if ($.fn.lightcase) {
+  $('.video').lightcase();
+  $('.img-popup').lightcase();
+}
 
 //Create Background Image
 (function background() {
@@ -122,27 +126,20 @@ var posX = 0,
 var mouseX = 0,
     mouseY = 0;
 
-TweenMax.to({}, 0.016, {
-  repeat: -1,
-  onRepeat: function() {
+// Custom cursor: only on devices with a real mouse, using requestAnimationFrame (no TweenMax).
+var hasFinePointer = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+if (hasFinePointer && cursor.length) {
+  (function moveCursor() {
     posX += (mouseX - posX) / 9;
     posY += (mouseY - posY) / 9;
-    
-    TweenMax.set(follower, {
-        css: {    
-        left: posX - 12,
-        top: posY - 12
-        }
-    });
-    
-    TweenMax.set(cursor, {
-        css: {    
-        left: mouseX,
-        top: mouseY
-        }
-    });
-  }
-});
+    follower.css({ left: posX - 12, top: posY - 12 });
+    cursor.css({ left: mouseX, top: mouseY });
+    window.requestAnimationFrame(moveCursor);
+  })();
+} else {
+  cursor.hide();
+  follower.hide();
+}
 
 $(document).on("mousemove", function(e) {
     mouseX = e.clientX;
@@ -661,7 +658,8 @@ $('.close-btn').on('click', function () {
   $('.menu-open').removeClass('open');
 });
 
-// init Isotope
+// init Isotope (only when the plugin and a .grid element exist)
+if ($.fn.isotope && $('.grid').length) {
 var $grid = $('.grid').isotope({
   // options
   itemSelector: '.grid-item',
@@ -713,6 +711,7 @@ function galleryMasonaryTwo(){
       $(this).addClass('active');
     });
   });
+}
 }
 
 /*-------------------------

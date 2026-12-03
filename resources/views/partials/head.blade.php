@@ -56,10 +56,6 @@
     <!-- favicon -->
     <link rel="icon" href="{{ asset('assets/images/fav.png') }}" type="image/png">
     <link rel="apple-touch-icon" href="{{ asset('assets/images/fav.png') }}">
-    <!-- swipper css link -->
-    <link rel="stylesheet" href="{{ asset('assets/css/swiper.min.css') }}">
-    <!-- lightcase css links -->
-    <link rel="preload" as="style" href="{{ asset('assets/css/lightcase.css') }}" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="{{ asset('assets/css/lightcase.css') }}"></noscript>
     <!-- odometer css link -->
     <link rel="preload" as="style" href="{{ asset('assets/css/odometer.css') }}" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="{{ asset('assets/css/odometer.css') }}"></noscript>
     <!-- line-awesome-icon css -->
