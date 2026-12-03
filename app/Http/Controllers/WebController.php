@@ -263,11 +263,12 @@ class WebController extends Controller
     {
         $d = $this->assistantRules();
         $st = $d['states'][$state] ?? abort(404);
-        $title = 'Unlicensed Assistant Rules in ' . $st['name'] . ' (2026)';
-        if (strlen($title . ' | Zingo Assist') < 60) {
+        // Per-state search titles/descriptions written around what people ask about that state.
+        $title = $st['seo_title'] ?? 'Unlicensed Assistant Rules in ' . $st['name'] . ' (2026)';
+        if (!isset($st['seo_title']) && strlen($title . ' | Zingo Assist') < 60) {
             $title .= ' | Zingo Assist';
         }
-        $meta = 'What an unlicensed real estate assistant may and may not do in ' . $st['name'] . ' under ' . $st['short'] . ' guidance, plus ' . $st['name'] . ' calling rules. Sources linked.';
+        $meta = $st['seo_meta'] ?? 'What an unlicensed real estate assistant may and may not do in ' . $st['name'] . ' under ' . $st['short'] . ' guidance, plus ' . $st['name'] . ' calling rules. Sources linked.';
 
         return view('rules.state', [
             'st' => $st, 'all' => $d['states'], 'tasks' => $d['tasks'], 'federal' => $d['federal'],

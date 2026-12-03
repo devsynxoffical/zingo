@@ -15,8 +15,8 @@
 
 @section('og_type', 'article')
 @section('og_image', asset('assets/images/blog/Observing Industry News.jpg'))
-@section('title', 'Unlicensed Real Estate Assistant Rules by State')
-@section('meta_description', 'What an unlicensed real estate assistant can and cannot do in 8 states: calls, showings, open houses, MLS, paperwork and pay, with official sources.')
+@section('title', 'What Can an Unlicensed Real Estate Assistant Do? By State')
+@section('meta_description', 'Can an unlicensed real estate assistant make calls, show homes or hold open houses? Rules for FL, TX, CA, GA, NC, AZ, NY and CO, with official sources.')
 
 @push('schema')
     @include('partials.schema-page', [

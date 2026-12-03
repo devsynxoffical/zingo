@@ -21,6 +21,8 @@ return [
 
         'florida' => [
             'name' => 'Florida', 'regulator' => 'Florida Real Estate Commission (FREC)', 'short' => 'FREC',
+            'seo_title' => 'What Can an Unlicensed Assistant Do in Florida? (2026)',
+            'seo_meta' => 'Florida unlicensed assistants can answer calls, book appointments and enter MLS data, but can\'t show homes or negotiate. FREC rules and call limits.',
             'summary' => 'Florida lets an unlicensed assistant handle administrative work under a licensee&#39;s supervision, and FREC&#39;s informal list of permitted activities includes answering and forwarding calls, scheduling appointments for the licensee, MLS input and assembling closing documents. An unlicensed assistant may not show property, negotiate or be paid a share of a commission (Florida Statutes 475.25). Cold calls are governed by the Florida Telephone Solicitation Act: calls only between 8 a.m. and 8 p.m. and no more than three calls in 24 hours on the same subject.',
             'tasks' => [
                 ['Yes', 'FREC&#39;s list allows scheduling appointments for the licensee to show listed property.'],
@@ -70,6 +72,8 @@ return [
 
         'texas' => [
             'name' => 'Texas', 'regulator' => 'Texas Real Estate Commission (TREC)', 'short' => 'TREC',
+            'seo_title' => 'Can an Unlicensed Assistant Call Leads in Texas? (2026)',
+            'seo_meta' => 'No. TREC says unlicensed assistants can\'t call to ask if someone wants to buy, sell or lease, even to set appointments. What they can do, with sources.',
             'summary' => 'Texas is one of the strictest states. TREC says an unlicensed assistant may not call people to find out whether they want to buy, sell or lease, even just to set an appointment with an agent; only license holders may solicit. An unlicensed assistant may do office work, data entry and contract typing at a license holder&#39;s direction, arrange showing appointments for the agent who will show, and confirm the advertised size, price and terms of a property if they say they are unlicensed.',
             'tasks' => [
                 ['Yes', 'May arrange a showing appointment for the license holder who will show the property.'],
@@ -92,6 +96,7 @@ return [
             'bodies' => ['rules.bodies.texas_calls'],
             'faqs' => [
                 
+        ['Can an unlicensed assistant call leads in Texas?', 'Not to qualify or prospect them. TREC says an unlicensed assistant may not call people to find out whether they want to buy, sell or lease, even when the person is an existing lead and the goal is only to set an appointment with an agent. An unlicensed assistant may call to arrange a showing time for the license holder who will show the property, and may confirm the advertised size, price and terms of a property if they say they are unlicensed. Qualifying calls must be made by a license holder.'],
         ['Can an unlicensed assistant make cold calls in Texas?', 'Not to prospect. TREC says an unlicensed assistant may not call people to find out whether they want to buy, sell or lease, even to set up an appointment with a license holder, because soliciting is licensed activity. Prospecting calls must be made by a license holder.'],
         ['Can an unlicensed assistant set appointments in Texas?', 'An unlicensed assistant may arrange a showing appointment for the license holder who will show the property. Calls whose purpose is to find out whether someone wants to buy, sell or lease are solicitation and need a license.'],
         ['Can an unlicensed assistant answer questions about a listing in Texas?', 'Yes, within limits. If the assistant identifies as unlicensed, TREC allows them to confirm the size, price and terms of a property that has been advertised. Other questions go to a license holder.'],
@@ -109,6 +114,8 @@ return [
 
         'california' => [
             'name' => 'California', 'regulator' => 'California Department of Real Estate (DRE)', 'short' => 'DRE',
+            'seo_title' => 'What Can an Unlicensed Assistant Do in California? 2026',
+            'seo_meta' => 'California DRE allows limited cold contacts to gauge interest, but no showings, soliciting a property or discussing price. Full task list and sources.',
             'summary' => 'California&#39;s DRE guidelines let unlicensed assistants do administrative work with the broker&#39;s knowledge and consent. They may make limited cold contacts to gauge general interest in a broker&#39;s services, but may not solicit a specific property, try to persuade anyone to use the broker, show property, or discuss price, terms or features. Paying an unlicensed person for licensed acts is unlawful.',
             'tasks' => [
                 ['Yes', 'May schedule appointments for the licensee.'],
@@ -147,6 +154,8 @@ return [
 
         'georgia' => [
             'name' => 'Georgia', 'regulator' => 'Georgia Real Estate Commission (GREC)', 'short' => 'GREC',
+            'seo_title' => 'Unlicensed Real Estate Assistant Rules in Georgia (2026)',
+            'seo_meta' => 'GREC Rule 520-1-.07: unlicensed assistants may do only ministerial work, and the firm needs a written agreement with each one. What\'s allowed, sourced.',
             'summary' => 'Georgia&#39;s rule on support personnel (GREC Rule 520-1-.07) says unlicensed staff may not perform any real estate brokerage activities and may do only ministerial duties that do not require discretion or their own judgment. The firm must have a written agreement with each assistant that sets out duties and pay. GREC&#39;s list of what support personnel may and may not do is not all-inclusive, so read the rule before assigning a task.',
             'tasks' => [
                 ['Limited', 'Ministerial scheduling is generally treated as support work; confirm against the rule.'],
@@ -184,6 +193,8 @@ return [
 
         'north-carolina' => [
             'name' => 'North Carolina', 'regulator' => 'North Carolina Real Estate Commission (NCREC)', 'short' => 'NCREC',
+            'seo_title' => 'What Can an Unlicensed Assistant Do in North Carolina?',
+            'seo_meta' => 'NCREC lets unlicensed assistants schedule showings, forward calls and handle closing documents, but not show homes for sale. Rentals differ. Sourced.',
             'summary' => 'North Carolina lets brokers use unlicensed assistants for administrative tasks that do not require a license, under the broker&#39;s supervision. NCREC&#39;s guidance allows forwarding calls and texts, scheduling showings, getting keys, handling closing documents and answering basic questions from the broker&#39;s promotional materials. Showing property for sale to buyers requires a license; showing rentals the broker manages to prospective tenants is allowed.',
             'tasks' => [
                 ['Yes', 'May schedule showings.'],
@@ -223,6 +234,8 @@ return [
 
         'arizona' => [
             'name' => 'Arizona', 'regulator' => 'Arizona Department of Real Estate (ADRE)', 'short' => 'ADRE',
+            'seo_title' => 'What Can an Unlicensed Assistant Do in Arizona? (2026)',
+            'seo_meta' => 'Arizona SPS 2025.02: unlicensed assistants may do clerical work like phones and messages under supervision, nothing that needs a license. With sources.',
             'summary' => 'Arizona&#39;s Substantive Policy Statement 2025.02 defines an unlicensed assistant as someone hired by a licensee who does not perform any activity that requires a license, and requires the employing broker to keep written policies so assistants stay within that line. Clerical work such as answering phones and forwarding calls is allowed under supervision. Substantive policy statements are advisory, so read the current statement and your broker&#39;s policy.',
             'tasks' => [
                 ['Yes', 'An Arizona Attorney General opinion found unlicensed call-center staff could schedule rental viewings.'],
@@ -260,6 +273,8 @@ return [
 
         'new-york' => [
             'name' => 'New York', 'regulator' => 'New York Department of State, Division of Licensing Services', 'short' => 'NYS DOS',
+            'seo_title' => 'What Can an Unlicensed Assistant Do in New York? (2026)',
+            'seo_meta' => 'NY Department of State: unlicensed assistants can answer phones, book showings for the agent, assemble closing papers and place signs. No commission split.',
             'summary' => 'The New York Department of State says unlicensed assistants may do office activities that do not require a license under Real Property Law section 440: answering phones, forwarding calls and taking messages, arranging appointments by phone for the licensee (including showings of listed property), assembling closing documents, typing and filing, preparing flyers for broker approval and placing or removing signs. Brokers may not share commissions with unlicensed staff, and the broker must train, supervise and control them.',
             'tasks' => [
                 ['Yes', 'May arrange appointments by phone for the licensee, including showings of listed property.'],
@@ -297,6 +312,8 @@ return [
 
         'colorado' => [
             'name' => 'Colorado', 'regulator' => 'Colorado Division of Real Estate', 'short' => 'Colorado DRE',
+            'seo_title' => 'Can an Unlicensed Assistant Hold an Open House in Colorado?',
+            'seo_meta' => 'Yes, if authorized: under CP-20, Colorado administrative professionals may show homes and hold open houses, but can\'t advise or negotiate. Full rules.',
             'summary' => 'Colorado treats assistants and transaction coordinators as Real Estate Administrative Professionals under Commission Position CP-20. They may do clerical work, complete forms prepared for and directed by a broker, and hand out preprinted, objective listing information the broker prepared; if the seller or listing broker authorizes it, they may also provide access, conduct showings or hold open houses. They may not independently complete standard forms, give opinions or advice, or negotiate, and must promptly say they are unlicensed.',
             'tasks' => [
                 ['Not addressed', 'Clerical work is allowed; scheduling is not named specifically.'],
@@ -318,6 +335,7 @@ return [
             ],
             'faqs' => [
                 ['What can an unlicensed real estate assistant do in Colorado?', 'Under Commission Position CP-20, clerical work, completing forms prepared for and directed by a broker, and handing out preprinted listing information the broker prepared. With the seller&#39;s or listing broker&#39;s authorization, they may also provide access, show property or hold open houses.'],
+                ['Can an unlicensed assistant hold an open house in Colorado?', 'Yes, if the seller or the listing broker authorizes it. Under Commission Position CP-20, a Real Estate Administrative Professional may provide access, conduct showings and hold open houses with that authorization, but may not give opinions or advice, negotiate, or independently complete standard forms, and must promptly say they are unlicensed.'],
                 ['Does a transaction coordinator need a license in Colorado?', 'Not to do the work CP-20 allows. Transaction coordinators are named as Real Estate Administrative Professionals, who may not negotiate, give opinions or independently complete standard forms.'],
                 ['Must a Colorado assistant say they are unlicensed?', 'Yes. CP-20 requires prompt disclosure that the person is not licensed.'],
                 ['Can a Colorado assistant be paid per closing?', 'CP-20 warns that payments contingent on closing may violate RESPA. Pay hourly or a salary.'],
