@@ -311,7 +311,7 @@
 
 </div><!-- /.cp-page -->
 
-<a href="#" class="scrollToTop" aria-label="Scroll to top"><i class="las la-angle-double-up"></i></a>
+<a href="#" class="scrollToTop" aria-label="Scroll to top"><i class="fas fa-angle-double-up"></i></a>
 
 
     <script>

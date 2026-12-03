@@ -57,7 +57,7 @@
 
 
     <!--~~~~~~~ Start Scroll-To-Top~~~~~~-->
-    <a href="#" class="scrollToTop" aria-label="Scroll to top"><i class="las la-angle-double-up"></i></a>
+    <a href="#" class="scrollToTop" aria-label="Scroll to top"><i class="fas fa-angle-double-up"></i></a>
     <!--~~~~~ End Scroll-To-Top~~~~~~-->
 
     <section class="blog-section ptb-120">

@@ -1,3 +1,5 @@
+/* NOTE: the site loads style.min.css. After editing this file run:
+   python3 scripts/minify_css.py public/assets/css/style.css public/assets/css/style.min.css */
 @charset "UTF-8";
 
 /*--------------------------------------------------------------

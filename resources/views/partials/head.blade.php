@@ -60,16 +60,14 @@
     <link rel="preload" as="style" href="{{ asset('assets/css/odometer.css') }}" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="{{ asset('assets/css/odometer.css') }}"></noscript>
     <!-- line-awesome-icon css -->
     <link rel="preload" as="style" href="{{ asset('assets/css/icomoon.css') }}" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="{{ asset('assets/css/icomoon.css') }}"></noscript>
-    <!-- line-awesome-icon css -->
-    <link rel="preload" as="style" href="{{ asset('assets/css/line-awesome.min.css') }}" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="{{ asset('assets/css/line-awesome.min.css') }}"></noscript>
-    <!-- animate.css -->
-    <link rel="preload" as="style" href="{{ asset('assets/css/animate.css') }}" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="{{ asset('assets/css/animate.css') }}"></noscript>
+    <!-- only the animate.css keyframes the theme uses (full animate.css and line-awesome removed) -->
+    <link rel="stylesheet" href="{{ $assetVersion('assets/css/animate-lite.css') }}">
     <!-- aos.css -->
     <link rel="stylesheet" href="{{ asset('assets/css/aos.css') }}">
     <!-- nice select css -->
     <link rel="preload" as="style" href="{{ asset('assets/css/nice-select.css') }}" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="{{ asset('assets/css/nice-select.css') }}"></noscript>
     <!-- main style css link -->
-    <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
+    <link rel="stylesheet" href="{{ $assetVersion('assets/css/style.min.css') }}">
 
     <link rel="stylesheet" href="{{ $assetVersion('assets/custom/custom.css') }}">
 

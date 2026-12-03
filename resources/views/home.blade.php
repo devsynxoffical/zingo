@@ -153,7 +153,7 @@
 
 
     <!--~~~~~~~~ Start Scroll-To-Top ~~~~~~~~~-->
-    <a href="#" class="scrollToTop" aria-label="Scroll to top"><i class="las la-angle-double-up"></i></a>
+    <a href="#" class="scrollToTop" aria-label="Scroll to top"><i class="fas fa-angle-double-up"></i></a>
     <!--~~~~~ End Scroll-To-Top ~~~~~~~~-->
 
 
@@ -432,7 +432,7 @@
                                         <!--<div class="choose-video-btn">-->
                                         <!--    <a class="video" data-rel="lightcase:myCollection"-->
                                         <!--        href="https://www.youtube.com/embed/6zsr22OeF2I">-->
-                                        <!--        <i class="las la-video"></i>-->
+                                        <!--        <i class="fas fa-video"></i>-->
                                         <!--    </a>-->
                                         <!--</div>-->
                                     </div>
