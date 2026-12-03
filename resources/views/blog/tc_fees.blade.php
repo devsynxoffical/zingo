@@ -2,6 +2,8 @@
     $faqs = [
         ['How much does a transaction coordinator charge per file?', 'Most independent transaction coordinators charge a flat fee of about $300 to $600 per closed file in 2026, with $400 to $500 the most commonly quoted range. Licensed coordinators and complex files can cost more.'],
         ['Who pays the transaction coordinator fee?', 'Usually whoever hired the coordinator: the agent, the team or the brokerage. Some agents pass the cost to their client as a separate admin or transaction fee. That only works if it is disclosed and agreed in writing, and it should appear on the closing statement.'],
+        ['Is the transaction coordinator fee only paid at closing?', 'Often, but not always. Many per-file coordinators collect their fee at closing, sometimes through the closing statement, while others charge part of it up front or a smaller cancellation fee if the file falls through. Hourly and monthly virtual coordinators are paid for their time whether or not a deal closes.'],
+        ['How do transaction coordinators price their services?', 'Most independent coordinators charge a flat fee per closed file, commonly about $300 to $600 in 2026. Some price listing-side setup as a separate, smaller package, add a cancellation fee for files that do not close, or sell hourly or monthly plans to teams with steady volume.'],
         ['Do transaction coordinators get paid if the deal falls through?', 'It depends on the agreement. Many per-file coordinators are paid only at closing, while others charge a smaller cancellation or onboarding fee for files that do not close. Ask before you sign.'],
         ['Is it cheaper to pay per file or hire an hourly virtual transaction coordinator?', 'Per file is simpler when you close a few deals a month. Once you close about four or more a month, an hourly or monthly virtual coordinator who runs every file is usually cheaper, and the same person can also handle listing and admin work.'],
         ['Is a transaction coordinator fee the same for the listing side and the buyer side?', 'Often it is the same flat fee per side. Some coordinators price listing-side setup as a separate, lower package and charge the full fee from contract to close. Dual-agency files are usually billed per side.'],
@@ -11,8 +13,8 @@
 
 @section('og_type', 'article')
 @section('og_image', asset('assets/images/blog/Report Preparations and Presentations.jpg'))
-@section('title', 'Transaction Coordinator Fees in 2026: What TCs Charge')
-@section('meta_description', 'What transaction coordinators charge in 2026: per-file and hourly fees, listing vs buyer side, who pays, cancellations and when hourly costs less.')
+@section('title', 'Transaction Coordinator Fees 2026: How Much TCs Charge')
+@section('meta_description', 'How much transaction coordinators charge in 2026: per-file and hourly fees, who pays, whether the fee is paid only at closing, and when hourly costs less.')
 
 @push('schema')
     @include('partials.schema-page', [
@@ -21,6 +23,7 @@
         'description' => 'Per-file and hourly transaction coordinator fees, listing vs buyer side pricing, who pays and when an hourly coordinator costs less.',
         'breadcrumbs' => [['Blog', route('blog')]],
         'datePublished' => '2026-11-25',
+        'dateModified' => '2026-12-03',
         'image' => asset('assets/images/blog/Report Preparations and Presentations.jpg'),
         'faqs' => $faqs,
     ])
@@ -61,7 +64,7 @@
                         <div class="blog-content">
                             <div class="blog-post-meta">
                                 <span class="user">By : <a href="{{ route('editorial') }}">Zingo Assist Editorial Team</a></span>
-                                <span class="category two">November 25, 2026</span>
+                                <span class="category two">Updated December 3, 2026</span>
                             </div>
                             <h1 class="title">Transaction Coordinator Fees in 2026: What TCs Charge</h1>
 

@@ -2,6 +2,7 @@
     $faqs = [
         ['How much does a real estate virtual assistant cost per hour?', 'Offshore real estate virtual assistants commonly cost about $8 to $15 per hour, while US-based assistants typically cost about $25 to $45 per hour. Specialized roles such as experienced ISAs or transaction coordinators sit at the higher end of each range.'],
         ['How much does a real estate ISA virtual assistant cost?', 'An offshore inside sales agent (ISA) through a managed agency commonly costs about $8 to $15 per hour, with strong spoken English and objection handling at the top of that range: roughly $640 to $1,200 a month part-time (80 hours) or $1,300 to $2,400 a month full-time. A US-based ISA usually costs $25 to $45 per hour. Budget another $50 to $300 a month for a dialer seat and data.'],
+        ['How much does an offshore real estate virtual assistant cost?', 'Through a managed agency, an offshore real estate virtual assistant commonly costs about $8 to $15 per hour: roughly $640 to $1,200 a month for about 80 hours (part-time) or $1,300 to $2,400 a month for about 160 hours (full-time). Marketplace freelancers can be cheaper, about $5 to $12 per hour, but you handle vetting, training and replacement yourself.'],
         ['How much does a full-time real estate VA cost per month?', 'A full-time (about 160 hours a month) offshore real estate VA through a managed agency commonly costs around $1,300 to $2,400 per month. A full-time US-based assistant usually costs $4,000 or more per month.'],
         ['What do real estate virtual assistant monthly packages look like?', 'Most agencies sell a monthly block of hours rather than per task. A part-time package of about 80 hours a month typically runs about $640 to $1,200 with a managed offshore agency, and a full-time package of about 160 hours about $1,300 to $2,400. A full-time US-based assistant usually costs about $4,000 to $7,200 a month. Before you compare packages, check what each includes: training, a backup or replacement assistant, software seats, unused-hour rollover and the minimum contract term.'],
         ['How much does a real estate virtual assistant make?', 'In the US, ZipRecruiter reports an average of about $24.40 per hour for virtual real estate assistants (May 2026), with most postings between about $20 and $30 per hour. That is the assistant\'s pay. An agency rate is higher than the pay of a comparable assistant because it also covers recruiting, training, management and backup cover.'],
@@ -14,8 +15,8 @@
 
 @section('og_type', 'article')
 @section('og_image', asset('assets/images/blog/need a VA.jpg'))
-@section('title', 'Real Estate Virtual Assistant Cost in 2026: Rates & ROI')
-@section('meta_description', 'How much does a real estate virtual assistant cost in 2026? Hourly and monthly rates for offshore and US-based VAs, what drives price, hidden costs, ROI.')
+@section('title', 'Real Estate Virtual Assistant Pricing & Cost in 2026')
+@section('meta_description', 'Real estate virtual assistant pricing in 2026: hourly rates, part-time and full-time monthly packages, offshore vs US, ISA pricing, hidden costs and ROI.')
 
 
 @push('schema')
@@ -25,6 +26,7 @@
         'description' => 'Hourly and monthly rates for offshore and US-based real estate virtual assistants, what drives the price, hidden costs and how to calculate ROI.',
         'breadcrumbs' => [['Blog', route('blog')]],
         'datePublished' => '2026-11-17',
+        'dateModified' => '2026-12-03',
         'image' => asset('assets/images/blog/need a VA.jpg'),
         'faqs' => $faqs,
     ])
@@ -65,7 +67,7 @@
                         <div class="blog-content">
                             <div class="blog-post-meta">
                                 <span class="user">By : <a href="{{ route('editorial') }}">Zingo Assist Editorial Team</a></span>
-                                <span class="category two">November 17, 2026</span>
+                                <span class="category two">Updated December 3, 2026</span>
                             </div>
                             <h1 class="title">How Much Does a Real Estate Virtual Assistant Cost in 2026?</h1>
 
@@ -76,7 +78,7 @@
 
                             <p>Hiring help is usually the moment an agent's business stops being capped by their own hours. But "how much does a real estate VA cost?" has a frustratingly wide answer online. This guide breaks the price down by hiring model, role and hours, shows the hidden costs most people forget, and gives you a simple way to work out whether an assistant will pay for itself.</p>
 
-                            <h2>Real estate virtual assistant rates at a glance</h2>
+                            <h2>Real estate virtual assistant pricing at a glance</h2>
                             <p>These are typical market ranges for US clients in 2026, based on published pricing from VA agencies and freelance marketplaces. Your quote will vary with experience, hours and contract length.</p>
                             <div class="guide-table-wrap">
                                 <table class="guide-table">
@@ -90,6 +92,20 @@
                                 </table>
                             </div>
                             <p class="guide-note" style="border:0;padding-top:0;margin-top:0;">Ranges are indicative market benchmarks, not Zingo Assist pricing. <a href="{{ route('contact') }}">Request a quote</a> for your exact scope.</p>
+
+                            <h2>Monthly pricing by hours: part-time vs full-time</h2>
+                            <p>Most agencies price real estate VAs as a monthly block of hours. Using the hourly ranges above:</p>
+                            <div class="guide-table-wrap">
+                                <table class="guide-table">
+                                    <thead><tr><th>Package</th><th>Hours per month</th><th>Managed offshore ($8 – $15/hr)</th><th>US-based ($25 – $45/hr)</th></tr></thead>
+                                    <tbody>
+                                        <tr><td>Part-time (about 20 hrs/week)</td><td>≈ 80</td><td>$640 – $1,200</td><td>$2,000 – $3,600</td></tr>
+                                        <tr><td>Three-quarter time (about 30 hrs/week)</td><td>≈ 120</td><td>$960 – $1,800</td><td>$3,000 – $5,400</td></tr>
+                                        <tr><td>Full-time (about 40 hrs/week)</td><td>≈ 160</td><td>$1,300 – $2,400</td><td>$4,000 – $7,200</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <p class="guide-note" style="border:0;padding-top:0;margin-top:0;">Calculated from the market ranges above for budgeting, not a Zingo Assist price list. Many agents start part-time and add hours once the assistant knows their systems.</p>
 
                             <h2>Cost by role: admin VA, ISA and transaction coordinator</h2>
                             <p>The work you delegate matters as much as where the assistant lives. Specialized roles take longer to train and carry more responsibility, so they cost more.</p>
