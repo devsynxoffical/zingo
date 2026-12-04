@@ -150,7 +150,7 @@
 @endphp
 @extends('layout.main')
 
-@section('title', 'Real Estate Inside Sales Agent (ISA) Services | Zingo Assist')
+@section('title', 'Outsourced Real Estate ISA Services | Zingo Assist')
 @section('meta_description', 'Outsourced real estate ISA services: inside sales agents who call new leads fast, qualify buyers and sellers and book appointments. Free 2-day trial.')
 
 @push('css')
