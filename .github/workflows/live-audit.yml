@@ -4,16 +4,42 @@ name: Live site audit (read-only)
 # metadata, redirects, and Google PageSpeed Insights (lab + real-user field data).
 on:
   workflow_dispatch:
+    inputs:
+      paths:
+        description: "Space-separated paths to audit (empty = default list)"
+        required: false
+        default: ""
+      checks:
+        description: "Optional live content checks separated by ';' : /path|text that must appear in the page"
+        required: false
+        default: ""
 
 jobs:
   audit:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - name: Status, timing and live metadata
+      - name: Verify specific live changes
+        if: ${{ inputs.checks != '' }}
+        env:
+          CHECKS: ${{ inputs.checks }}
         run: |
           UA="Mozilla/5.0 (compatible; zingo-audit/1.0)"
-          for p in / /real-estate-virtual-assistant /real-estate-isa-services /real-estate-cold-calling-services /wholesale-real-estate-cold-calling /real-estate-transaction-coordinator-services /virtual-property-management-services /our-services /contact-us /faq /blog/real-estate-virtual-assistant-cost /real-estate-virtual-assistant-tampa-st-petersburg-fl /listing-coordinator-virtual-assistant /expired-fsbo-cold-calling-services /real-estate-va-roi-calculator /sitemap.xml /robots.txt /llms.txt; do
+          printf '%s\n' "$CHECKS" | tr ';' '\n' | while IFS= read -r line; do
+            [ -z "$line" ] && continue
+            path="${line%%|*}"; text="${line#*|}"
+            curl -s -A "$UA" "https://zingoassist.us${path}?nocache=$(date +%s)" -o check.html
+            if grep -qF -- "$text" check.html; then echo "LIVE OK   $path | $text"; else echo "LIVE MISS $path | $text"; echo miss >> misses.txt; fi
+          done
+          if [ -f misses.txt ]; then echo "Some live checks failed"; exit 1; fi
+      - name: Status, timing and live metadata
+        env:
+          AUDIT_PATHS: ${{ inputs.paths }}
+        run: |
+          UA="Mozilla/5.0 (compatible; zingo-audit/1.0)"
+          DEFAULT_PATHS="/ /real-estate-virtual-assistant /real-estate-isa-services /real-estate-cold-calling-services /wholesale-real-estate-cold-calling /real-estate-transaction-coordinator-services /virtual-property-management-services /our-services /contact-us /faq /blog/real-estate-virtual-assistant-cost /real-estate-virtual-assistant-tampa-st-petersburg-fl /listing-coordinator-virtual-assistant /expired-fsbo-cold-calling-services /real-estate-va-roi-calculator /sitemap.xml /robots.txt /llms.txt"
+          PATHS="${AUDIT_PATHS:-$DEFAULT_PATHS}"
+          for p in $PATHS; do
             curl -s -o page.html -A "$UA" -w "%{http_code} ttfb=%{time_starttransfer}s total=%{time_total}s size=%{size_download}B enc=%header{content-encoding} cache=%header{cache-control}" "https://zingoassist.us$p" > meta.txt
             title=$(grep -o '<title>[^<]*' page.html | head -1 | sed 's/<title>//')
             robots=$(grep -o '<meta name="robots" content="[^"]*"' page.html | head -1 | sed 's/.*content="//;s/"$//')
