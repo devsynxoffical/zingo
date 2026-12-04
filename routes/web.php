@@ -24,6 +24,7 @@ Route::controller(WebController::class)->group(function () {
     Route::get('/blog/real-estate-virtual-assistant-tasks-checklist', 're_va_tasks_checklist')->name('blog.re_va_tasks_checklist');
     Route::get('/blog/transaction-coordinator-vs-virtual-assistant', 'tc_vs_va')->name('blog.tc_vs_va');
     Route::get('/blog/property-management-virtual-assistant-cost', 'pm_va_cost')->name('blog.pm_va_cost');
+    Route::get('/blog/property-management-virtual-assistant-tasks', 'pm_va_tasks')->name('blog.pm_va_tasks');
     Route::get('/blog/transaction-coordinator-fees', 'tc_fees')->name('blog.tc_fees');
     Route::get('/blog/real-estate-virtual-assistant-sop-template', 're_va_sop')->name('blog.re_va_sop');
     Route::get('/blog/seo-strategies', 'seo_strategies')->name('blog.seo_strategies');

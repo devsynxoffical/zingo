@@ -133,7 +133,7 @@
                 <p class="sp-about-text">
                     Virtual Property Management Services help property owners and managers oversee their rental or commercial properties remotely. These services are especially useful for landlords managing multiple properties, remote real estate investors, or busy property managers who need support with daily tasks.
                 </p>
-                <p class="sp-about-text zingo-related"><strong>Need help beyond rentals? Our <a href="{{ route('service.real_estate_virtual_assistant') }}">real estate virtual assistants</a> also handle CRM, listings and lead follow-up, and our <a href="{{ route('location.tampa_st_petersburg') }}">St. Petersburg team</a> supports Tampa Bay landlords.</strong></p>
+                <p class="sp-about-text zingo-related"><strong>Need help beyond rentals? Our <a href="{{ route('service.real_estate_virtual_assistant') }}">real estate virtual assistants</a> also handle CRM, listings and lead follow-up, and our <a href="{{ route('location.tampa_st_petersburg') }}">St. Petersburg team</a> supports Tampa Bay landlords. See the <a href="{{ route('blog.pm_va_tasks') }}">25 tasks property managers hand to a virtual assistant</a>.</strong></p>
                 <p class="sp-about-text">
                     ZingoAssist solves common property management challenges, including:
                 </p>

@@ -283,6 +283,24 @@
                 </div>
 
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+                    <a href="{{ route('blog.pm_va_tasks') }}" class="bp-post-card">
+                        <div class="bp-post-img">
+                            <img src="{{ asset('assets/images/blog/Organizing Meetings and Appointments.jpg') }}" alt="25 Tasks to Give a Property Management Virtual Assistant" loading="lazy">
+                            <div class="bp-post-category">Real Estate</div>
+                        </div>
+                        <div class="bp-post-body">
+                            <div class="bp-post-meta-sm">
+                                <span><i class="fas fa-calendar"></i> Dec 4, 2026</span>
+                                <span><i class="fas fa-clock"></i> 7 min read</span>
+                            </div>
+                            <h3 class="bp-post-title">25 Tasks to Give a Property Management Virtual Assistant</h3>
+                            <p class="bp-post-excerpt">Tenant calls, maintenance, leasing, rent reminders and owner reports, plus what to keep in-house and a 30-day handoff plan.</p>
+                            <span class="bp-post-link">Read More <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.pm_va_cost') }}" class="bp-post-card">
                         <div class="bp-post-img">
                             <img src="{{ asset('assets/images/blog/Managing Customer Relations.jpg') }}" alt="Property Management Virtual Assistant Cost in 2026" loading="lazy">

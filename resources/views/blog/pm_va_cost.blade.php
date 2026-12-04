@@ -127,6 +127,7 @@
 
                             <h2>Is a property management VA worth it?</h2>
                             <p>Start from the manager hours the assistant frees each week and what those hours are worth: new doors signed, faster turns, fewer missed calls and fewer owner complaints. Put your own numbers into the free <a href="{{ route('tool.va_roi_calculator') }}">VA ROI calculator</a>; it works for property management as well as sales roles.</p>
+                            <p>Not sure what to hand over first? See the <a href="{{ route('blog.pm_va_tasks') }}">25 tasks to give a property management virtual assistant</a>.</p>
                             <p>If you also run sales or acquisitions, compare this guide with our <a href="{{ route('blog.re_va_cost') }}">real estate virtual assistant pricing</a> guide and the <a href="{{ route('service.investor_va') }}">virtual assistant for real estate investors</a> page.</p>
 
                             <h2>How to keep the cost down</h2>

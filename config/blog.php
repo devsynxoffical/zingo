@@ -12,6 +12,7 @@ return [
         ['route' => 'blog.follow_up_boss_va', 'title' => "How Top Teams Use a Virtual Assistant in Follow Up Boss", 'image' => 'assets/images/blog/Report Preparations and Presentations.jpg', 'topic' => 're'],
         ['route' => 'blog.re_va_tasks_checklist', 'title' => "Real Estate Virtual Assistant Tasks Checklist (Free PDF)", 'image' => 'assets/images/blog/Feel Swamped With Work.jpg', 'topic' => 're'],
         ['route' => 'blog.re_va_sop', 'title' => "Real Estate Virtual Assistant SOP Template (8 Examples)", 'image' => 'assets/images/blog/Handling Administrative Tasks.jpg', 'topic' => 're'],
+        ['route' => 'blog.pm_va_tasks', 'title' => "25 Tasks to Give a Property Management Virtual Assistant", 'image' => 'assets/images/blog/Organizing Meetings and Appointments.jpg', 'topic' => 're'],
         ['route' => 'blog.pm_va_cost', 'title' => "Property Management Virtual Assistant Cost in 2026", 'image' => 'assets/images/blog/Managing Customer Relations.jpg', 'topic' => 're'],
         ['route' => 'blog.tc_fees', 'title' => "Transaction Coordinator Fees in 2026: What TCs Charge", 'image' => 'assets/images/blog/Report Preparations and Presentations.jpg', 'topic' => 're'],
         ['route' => 'blog.re_va_cost', 'title' => "How Much Does a Real Estate Virtual Assistant Cost in 2026?", 'image' => 'assets/images/blog/need a VA.jpg', 'topic' => 're'],
