@@ -32,6 +32,7 @@
                                         <li><a class="dropdown-item" href="{{ route('service.real_estate_isa') }}">Real Estate ISA Services</a></li>
                                         <li><a class="dropdown-item" href="{{ route('service.listing_coordinator') }}">Listing Coordinator</a></li>
                                         <li><a class="dropdown-item" href="{{ route('service.expired_fsbo_calling') }}">Expired &amp; FSBO Calling</a></li>
+                                        <li><a class="dropdown-item" href="{{ route('service.answering_service') }}">Real Estate Answering Service</a></li>
                                         <li><hr class="dropdown-divider"></li>
                                         <li><a class="dropdown-item" href="{{ route('service.cold_calling') }}">Real Estate Cold Calling</a></li>
                                         <li><a class="dropdown-item" href="{{ route('service.wholesale_cold_calling') }}">Wholesale Cold Calling</a></li>

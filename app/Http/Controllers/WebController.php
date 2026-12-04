@@ -334,6 +334,7 @@ class WebController extends Controller
             'service.real_estate_isa' => ['services.real_estate_isa', '0.9', 'monthly'],
             'service.listing_coordinator' => ['services.listing_coordinator', '0.8', 'monthly'],
             'service.expired_fsbo_calling' => ['services.expired_fsbo_calling', '0.8', 'monthly'],
+            'service.answering_service' => ['services.answering_service', '0.8', 'monthly'],
             'tool.va_roi_calculator' => ['tools.va_roi_calculator', '0.8', 'monthly'],
             'service.cold_calling' => ['services.cold_calling', '0.8', 'monthly'],
             'service.wholesale_cold_calling' => ['services.wholesale_cold_calling', '0.8', 'monthly'],

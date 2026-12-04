@@ -178,7 +178,7 @@ return [
         'title' => 'Zingo Assist services at a glance',
         'rows' => [
             ['Core focus', 'Remote virtual assistants for US real estate agents, teams, investors and property managers.'],
-            ['Real estate roles', '<a href="' . route('service.real_estate_virtual_assistant') . '">Real estate VA</a>, <a href="' . route('service.real_estate_isa') . '">ISA</a>, <a href="' . route('service.real_estate_transaction_coordinator') . '">transaction coordinator</a>, <a href="' . route('service.listing_coordinator') . '">listing coordinator</a>, <a href="' . route('service.virtual_property_management') . '">property management VA</a>, <a href="' . route('service.investor_va') . '">investor VA</a>.'],
+            ['Real estate roles', '<a href="' . route('service.real_estate_virtual_assistant') . '">Real estate VA</a>, <a href="' . route('service.real_estate_isa') . '">ISA</a>, <a href="' . route('service.real_estate_transaction_coordinator') . '">transaction coordinator</a>, <a href="' . route('service.listing_coordinator') . '">listing coordinator</a>, <a href="' . route('service.answering_service') . '">answering service</a>, <a href="' . route('service.virtual_property_management') . '">property management VA</a>, <a href="' . route('service.investor_va') . '">investor VA</a>.'],
             ['Calling and leads', '<a href="' . route('service.cold_calling') . '">Cold calling</a>, <a href="' . route('service.expired_fsbo_calling') . '">expired and FSBO calling</a>, <a href="' . route('service.wholesale_cold_calling') . '">wholesale calling</a>, <a href="' . route('service.lead_generation') . '">lead generation</a>.'],
             ['Business support', '<a href="' . route('service.crm_management') . '">Real estate CRM management</a> and administrative support for agents and teams.'],
             ['Typical cost', $cost],
@@ -206,6 +206,20 @@ return [
             ['Results', 'Assistant cost per month, your hours freed per month, break-even closings per year, extra closings per year and estimated net return per year.'],
             ['Pricing benchmarks', 'For typical hourly and monthly rates, see the <a href="' . route('blog.re_va_cost') . '">real estate virtual assistant cost guide</a>.'],
             ['Cost', 'Free, no sign-up.'],
+        ],
+    ],
+    'answering' => [
+        'title' => 'Real estate answering service at a glance',
+        'rows' => [
+            ['What it is', 'A dedicated virtual receptionist who answers your business line in your name, logs every caller in your CRM and books showings and consultations.'],
+            ['Best for', 'Agents and teams who miss calls during showings and appointments, and property managers with busy tenant and owner lines.'],
+            ['Typical tasks', 'Answering sign and listing calls, capturing buyer and seller details, booking showings, forwarding hot leads, logging maintenance requests, daily call summaries.'],
+            ['Billing', 'By the hour on a part-time or full-time plan, not per minute.'],
+            ['Typical cost', $cost],
+            ['Tools', 'Follow Up Boss, kvCORE / BoldTrail, Lofty, RingCentral, Google Voice, ShowingTime, Calendly.'],
+            ['Licensing', 'Questions about value, negotiation or contract terms go to the licensed agent. See <a href="' . route('rules.hub') . '">assistant rules by state</a>.'],
+            ['Coverage', $coverage],
+            ['Trial', $trial],
         ],
     ],
 ];
