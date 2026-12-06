@@ -57,7 +57,7 @@
                 <div class="col-xl-8 col-lg-10 mb-60">
                     <div class="blog-item details">
                         <div class="blog-thumb">
-                            <img src="{{ asset('assets/images/blog/Research.jpg') }}" alt="Transaction Coordinator vs Virtual Assistant: Which Do You Need?" fetchpriority="high" decoding="async">
+                            <img width="1600" height="900" src="{{ asset('assets/images/blog/Research.jpg') }}" alt="Transaction Coordinator vs Virtual Assistant: Which Do You Need?" fetchpriority="high" decoding="async">
                         </div>
                         <div class="blog-content">
                             <div class="blog-post-meta">

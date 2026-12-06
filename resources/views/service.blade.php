@@ -102,7 +102,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/lead_generation.png') }}" alt="Lead Generation" loading="lazy" decoding="async">
+                                <img width="700" height="700" src="{{ asset('assets/images/icon2/lead_generation.png') }}" alt="Lead Generation" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">01</span>
                         </div>
@@ -121,7 +121,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/cold_calling.png') }}" alt="Cold Calling" loading="lazy" decoding="async">
+                                <img width="700" height="700" src="{{ asset('assets/images/icon2/cold_calling.png') }}" alt="Cold Calling" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">02</span>
                         </div>
@@ -140,7 +140,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/app_dev.png') }}" alt="Web Development" loading="lazy" decoding="async">
+                                <img width="1000" height="572" src="{{ asset('assets/images/icon2/app_dev.png') }}" alt="Web Development" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">03</span>
                         </div>
@@ -159,7 +159,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/personal_assistance.png') }}" alt="Personal Assistance" loading="lazy" decoding="async">
+                                <img width="700" height="700" src="{{ asset('assets/images/icon2/personal_assistance.png') }}" alt="Personal Assistance" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">04</span>
                         </div>
@@ -178,7 +178,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/digital_marketing.png') }}" alt="Digital Marketing" loading="lazy" decoding="async">
+                                <img width="700" height="490" src="{{ asset('assets/images/icon2/digital_marketing.png') }}" alt="Digital Marketing" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">05</span>
                         </div>
@@ -197,7 +197,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/web_design.png') }}" alt="Graphic Design" loading="lazy" decoding="async">
+                                <img width="1172" height="875" src="{{ asset('assets/images/icon2/web_design.png') }}" alt="Graphic Design" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">06</span>
                         </div>
@@ -216,7 +216,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/seo.png') }}" alt="Search SEO" loading="lazy" decoding="async">
+                                <img width="700" height="523" src="{{ asset('assets/images/icon2/seo.png') }}" alt="Search SEO" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">07</span>
                         </div>
@@ -235,7 +235,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/app_dev.png') }}" alt="App Development" loading="lazy" decoding="async">
+                                <img width="1000" height="572" src="{{ asset('assets/images/icon2/app_dev.png') }}" alt="App Development" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">08</span>
                         </div>
@@ -254,7 +254,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/personal_assistance.png') }}" alt="Virtual Business Assistance" loading="lazy" decoding="async">
+                                <img width="700" height="700" src="{{ asset('assets/images/icon2/personal_assistance.png') }}" alt="Virtual Business Assistance" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">09</span>
                         </div>
@@ -273,7 +273,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/crm_managemnt.png') }}" alt="Virtual Property Management" loading="lazy" decoding="async">
+                                <img width="700" height="700" src="{{ asset('assets/images/icon2/crm_managemnt.png') }}" alt="Virtual Property Management" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">10</span>
                         </div>
@@ -292,7 +292,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/lead_generation.png') }}" alt="Transaction Coordination" loading="lazy" decoding="async">
+                                <img width="700" height="700" src="{{ asset('assets/images/icon2/lead_generation.png') }}" alt="Transaction Coordination" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">11</span>
                         </div>
@@ -311,7 +311,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/video_editing.png') }}" alt="Video Editing" loading="lazy" decoding="async">
+                                <img width="663" height="700" src="{{ asset('assets/images/icon2/video_editing.png') }}" alt="Video Editing" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">12</span>
                         </div>
@@ -330,7 +330,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/it_support.png') }}" alt="IT Support" loading="lazy" decoding="async">
+                                <img width="700" height="595" src="{{ asset('assets/images/icon2/it_support.png') }}" alt="IT Support" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">13</span>
                         </div>
@@ -349,7 +349,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/crm_managemnt.png') }}" alt="CRM Management" loading="lazy" decoding="async">
+                                <img width="700" height="700" src="{{ asset('assets/images/icon2/crm_managemnt.png') }}" alt="CRM Management" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">14</span>
                         </div>
@@ -368,7 +368,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/personal_assistance.png') }}" alt="Bookkeeping & Accounting" loading="lazy" decoding="async">
+                                <img width="700" height="700" src="{{ asset('assets/images/icon2/personal_assistance.png') }}" alt="Bookkeeping & Accounting" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">15</span>
                         </div>
@@ -386,7 +386,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/personal_assistance.png') }}" alt="Real Estate Virtual Assistant" loading="lazy" decoding="async">
+                                <img width="700" height="700" src="{{ asset('assets/images/icon2/personal_assistance.png') }}" alt="Real Estate Virtual Assistant" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">16</span>
                         </div>
@@ -404,7 +404,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/cold_calling.png') }}" alt="Wholesale Real Estate Cold Calling" loading="lazy" decoding="async">
+                                <img width="700" height="700" src="{{ asset('assets/images/icon2/cold_calling.png') }}" alt="Wholesale Real Estate Cold Calling" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">17</span>
                         </div>
@@ -422,7 +422,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/lead_generation.png') }}" alt="Real Estate ISA Services" loading="lazy" decoding="async">
+                                <img width="700" height="700" src="{{ asset('assets/images/icon2/lead_generation.png') }}" alt="Real Estate ISA Services" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">18</span>
                         </div>
@@ -440,7 +440,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/crm_managemnt.png') }}" alt="Listing Coordinator Virtual Assistant" loading="lazy" decoding="async">
+                                <img width="700" height="700" src="{{ asset('assets/images/icon2/crm_managemnt.png') }}" alt="Listing Coordinator Virtual Assistant" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">19</span>
                         </div>
@@ -458,7 +458,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/cold_calling.png') }}" alt="Expired &amp; FSBO Cold Calling" loading="lazy" decoding="async">
+                                <img width="700" height="700" src="{{ asset('assets/images/icon2/cold_calling.png') }}" alt="Expired &amp; FSBO Cold Calling" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">20</span>
                         </div>
@@ -476,7 +476,7 @@
                         <div class="os-card-accent"></div>
                         <div class="os-card-header">
                             <div class="os-card-icon">
-                                <img src="{{ asset('assets/images/icon2/lead_generation.png') }}" alt="Real Estate VA ROI Calculator" loading="lazy" decoding="async">
+                                <img width="700" height="700" src="{{ asset('assets/images/icon2/lead_generation.png') }}" alt="Real Estate VA ROI Calculator" loading="lazy" decoding="async">
                             </div>
                             <span class="os-card-number">21</span>
                         </div>
@@ -596,7 +596,7 @@
                     </div>
                     <div class="os-process-step-content">
                         <div class="os-process-step-icon">
-                            <img src="{{ asset('assets/images/icon/icon-22.png') }}" alt="Discover" loading="lazy" decoding="async">
+                            <img width="58" height="60" src="{{ asset('assets/images/icon/icon-22.png') }}" alt="Discover" loading="lazy" decoding="async">
                         </div>
                         <h3>Discover</h3>
                         <p>We begin by understanding your business needs, goals, and current operational processes. This discovery phase helps us identify areas where our Virtual Assistant Services can provide the most impact. We analyze workflows, assess challenges, and gather insights to design customized solutions.</p>
@@ -609,7 +609,7 @@
                     </div>
                     <div class="os-process-step-content">
                         <div class="os-process-step-icon">
-                            <img src="{{ asset('assets/images/icon/icon-23.png') }}" alt="Design" loading="lazy" decoding="async">
+                            <img width="59" height="53" src="{{ asset('assets/images/icon/icon-23.png') }}" alt="Design" loading="lazy" decoding="async">
                         </div>
                         <h3>Design</h3>
                         <p>Based on our findings, we create strategies and processes tailored to your requirements. Our design phase focuses on efficiency, scalability, and effectiveness, ensuring that our solutions integrate seamlessly with your existing operations.</p>
@@ -622,7 +622,7 @@
                     </div>
                     <div class="os-process-step-content">
                         <div class="os-process-step-icon">
-                            <img src="{{ asset('assets/images/icon/icon-24.png') }}" alt="Build" loading="lazy" decoding="async">
+                            <img width="57" height="55" src="{{ asset('assets/images/icon/icon-24.png') }}" alt="Build" loading="lazy" decoding="async">
                         </div>
                         <h3>Build</h3>
                         <p>In the implementation stage, we use proven tools, technologies, and best practices to execute solutions. Our team works closely with you to ensure every task, project, or process is built to deliver tangible business results.</p>
@@ -635,7 +635,7 @@
                     </div>
                     <div class="os-process-step-content">
                         <div class="os-process-step-icon">
-                            <img src="{{ asset('assets/images/icon/icon-25.png') }}" alt="Deliver" loading="lazy" decoding="async">
+                            <img width="48" height="49" src="{{ asset('assets/images/icon/icon-25.png') }}" alt="Deliver" loading="lazy" decoding="async">
                         </div>
                         <h3>Deliver</h3>
                         <p>Once completed, we ensure every solution is fully operational and optimized for performance. We provide ongoing support and monitoring to maintain efficiency, address challenges, and continuously improve outcomes.</p>

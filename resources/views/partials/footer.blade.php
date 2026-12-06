@@ -33,7 +33,7 @@
                     <div class="footer-column">
                         <div class="company-info">
                             <div class="footer-logo">
-                                <img src="{{ asset('assets/images/zingo-assist-logo-sm.png') }}" alt="Zingo Assist" class="logo-img" loading="lazy" decoding="async">
+                                <img width="336" height="121" src="{{ asset('assets/images/zingo-assist-logo-sm.png') }}" alt="Zingo Assist" class="logo-img" loading="lazy" decoding="async">
                             </div>
                             <p class="footer-description">
                                 Your trusted partner for virtual assistance and digital solutions. We help businesses grow with innovative services.

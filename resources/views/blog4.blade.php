@@ -19,19 +19,19 @@
     <!--~~~~~~~~~~~~ Start Banner ~~~~~~~~-->
     <section class="banner-section two inner">
         <div class="banner-element-four two">
-            <img src="{{ asset('assets/images/element/element-5.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="44" height="54" src="{{ asset('assets/images/element/element-5.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="banner-element-five two">
-            <img src="{{ asset('assets/images/element/element-7.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="29" height="28" src="{{ asset('assets/images/element/element-7.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="banner-element-nineteen two">
-            <img src="{{ asset('assets/images/element/element-6.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="48" height="44" src="{{ asset('assets/images/element/element-6.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="banner-element-twenty-two two">
-            <img src="{{ asset('assets/images/element/element-69.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="334" height="296" src="{{ asset('assets/images/element/element-69.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="banner-element-twenty-three two">
-            <img src="{{ asset('assets/images/element/element-70.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="436" height="455" src="{{ asset('assets/images/element/element-70.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="container">
             <div class="row justify-content-center align-items-center mb-30-none">
@@ -68,7 +68,7 @@
                         <div class="col-xl-12 mb-60">
                             <div class="blog-item details">
                                 <div class="blog-thumb">
-                                    <img src="{{ asset('assets/images/blog/What is Virtual Assistance.jpg') }}" alt="How to Become a Virtual Assistant: A Step-by-Step Guide" loading="lazy" decoding="async">
+                                    <img width="2240" height="1260" src="{{ asset('assets/images/blog/What is Virtual Assistance.jpg') }}" alt="How to Become a Virtual Assistant: A Step-by-Step Guide" loading="lazy" decoding="async">
                                 </div>
                                 <div class="blog-content">
                                     <div class="blog-post-meta">
@@ -81,20 +81,20 @@
                                     <p>Another case is when a company hires multiple such virtual assistants from different disciplines and forms an organization that reaches out to clients and gets work. This blog will provide you with a step-by-step guide on how to become a virtual assistant.</p>
                                     <h2>What is Virtual Assistance?</h2>
                                     <div class="blog-thumb">
-                                    <img src="{{ asset('assets/images/blog/What is Virtual Assistance.jpg') }}" alt="What is Virtual Assistance?" loading="lazy" decoding="async">
+                                    <img width="2240" height="1260" src="{{ asset('assets/images/blog/What is Virtual Assistance.jpg') }}" alt="What is Virtual Assistance?" loading="lazy" decoding="async">
                                 </div>
                                     <p>Before becoming a virtual assistant, one must know about this business. Virtual assistance is basically a business to which other businesses, personnel, or organizations outsource their tasks. These VAs not only provide administrative services such as scheduling appointments, handling communications, or calendar management but also include specialized tasks such as lead generation, cold calling, business development, and much more. Knowing what you might be asked of as a VA becomes essential before knowing how to become a virtual assistant.</p>
                                     <p>The VA business also depends highly on the network an executive of a business or an individual might have. The stronger the network, the better the clients and the higher the profitability. A strong network also helps develop a sound reputation in the industry, adding credibility to a VA’s business.</p>
                                     <h2>Steps to Become a Virtual Assistant</h2>
                                     <p>Following are listed vital considerations that one should take note of when becoming a virtual assistant.</p>
                                    <div class="blog-thumb">
-                                    <img src="{{ asset('assets/images/blog/How to Become a Virtual Assistant in 2024.jpg') }}" alt="Steps to Become a Virtual Assistant" loading="lazy" decoding="async">
+                                    <img width="2240" height="1260" src="{{ asset('assets/images/blog/How to Become a Virtual Assistant in 2024.jpg') }}" alt="Steps to Become a Virtual Assistant" loading="lazy" decoding="async">
                                 </div>
                                     <h3>Analyze what you can do</h3>
                                     <p>First, analyze the market around you and what kind of jobs people are looking for in that market through job portals, freelance websites, etc. Then, evaluate yourself based on your previous jobs, your skills, and what you are good at, and develop a marketable and relevant honest resume.</p>
                                    <h3>Enroll in Training Courses</h3>
                                     <div class="blog-thumb">
-                                    <img src="{{ asset('assets/images/blog/Enroll in Training Courses.jpg') }}" alt="Enroll in Training Courses" loading="lazy" decoding="async">
+                                    <img width="2240" height="1260" src="{{ asset('assets/images/blog/Enroll in Training Courses.jpg') }}" alt="Enroll in Training Courses" loading="lazy" decoding="async">
                                 </div>
                                     <p>The second step involves studying and analyzing a particular job's specific requirements. Once you have done that, you analyze where you lack. To compensate, you need to acquire the skills you might not have.</p>
                                     <p>This can be done by enrolling in online courses or taking physical classes. Luckily, there are online platforms like Coursera, Udemy, etc., that provide such services. You can choose from various courses and enroll in the one that suits you the most.</p>
@@ -103,7 +103,7 @@
                                           <h3>Develop an Online Presence</h3>
                                     <p>In today’s world, having an online presence is very important.</p>
                                     <div class="blog-thumb">
-                                    <img src="{{ asset('assets/images/blog/Develop an Online Presence.jpg') }}" alt="Develop an Online Presence" loading="lazy" decoding="async">
+                                    <img width="2240" height="1260" src="{{ asset('assets/images/blog/Develop an Online Presence.jpg') }}" alt="Develop an Online Presence" loading="lazy" decoding="async">
                                 </div>
                                     <p>Whether on the web or social media, you must be present to keep up. To become a virtual assistant in 2024, you must have an online presence for your business that highlights your skills, past experiences, and more. Your profile is your billboard. The profile should clearly illustrate the services you provide and appeal to the audience you are going for.</p>
                                     <h3>Start Scavenging for Clients</h3>
@@ -134,12 +134,12 @@
                                     <!--    <div class="row justify-content-center mb-20-none">-->
                                     <!--        <div class="col-xl-6 col-lg-6 col-md-6 mb-20">-->
                                     <!--            <div class="blog-widget-thumb">-->
-                                    <!--                <img src="{{ asset('assets/images/blog/blog-6.png') }}" alt="blog" loading="lazy" decoding="async">-->
+                                    <!--                <img width="370" height="267" src="{{ asset('assets/images/blog/blog-6.png') }}" alt="blog" loading="lazy" decoding="async">-->
                                     <!--            </div>-->
                                     <!--        </div>-->
                                     <!--        <div class="col-xl-6 col-lg-6 col-md-6 mb-20">-->
                                     <!--            <div class="blog-widget-thumb">-->
-                                    <!--                <img src="{{ asset('assets/images/blog/blog-5.png') }}" alt="blog" loading="lazy" decoding="async">-->
+                                    <!--                <img width="370" height="267" src="{{ asset('assets/images/blog/blog-5.png') }}" alt="blog" loading="lazy" decoding="async">-->
                                     <!--                <div class="blog-widget-video">-->
                                     <!--                    <div class="video-main">-->
                                     <!--                        <div class="promo-video">-->
@@ -199,7 +199,7 @@
                                     <!--                        <div class="swiper-slide">-->
                                     <!--                            <div class="blog-item">-->
                                     <!--                                <div class="blog-thumb">-->
-                                    <!--                                    <img src="{{ asset('assets/images/blog/blog-8.png') }}"-- loading="lazy" decoding="async">
+                                    <!--                                    <img width="370" height="267" src="{{ asset('assets/images/blog/blog-8.png') }}"-- loading="lazy" decoding="async">
                                     <!--                                        alt="blog">-->
                                     <!--                                </div>-->
                                     <!--                                <div class="blog-content">-->
@@ -218,7 +218,7 @@
                                     <!--                        <div class="swiper-slide">-->
                                     <!--                            <div class="blog-item">-->
                                     <!--                                <div class="blog-thumb">-->
-                                    <!--                                    <img src="{{ asset('assets/images/blog/blog-11.png') }}"-- loading="lazy" decoding="async">
+                                    <!--                                    <img width="370" height="267" src="{{ asset('assets/images/blog/blog-11.png') }}"-- loading="lazy" decoding="async">
                                     <!--                                        alt="blog">-->
                                     <!--                                </div>-->
                                     <!--                                <div class="blog-content">-->

@@ -59,7 +59,7 @@
                 <div class="col-xl-8 col-lg-10 mb-60">
                     <div class="blog-item details">
                         <div class="blog-thumb">
-                            <img src="{{ asset('assets/images/blog/Report Preparations and Presentations.jpg') }}" alt="Transaction coordinator reviewing fees and closing paperwork" fetchpriority="high" decoding="async">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Report Preparations and Presentations.jpg') }}" alt="Transaction coordinator reviewing fees and closing paperwork" fetchpriority="high" decoding="async">
                         </div>
                         <div class="blog-content">
                             <div class="blog-post-meta">

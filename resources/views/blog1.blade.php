@@ -32,19 +32,19 @@
     <!--~~~~~~~~~~~~ Start Banner ~~~~~~~~-->
     <section class="banner-section two inner">
         <div class="banner-element-four two">
-            <img src="{{ asset('assets/images/element/element-5.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="44" height="54" src="{{ asset('assets/images/element/element-5.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="banner-element-five two">
-            <img src="{{ asset('assets/images/element/element-7.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="29" height="28" src="{{ asset('assets/images/element/element-7.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="banner-element-nineteen two">
-            <img src="{{ asset('assets/images/element/element-6.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="48" height="44" src="{{ asset('assets/images/element/element-6.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="banner-element-twenty-two two">
-            <img src="{{ asset('assets/images/element/element-69.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="334" height="296" src="{{ asset('assets/images/element/element-69.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="banner-element-twenty-three two">
-            <img src="{{ asset('assets/images/element/element-70.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="436" height="455" src="{{ asset('assets/images/element/element-70.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="container">
             <div class="row justify-content-center align-items-center mb-30-none">
@@ -81,7 +81,7 @@
                         <div class="col-xl-12 mb-60">
                             <div class="blog-item details">
                                 <div class="blog-thumb">
-                                    <img src="{{ asset('assets/images/blog/Virtual Assistant vs In-House Employees Which is Best for Your Business.jpg') }}" alt="Virtual assistant supporting a growing business remotely" loading="lazy" decoding="async">
+                                    <img width="2240" height="1260" src="{{ asset('assets/images/blog/Virtual Assistant vs In-House Employees Which is Best for Your Business.jpg') }}" alt="Virtual assistant supporting a growing business remotely" loading="lazy" decoding="async">
                                 </div>
                                 <div class="blog-content">
                                     <div class="blog-post-meta">

@@ -48,7 +48,7 @@
                 <div class="row g-0 align-items-stretch">
                     <div class="col-lg-6">
                         <div class="bp-featured-img">
-                            <img src="{{ asset('assets/images/blog/Virtual Assistant vs In-House Employees Which is Best for Your Business.jpg') }}" alt="Featured Blog" loading="lazy" decoding="async">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Virtual Assistant vs In-House Employees Which is Best for Your Business.jpg') }}" alt="Featured Blog" loading="lazy" decoding="async">
                             <div class="bp-featured-badge">Featured</div>
                         </div>
                     </div>
@@ -87,7 +87,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.ten_signs_need_virtual_assistant') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/need a VA.jpg') }}" alt="10 signs you need a virtual assistant" loading="lazy" decoding="async">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/need a VA.jpg') }}" alt="10 signs you need a virtual assistant" loading="lazy" decoding="async">
                             <div class="bp-post-category">Virtual Assistant</div>
                         </div>
                         <div class="bp-post-body">
@@ -105,7 +105,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="50">
                     <a href="{{ route('blog.benefits_outsourcing_business_tasks') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/10 Tasks to Outsource to a Virtual Assistant Today.jpg') }}" alt="Benefits of outsourcing business tasks" loading="lazy" decoding="async">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/10 Tasks to Outsource to a Virtual Assistant Today.jpg') }}" alt="Benefits of outsourcing business tasks" loading="lazy" decoding="async">
                             <div class="bp-post-category">Outsourcing</div>
                         </div>
                         <div class="bp-post-body">
@@ -123,7 +123,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('rules.hub') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/Observing Industry News.jpg') }}" alt="What Can an Unlicensed Real Estate Assistant Do?" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Observing Industry News.jpg') }}" alt="What Can an Unlicensed Real Estate Assistant Do?" loading="lazy">
                             <div class="bp-post-category">Real Estate</div>
                         </div>
                         <div class="bp-post-body">
@@ -141,7 +141,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
                     <a href="{{ route('rules.state', 'texas') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/No Time for New Projects.jpg') }}" alt="Can an Unlicensed Assistant Make Cold Calls in Texas?" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/No Time for New Projects.jpg') }}" alt="Can an Unlicensed Assistant Make Cold Calls in Texas?" loading="lazy">
                             <div class="bp-post-category">Real Estate</div>
                         </div>
                         <div class="bp-post-body">
@@ -159,7 +159,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.tc_checklist') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/Need Help with specific Business Operations.jpg') }}" alt="Transaction Coordinator Checklist: Contract to Close" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Need Help with specific Business Operations.jpg') }}" alt="Transaction Coordinator Checklist: Contract to Close" loading="lazy">
                             <div class="bp-post-category">Real Estate</div>
                         </div>
                         <div class="bp-post-body">
@@ -177,7 +177,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
                     <a href="{{ route('blog.speed_to_lead') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/Handling Email Communication.jpg') }}" alt="Speed to Lead in Real Estate: How Fast Should You Respond?" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Handling Email Communication.jpg') }}" alt="Speed to Lead in Real Estate: How Fast Should You Respond?" loading="lazy">
                             <div class="bp-post-category">Real Estate</div>
                         </div>
                         <div class="bp-post-body">
@@ -195,7 +195,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.re_va_tasks_checklist') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/Feel Swamped With Work.jpg') }}" alt="Real Estate Virtual Assistant Tasks Checklist (Free PDF)" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Feel Swamped With Work.jpg') }}" alt="Real Estate Virtual Assistant Tasks Checklist (Free PDF)" loading="lazy">
                             <div class="bp-post-category">Real Estate</div>
                         </div>
                         <div class="bp-post-body">
@@ -213,7 +213,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
                     <a href="{{ route('blog.isa_scripts_expired_fsbo') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/Organizing Meetings and Appointments.jpg') }}" alt="ISA Scripts for Expired and FSBO Leads" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Organizing Meetings and Appointments.jpg') }}" alt="ISA Scripts for Expired and FSBO Leads" loading="lazy">
                             <div class="bp-post-category">Real Estate</div>
                         </div>
                         <div class="bp-post-body">
@@ -231,7 +231,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
                     <a href="{{ route('blog.follow_up_boss_va') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/Report Preparations and Presentations.jpg') }}" alt="How Top Teams Use a Virtual Assistant in Follow Up Boss" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Report Preparations and Presentations.jpg') }}" alt="How Top Teams Use a Virtual Assistant in Follow Up Boss" loading="lazy">
                             <div class="bp-post-category">Real Estate</div>
                         </div>
                         <div class="bp-post-body">
@@ -249,7 +249,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.isa_vs_va') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/Organizing Meetings and Appointments.jpg') }}" alt="Real Estate ISA vs Virtual Assistant: Which Do You Need?" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Organizing Meetings and Appointments.jpg') }}" alt="Real Estate ISA vs Virtual Assistant: Which Do You Need?" loading="lazy">
                             <div class="bp-post-category">Real Estate</div>
                         </div>
                         <div class="bp-post-body">
@@ -267,7 +267,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.re_va_sop') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/Handling Administrative Tasks.jpg') }}" alt="Real Estate Virtual Assistant SOP Template" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Handling Administrative Tasks.jpg') }}" alt="Real Estate Virtual Assistant SOP Template" loading="lazy">
                             <div class="bp-post-category">Real Estate</div>
                         </div>
                         <div class="bp-post-body">
@@ -285,7 +285,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.pm_va_tasks') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/Organizing Meetings and Appointments.jpg') }}" alt="25 Tasks to Give a Property Management Virtual Assistant" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Organizing Meetings and Appointments.jpg') }}" alt="25 Tasks to Give a Property Management Virtual Assistant" loading="lazy">
                             <div class="bp-post-category">Real Estate</div>
                         </div>
                         <div class="bp-post-body">
@@ -303,7 +303,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.pm_va_cost') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/Managing Customer Relations.jpg') }}" alt="Property Management Virtual Assistant Cost in 2026" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Managing Customer Relations.jpg') }}" alt="Property Management Virtual Assistant Cost in 2026" loading="lazy">
                             <div class="bp-post-category">Real Estate</div>
                         </div>
                         <div class="bp-post-body">
@@ -321,7 +321,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.tc_fees') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/Report Preparations and Presentations.jpg') }}" alt="Transaction Coordinator Fees in 2026" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Report Preparations and Presentations.jpg') }}" alt="Transaction Coordinator Fees in 2026" loading="lazy">
                             <div class="bp-post-category">Real Estate</div>
                         </div>
                         <div class="bp-post-body">
@@ -339,7 +339,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.re_va_cost') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/need a VA.jpg') }}" alt="How Much Does a Real Estate Virtual Assistant Cost in 2026?" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/need a VA.jpg') }}" alt="How Much Does a Real Estate Virtual Assistant Cost in 2026?" loading="lazy">
                             <div class="bp-post-category">Real Estate</div>
                         </div>
                         <div class="bp-post-body">
@@ -357,7 +357,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.tc_vs_va') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/Research.jpg') }}" alt="Transaction Coordinator vs Virtual Assistant: Which Do You Need?" loading="lazy">
+                            <img width="1600" height="900" src="{{ asset('assets/images/blog/Research.jpg') }}" alt="Transaction Coordinator vs Virtual Assistant: Which Do You Need?" loading="lazy">
                             <div class="bp-post-category">Real Estate</div>
                         </div>
                         <div class="bp-post-body">
@@ -375,7 +375,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('rules.state', 'florida') . '#cold-calling-laws' }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/Managing Customer Relations.jpg') }}" alt="Florida Real Estate Cold Calling Laws: TCPA, FTSA & DNC Guide" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Managing Customer Relations.jpg') }}" alt="Florida Real Estate Cold Calling Laws: TCPA, FTSA & DNC Guide" loading="lazy">
                             <div class="bp-post-category">Cold Calling</div>
                         </div>
                         <div class="bp-post-body">
@@ -393,7 +393,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="50">
                     <a href="{{ route('blog3') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/10 Tasks to Outsource to a Virtual Assistant Today.jpg') }}" alt="10 Tasks to Outsource to a Virtual Assistant Today" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/10 Tasks to Outsource to a Virtual Assistant Today.jpg') }}" alt="10 Tasks to Outsource to a Virtual Assistant Today" loading="lazy">
                             <div class="bp-post-category">Productivity</div>
                         </div>
                         <div class="bp-post-body">
@@ -411,7 +411,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('rules.state', 'florida') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/Handling Administrative Tasks.jpg') }}" alt="What Can an Unlicensed Real Estate Assistant Do in Florida?" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Handling Administrative Tasks.jpg') }}" alt="What Can an Unlicensed Real Estate Assistant Do in Florida?" loading="lazy">
                             <div class="bp-post-category">Real Estate</div>
                         </div>
                         <div class="bp-post-body">
@@ -429,7 +429,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.seo_strategies') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/need a VA.jpg') }}" alt="SEO Strategies That Zingo Assist Swears By for Small Businesses" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/need a VA.jpg') }}" alt="SEO Strategies That Zingo Assist Swears By for Small Businesses" loading="lazy">
                             <div class="bp-post-category">SEO</div>
                         </div>
                         <div class="bp-post-body">
@@ -447,7 +447,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="50">
                     <a href="{{ route('blog.free_va_trial') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/need a VA.jpg') }}" alt="Free 2-Day VA Trial: What to Expect from Zingo Assist" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/need a VA.jpg') }}" alt="Free 2-Day VA Trial: What to Expect from Zingo Assist" loading="lazy">
                             <div class="bp-post-category">Zingo Assist</div>
                         </div>
                         <div class="bp-post-body">
@@ -465,7 +465,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.web_dev_trends_2025') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/Virtual Assistant vs In-House Employees Which is Best for Your Business.jpg') }}" alt="Web Development Trends 2025: Stay Ahead with Zingo Assist" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Virtual Assistant vs In-House Employees Which is Best for Your Business.jpg') }}" alt="Web Development Trends 2025: Stay Ahead with Zingo Assist" loading="lazy">
                             <div class="bp-post-category">Web Development</div>
                         </div>
                         <div class="bp-post-body">
@@ -483,7 +483,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="50">
                     <a href="{{ route('blog.digital_marketing_budget') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/need a VA.jpg') }}" alt="Digital Marketing on a Budget: Zingo's 3-Step Guide" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/need a VA.jpg') }}" alt="Digital Marketing on a Budget: Zingo's 3-Step Guide" loading="lazy">
                             <div class="bp-post-category">Marketing</div>
                         </div>
                         <div class="bp-post-body">
@@ -501,7 +501,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
                     <a href="{{ route('blog.crm_powered_workflow') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/10 Tasks to Outsource to a Virtual Assistant Today.jpg') }}" alt="From Lead Generation to Sales: Zingo's CRM-Powered Workflow" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/10 Tasks to Outsource to a Virtual Assistant Today.jpg') }}" alt="From Lead Generation to Sales: Zingo's CRM-Powered Workflow" loading="lazy">
                             <div class="bp-post-category">CRM</div>
                         </div>
                         <div class="bp-post-body">
@@ -519,7 +519,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.va_vs_full_time') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/Virtual Assistant vs In-House Employees Which is Best for Your Business.jpg') }}" alt="Why Use a VA Instead of Hiring Full-Time Staff?" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Virtual Assistant vs In-House Employees Which is Best for Your Business.jpg') }}" alt="Why Use a VA Instead of Hiring Full-Time Staff?" loading="lazy">
                             <div class="bp-post-category">Business</div>
                         </div>
                         <div class="bp-post-body">
@@ -537,7 +537,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="50">
                     <a href="{{ route('blog.crm_management_2025') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/need a VA.jpg') }}" alt="What Is CRM Management and Why Every Business Needs It in 2025" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/need a VA.jpg') }}" alt="What Is CRM Management and Why Every Business Needs It in 2025" loading="lazy">
                             <div class="bp-post-category">CRM</div>
                         </div>
                         <div class="bp-post-body">
@@ -555,7 +555,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
                     <a href="{{ route('blog.website_redesign_checklist') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/10 Tasks to Outsource to a Virtual Assistant Today.jpg') }}" alt="The Ultimate Website Redesign Checklist for 2025" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/10 Tasks to Outsource to a Virtual Assistant Today.jpg') }}" alt="The Ultimate Website Redesign Checklist for 2025" loading="lazy">
                             <div class="bp-post-category">Web Design</div>
                         </div>
                         <div class="bp-post-body">
@@ -573,7 +573,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.seo_vs_ppc') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/Virtual Assistant vs In-House Employees Which is Best for Your Business.jpg') }}" alt="SEO vs PPC: Which Is Better for Your Business Growth in 2025?" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Virtual Assistant vs In-House Employees Which is Best for Your Business.jpg') }}" alt="SEO vs PPC: Which Is Better for Your Business Growth in 2025?" loading="lazy">
                             <div class="bp-post-category">SEO</div>
                         </div>
                         <div class="bp-post-body">
@@ -591,7 +591,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="50">
                     <a href="{{ route('blog.content_marketing_tips') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/need a VA.jpg') }}" alt="10 Smart Content Marketing Tips for Startups to Build Their Brand in 2025" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/need a VA.jpg') }}" alt="10 Smart Content Marketing Tips for Startups to Build Their Brand in 2025" loading="lazy">
                             <div class="bp-post-category">Marketing</div>
                         </div>
                         <div class="bp-post-body">
@@ -609,7 +609,7 @@
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
                     <a href="{{ route('blog.optimize_website_seo') }}" class="bp-post-card">
                         <div class="bp-post-img">
-                            <img src="{{ asset('assets/images/blog/10 Tasks to Outsource to a Virtual Assistant Today.jpg') }}" alt="How to Optimize a Website for SEO: A Step-by-Step Guide for 2025" loading="lazy">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/10 Tasks to Outsource to a Virtual Assistant Today.jpg') }}" alt="How to Optimize a Website for SEO: A Step-by-Step Guide for 2025" loading="lazy">
                             <div class="bp-post-category">SEO</div>
                         </div>
                         <div class="bp-post-body">

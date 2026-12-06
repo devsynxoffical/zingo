@@ -47,7 +47,7 @@
                 <div class="col-xl-8 col-lg-8 mb-60">
                     <div class="blog-item details">
                         <div class="blog-thumb">
-                            <img src="{{ asset('assets/images/blog/Virtual Assistant vs In-House Employees Which is Best for Your Business.jpg') }}" alt="Web Development Trends 2025: Stay Ahead with Zingo Assist" fetchpriority="high" decoding="async">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Virtual Assistant vs In-House Employees Which is Best for Your Business.jpg') }}" alt="Web Development Trends 2025: Stay Ahead with Zingo Assist" fetchpriority="high" decoding="async">
                         </div>
                         <div class="blog-content">
                             <div class="blog-post-meta">

@@ -85,7 +85,7 @@
             <div class="col-lg-5" data-aos="fade-right" data-aos-duration="700">
                 @if (!empty($page['overview']['image']))
                     <div class="lp-img-frame">
-                        <img src="{{ asset($page['overview']['image']) }}" alt="{{ $page['overview']['image_alt'] ?? $page['overview']['title'] }}" loading="lazy" decoding="async">
+                        @php $__s = @getimagesize(public_path($page['overview']['image'])); @endphp<img @if ($__s) width="{{ $__s[0] }}" height="{{ $__s[1] }}" @endif src="{{ asset($page['overview']['image']) }}" alt="{{ $page['overview']['image_alt'] ?? $page['overview']['title'] }}" loading="lazy" decoding="async">
                         @if (!empty($page['overview']['badge']))<div class="lp-img-badge"><i class="fas fa-star"></i> {{ $page['overview']['badge'] }}</div>@endif
                     </div>
                 @else
@@ -237,7 +237,7 @@
                 <div class="lp-tab-panel{{ $i === 0 ? ' is-active' : '' }}" id="tab-{{ $i }}" role="tabpanel">
                     <div class="row align-items-center g-4">
                         <div class="{{ !empty($t[3]) ? 'col-lg-7' : 'col-12' }}">{!! $t[2] !!}</div>
-                        @if (!empty($t[3]))<div class="col-lg-5"><img class="lp-tab-img" src="{{ asset($t[3]) }}" alt="{{ $t[1] }}" loading="lazy" decoding="async"></div>@endif
+                        @if (!empty($t[3]))<div class="col-lg-5">@php $__s = @getimagesize(public_path($t[3])); @endphp<img @if ($__s) width="{{ $__s[0] }}" height="{{ $__s[1] }}" @endif class="lp-tab-img" src="{{ asset($t[3]) }}" alt="{{ $t[1] }}" loading="lazy" decoding="async"></div>@endif
                     </div>
                 </div>
             @endforeach
@@ -262,10 +262,10 @@
             </div>
             <div class="col-lg-7" data-aos="fade-left">
                 <div class="lp-team-grid">
-                    <img src="{{ asset('assets/images/services/arooba.png') }}" alt="Zingo Assist virtual assistant working at her desk" loading="lazy" decoding="async">
-                    <img src="{{ asset('assets/images/services/Osama.png') }}" alt="Zingo Assist team member managing client tasks" loading="lazy" decoding="async">
-                    <img src="{{ asset('assets/images/services/tooba.png') }}" alt="Zingo Assist assistant on a client call" loading="lazy" decoding="async">
-                    <img src="{{ asset('assets/images/services/shaheer.png') }}" alt="Zingo Assist cold caller with headset" loading="lazy" decoding="async">
+                    <img width="864" height="1184" src="{{ asset('assets/images/services/arooba.png') }}" alt="Zingo Assist virtual assistant working at her desk" loading="lazy" decoding="async">
+                    <img width="864" height="1184" src="{{ asset('assets/images/services/Osama.png') }}" alt="Zingo Assist team member managing client tasks" loading="lazy" decoding="async">
+                    <img width="928" height="1120" src="{{ asset('assets/images/services/tooba.png') }}" alt="Zingo Assist assistant on a client call" loading="lazy" decoding="async">
+                    <img width="864" height="1184" src="{{ asset('assets/images/services/shaheer.png') }}" alt="Zingo Assist cold caller with headset" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>

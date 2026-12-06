@@ -65,7 +65,7 @@
                         @foreach ($related as $p)
                         <div class="col-md-4">
                             <a href="{{ route($p['route']) }}" class="blog-related-card">
-                                <img src="{{ asset($p['image']) }}" alt="{{ $p['title'] }}" loading="lazy" decoding="async">
+                                @php $__s = @getimagesize(public_path($p['image'])); @endphp<img @if ($__s) width="{{ $__s[0] }}" height="{{ $__s[1] }}" @endif src="{{ asset($p['image']) }}" alt="{{ $p['title'] }}" loading="lazy" decoding="async">
                                 <span>{{ $p['title'] }}</span>
                             </a>
                         </div>

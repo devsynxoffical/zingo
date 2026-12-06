@@ -33,19 +33,19 @@
     <!--~~~~~~~~~~~~ Start Banner ~~~~~~~~-->
     <section class="banner-section two inner">
         <div class="banner-element-four two">
-            <img src="{{ asset('assets/images/element/element-5.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="44" height="54" src="{{ asset('assets/images/element/element-5.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="banner-element-five two">
-            <img src="{{ asset('assets/images/element/element-7.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="29" height="28" src="{{ asset('assets/images/element/element-7.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="banner-element-nineteen two">
-            <img src="{{ asset('assets/images/element/element-6.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="48" height="44" src="{{ asset('assets/images/element/element-6.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="banner-element-twenty-two two">
-            <img src="{{ asset('assets/images/element/element-69.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="334" height="296" src="{{ asset('assets/images/element/element-69.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="banner-element-twenty-three two">
-            <img src="{{ asset('assets/images/element/element-70.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="436" height="455" src="{{ asset('assets/images/element/element-70.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="container">
             <div class="row justify-content-center align-items-center mb-30-none">
@@ -82,7 +82,7 @@
                         <div class="col-xl-12 mb-60">
                             <div class="blog-item details">
                                 <div class="blog-thumb">
-                                    <img src="{{ asset('assets/images/blog/10 Tasks to Outsource to a Virtual Assistant Today.jpg') }}" alt="Business owner handing everyday tasks to a virtual assistant" fetchpriority="high" decoding="async">
+                                    <img width="2240" height="1260" src="{{ asset('assets/images/blog/10 Tasks to Outsource to a Virtual Assistant Today.jpg') }}" alt="Business owner handing everyday tasks to a virtual assistant" fetchpriority="high" decoding="async">
                                 </div>
                                 <div class="blog-content">
                                     <div class="blog-post-meta">
@@ -123,59 +123,59 @@
                                    <h3>Report Preparations and Presentations</h3>
                                     <p>You must segregate core tasks and secondary tasks.</p>
                                      <div class="blog-thumb">
-                                    <img src="{{ asset('assets/images/blog/Report Preparations and Presentations.jpg') }}" alt="Report Preparations and Presentations" loading="lazy" decoding="async">
+                                    <img width="2240" height="1260" src="{{ asset('assets/images/blog/Report Preparations and Presentations.jpg') }}" alt="Report Preparations and Presentations" loading="lazy" decoding="async">
                                 </div>
                                     <p>Usually, the secondary functions are time-consuming and tend to be delegated for better productivity and peace of mind.</p>
                                     <p>One of the most commonly delegated tasks for virtual assistants by CEOs is preparing presentations and reports. It is usually a tedious task and requires a lot of modifications depending on the projects at hand and their requirements. This task may take anywhere from three to five hours. Still, it does not require the direct attention of an executive as data can be shared. It only has to be formatted into a presentation or a report saved in time for more critical decision-making.</p>
                                     <h3>Managing Travel Itineraries</h3>
                                      <div class="blog-thumb">
-                                    <img src="{{ asset('assets/images/blog/Managing Travel Itineraries.jpg') }}" alt="Managing Travel Itineraries" loading="lazy" decoding="async">
+                                    <img width="2240" height="1260" src="{{ asset('assets/images/blog/Managing Travel Itineraries.jpg') }}" alt="Managing Travel Itineraries" loading="lazy" decoding="async">
                                 </div>
                                     <p>An excellent virtual assistant can bring a lot to the table by managing tasks. This might seem like a minor task for virtual assistants, but it adds a lot of valuable time back for optimal time management.</p>
                                     <p>VA can handle tasks anywhere from building and managing itineraries to organizing travel, helping businesses focus more on centralized tasks and spend more time with decision-making.</p>
                                     <h3>Organizing Meetings and Appointments</h3>
                                      <div class="blog-thumb">
-                                    <img src="{{ asset('assets/images/blog/Organizing Meetings and Appointments.jpg') }}" alt="Organizing Meetings and Appointments" loading="lazy" decoding="async">
+                                    <img width="2240" height="1260" src="{{ asset('assets/images/blog/Organizing Meetings and Appointments.jpg') }}" alt="Organizing Meetings and Appointments" loading="lazy" decoding="async">
                                 </div>
                                     <p>What can be delegated as a task for virtual assistants is scheduling meetings and appointments on behalf of CEOs. Vetting and setting up appointments and meetings out of the way helps executives prepare better for such meetings. This can reduce the back-and-forth between CEOs, making communication more efficient.</p>
                                       <h3>Handling Email Communication</h3>
                                        <div class="blog-thumb">
-                                    <img src="{{ asset('assets/images/blog/Handling Email Communication.jpg') }}" alt="Handling Email Communication" loading="lazy" decoding="async">
+                                    <img width="2240" height="1260" src="{{ asset('assets/images/blog/Handling Email Communication.jpg') }}" alt="Handling Email Communication" loading="lazy" decoding="async">
                                 </div>
                                     <p>Another commonly outsourced task for virtual assistants is managing emails on behalf of an executive or the business. This helps executives free up time, frees them from the tedious email screening process, and saves them from unnecessary conversations. This can enhance the overall productivity of a business and its executives.</p>
                                        <h3>Observing Industry News</h3>
                                     <p>Delegating industry news observation is another common task for virtual assistants.</p>
                                      <div class="blog-thumb">
-                                    <img src="{{ asset('assets/images/blog/Observing Industry News.jpg') }}" alt="Observing Industry News" loading="lazy" decoding="async">
+                                    <img width="2240" height="1260" src="{{ asset('assets/images/blog/Observing Industry News.jpg') }}" alt="Observing Industry News" loading="lazy" decoding="async">
                                 </div>
                                     <p>It is crucial to keep an eye on what has been going on in the respective industry you are in. However, you do not always have the time. So, it can prove to be advantageous to delegate this task to a credible VA company.</p>
                                     <p>These VAs can help provide carefully gathered information tailored to an executive’s requirements.  You can also take advantage of the research skills that a VA might bring. The information these VAs bring can help you strategize to sustain your position in the industry.</p>
                                     <h3>Social Media Management</h3>
                                      <div class="blog-thumb">
-                                    <img src="{{ asset('assets/images/blog/Media management.jpg') }}" alt="Media management" loading="lazy" decoding="async">
+                                    <img width="2240" height="1260" src="{{ asset('assets/images/blog/Media management.jpg') }}" alt="Media management" loading="lazy" decoding="async">
                                 </div>
                                     <p>In today’s day and age, having a prominent social media presence is essential, but an executive might not be able to take enough time to manage social media. In this case, delegating social media management as a task for virtual assistants is viable.</p>
                                     <p>A VA can handle anything related to social media, from replying to DMs to returning to online mentions. Having a VA can help you maintain a social media presence without cutting your time, adding to the business's productivity. VAs can also be trained to handle commenting and messaging on social media, maintaining constant contact with your target audience.</p>
                                      <h3>Handling Administrative Tasks</h3>
                                        <div class="blog-thumb">
-                                    <img src="{{ asset('assets/images/blog/Handling Administrative Tasks.jpg') }}" alt="Handling Administrative Tasks" loading="lazy" decoding="async">
+                                    <img width="2240" height="1260" src="{{ asset('assets/images/blog/Handling Administrative Tasks.jpg') }}" alt="Handling Administrative Tasks" loading="lazy" decoding="async">
                                 </div>
                                     <p>Administrative tasks are usually tedious and repetitive and can easily be delegated to VAs with little training. These administrative tasks for virtual assistants are some of the most commonly delegated ones. These tasks typically include managing records, answering calls, managing payrolls, and organizing appointments, which are relatively mundane tasks; hence, they can easily be delegated to VAs, freeing up time and enhancing productivity.</p>
                                   <h3>Managing Customer Relations</h3>
                                      <div class="blog-thumb">
-                                    <img src="{{ asset('assets/images/blog/Managing Customer Relations.jpg') }}" alt="Managing Customer Relations" loading="lazy" decoding="async">
+                                    <img width="2240" height="1260" src="{{ asset('assets/images/blog/Managing Customer Relations.jpg') }}" alt="Managing Customer Relations" loading="lazy" decoding="async">
                                 </div>
                                     <p>Several tasks come under the umbrella of customer relationship management. It includes tasks such as collecting and sorting customer data, managing interactions, and handling databases. With some training, these can become easy-to-handle tasks for virtual assistants, saving time for more crucial executive decision-making and enhancing the overall business’s productivity.</p>
                                     <p>This can help manage contacts and timely engagements with necessary, priority clients, which in turn helps with customer retention and acquisition. The VAs help provide organized data to the executives, which helps them make informed and educated decisions. Outsourcing these tasks for Virtual Assistants can help streamline workflows and save time.</p>
                                     <h3>Content Creation</h3>
                                     <div class="blog-thumb">
-                                    <img src="{{ asset('assets/images/blog/Content Creation.jpg') }}" alt="Content Creation" loading="lazy" decoding="async">
+                                    <img width="2240" height="1260" src="{{ asset('assets/images/blog/Content Creation.jpg') }}" alt="Content Creation" loading="lazy" decoding="async">
                                 </div>
                                     <p>Many businesses have websites online to gain traction for their brand and bring traffic to it. One of the most commonly used ways to promote engagement is publishing content on this website through blogs and guest postings on relevant websites. This task is tedious as it requires research and writing time, which a CEO might have yet to. Hence, it becomes a task for virtual assistants.</p>
                                     <p>VAs can be hired as dedicated content writers, providing relevant content and gaining traction for your business online. VAs can also respond to any queries regarding the blogs, or create new content and reuse old content in specific cases, saving time and adding to the business’s productivity.</p>
                                     <h3>Research</h3>
                                      <div class="blog-thumb">
-                                    <img src="{{ asset('assets/images/blog/Research.jpg') }}" alt="Research" loading="lazy" decoding="async">
+                                    <img width="1600" height="900" src="{{ asset('assets/images/blog/Research.jpg') }}" alt="Research" loading="lazy" decoding="async">
                                 </div>
                                     <p>A business needs to adapt to industry trends to sustain a competitive advantage. Conducting thorough research to keep up with these market trends is very important to maintaining a strong position in the industry.</p>
                                     <p>But not all executives have time to conduct such research, making it a task for virtual assistants. These VAs can then conduct research to stay up to date and help you save time, which you can use to optimise productivity.</p>
@@ -224,12 +224,12 @@
                                     <!--    <div class="row justify-content-center mb-20-none">-->
                                     <!--        <div class="col-xl-6 col-lg-6 col-md-6 mb-20">-->
                                     <!--            <div class="blog-widget-thumb">-->
-                                    <!--                <img src="{{ asset('assets/images/blog/blog-6.png') }}" alt="blog" loading="lazy" decoding="async">-->
+                                    <!--                <img width="370" height="267" src="{{ asset('assets/images/blog/blog-6.png') }}" alt="blog" loading="lazy" decoding="async">-->
                                     <!--            </div>-->
                                     <!--        </div>-->
                                     <!--        <div class="col-xl-6 col-lg-6 col-md-6 mb-20">-->
                                     <!--            <div class="blog-widget-thumb">-->
-                                    <!--                <img src="{{ asset('assets/images/blog/blog-5.png') }}" alt="blog" loading="lazy" decoding="async">-->
+                                    <!--                <img width="370" height="267" src="{{ asset('assets/images/blog/blog-5.png') }}" alt="blog" loading="lazy" decoding="async">-->
                                     <!--                <div class="blog-widget-video">-->
                                     <!--                    <div class="video-main">-->
                                     <!--                        <div class="promo-video">-->
@@ -289,7 +289,7 @@
                                     <!--                        <div class="swiper-slide">-->
                                     <!--                            <div class="blog-item">-->
                                     <!--                                <div class="blog-thumb">-->
-                                    <!--                                    <img src="{{ asset('assets/images/blog/blog-8.png') }}"-- loading="lazy" decoding="async">
+                                    <!--                                    <img width="370" height="267" src="{{ asset('assets/images/blog/blog-8.png') }}"-- loading="lazy" decoding="async">
                                     <!--                                        alt="blog">-->
                                     <!--                                </div>-->
                                     <!--                                <div class="blog-content">-->
@@ -308,7 +308,7 @@
                                     <!--                        <div class="swiper-slide">-->
                                     <!--                            <div class="blog-item">-->
                                     <!--                                <div class="blog-thumb">-->
-                                    <!--                                    <img src="{{ asset('assets/images/blog/blog-11.png') }}"-- loading="lazy" decoding="async">
+                                    <!--                                    <img width="370" height="267" src="{{ asset('assets/images/blog/blog-11.png') }}"-- loading="lazy" decoding="async">
                                     <!--                                        alt="blog">-->
                                     <!--                                </div>-->
                                     <!--                                <div class="blog-content">-->

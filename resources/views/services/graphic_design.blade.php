@@ -66,7 +66,7 @@
         <div class="row align-items-center g-5">
             <div class="col-lg-6" data-aos="fade-right" data-aos-duration="700">
                 <div class="sp-about-img">
-                    <img src="{{ asset('assets/images/services/graphic_design.png') }}" alt="Graphic Design Services" loading="lazy" decoding="async" />
+                    <img width="1170" height="560" src="{{ asset('assets/images/services/graphic_design.png') }}" alt="Graphic Design Services" loading="lazy" decoding="async" />
                 </div>
             </div>
             <div class="col-lg-6" data-aos="fade-left" data-aos-duration="700">

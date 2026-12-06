@@ -63,6 +63,8 @@
                                 <p style="margin:8px 0 0;font-size:14px;">Regulator: <strong>{{ $st['regulator'] }}</strong>. Not legal advice; read the sources below and confirm with your broker.</p>
                             </div>
 
+                            @include('rules.partials.offer', ['stateName' => $st['name']])
+
                             <h2 id="tasks">Allowed and not allowed in {{ $st['name'] }}</h2>
                             <div class="guide-table-wrap">
                                 <table class="guide-table rl-table">

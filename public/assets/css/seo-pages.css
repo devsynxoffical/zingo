@@ -1,3 +1,6 @@
+/* Images carry width/height attributes (CLS); keep their aspect ratio when CSS changes the width. Zero specificity so any explicit height rule still wins. */
+:where(img[width][height]) { height: auto; }
+
 /* Components used by the SEO landing pages and long-form guides */
 .sp-answer {
     max-width: 900px;
@@ -344,3 +347,14 @@ html { overflow-x: hidden; }
     .sp-glance-table th { padding-top: 12px; }
     .sp-glance-table td { padding-bottom: 12px; border-bottom: 1px solid #f0e6ee; }
 }
+
+/* Offer box on the rules pages */
+.rl-offer { border: 2px solid #A52673; border-radius: 14px; background: #fff7fb; padding: 22px 24px; margin: 22px 0 30px; }
+.rl-offer-title { font-size: 19px; font-weight: 700; color: #1f1235; margin: 0 0 8px; }
+.rl-offer-text { margin: 0 0 12px; color: #333; }
+.rl-offer-links { list-style: none; padding: 0; margin: 0 0 16px; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.rl-offer-links li { list-style: none; }
+.rl-offer-links a { color: #A52673; font-weight: 600; text-decoration: underline; }
+.rl-offer-btn { display: inline-block; background: #A52673; color: #fff !important; padding: 11px 24px; border-radius: 25px; font-weight: 600; text-decoration: none; margin-right: 12px; }
+.rl-offer-btn:hover { background: #8c1f61; }
+.rl-offer-note { display: inline-block; font-size: 14px; color: #555; margin-top: 8px; }

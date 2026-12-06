@@ -34,7 +34,7 @@
 
                 <div class="blog-item details">
                     <div class="blog-thumb mb-4">
-                        <img src="{{ asset('assets/images/blog/Organizing Meetings and Appointments.jpg') }}"
+                        <img width="2240" height="1260" src="{{ asset('assets/images/blog/Organizing Meetings and Appointments.jpg') }}"
                              alt="Real estate ISA on a call setting an appointment while a virtual assistant manages CRM tasks"
                              loading="eager" decoding="async" class="w-100 rounded-3">
                     </div>

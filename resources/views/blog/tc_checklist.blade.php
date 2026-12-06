@@ -58,7 +58,7 @@
                 <div class="col-xl-8 col-lg-10 mb-60">
                     <div class="blog-item details">
                         <div class="blog-thumb">
-                            <img src="{{ asset('assets/images/blog/Need Help with specific Business Operations.jpg') }}" alt="Transaction coordinator working through a contract-to-close checklist" fetchpriority="high" decoding="async">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Need Help with specific Business Operations.jpg') }}" alt="Transaction coordinator working through a contract-to-close checklist" fetchpriority="high" decoding="async">
                         </div>
                         <div class="blog-content">
                             <div class="blog-post-meta">

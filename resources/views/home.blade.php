@@ -29,71 +29,71 @@
             <span>ZINGO ASSIST</span>
         </div>
         <div class="banner-element-one">
-            <img src="{{ asset('assets/images/element/element-3.png') }}" alt="element">
+            <img width="348" height="348" src="{{ asset('assets/images/element/element-3.png') }}" alt="element">
         </div>
         <div class="banner-element-two">
-            <img src="{{ asset('assets/images/element/element-4.png') }}" alt="element">
+            <img width="115" height="42" src="{{ asset('assets/images/element/element-4.png') }}" alt="element">
         </div>
         <div class="banner-element-three">
-            <img src="{{ asset('assets/images/element/element-5.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="44" height="54" src="{{ asset('assets/images/element/element-5.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="banner-element-four">
-            <img src="{{ asset('assets/images/element/element-6.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="48" height="44" src="{{ asset('assets/images/element/element-6.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="banner-element-five">
-            <img src="{{ asset('assets/images/element/element-7.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="29" height="28" src="{{ asset('assets/images/element/element-7.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="banner-group-shape">
             <div class="banner-group-element-one">
-                <img src="{{ asset('assets/images/element/element-8.png') }}" alt="element" loading="lazy" decoding="async">
+                <img width="501" height="348" src="{{ asset('assets/images/element/element-8.png') }}" alt="element" loading="lazy" decoding="async">
             </div>
             <div class="banner-group-element-two">
-                <img src="{{ asset('assets/images/element/element-9.png') }}" alt="element" loading="lazy" decoding="async">
+                <img width="340" height="371" src="{{ asset('assets/images/element/element-9.png') }}" alt="element" loading="lazy" decoding="async">
             </div>
             <div class="banner-group-element-three">
-                <img src="{{ asset('assets/images/element/element-10.png') }}" alt="element" loading="lazy" decoding="async">
+                <img width="558" height="558" src="{{ asset('assets/images/element/element-10.png') }}" alt="element" loading="lazy" decoding="async">
             </div>
             <div class="banner-group-element-four">
-                <img src="{{ asset('assets/images/element/element-6.png') }}" alt="element" loading="lazy" decoding="async">
+                <img width="48" height="44" src="{{ asset('assets/images/element/element-6.png') }}" alt="element" loading="lazy" decoding="async">
             </div>
             <div class="banner-group-element-five">
-                <img src="{{ asset('assets/images/element/element-5.png') }}" alt="element" loading="lazy" decoding="async">
+                <img width="44" height="54" src="{{ asset('assets/images/element/element-5.png') }}" alt="element" loading="lazy" decoding="async">
             </div>
             <div class="banner-group-element-six">
-                <img src="{{ asset('assets/images/element/element-11.png') }}" alt="element" loading="lazy" decoding="async">
+                <img width="72" height="65" src="{{ asset('assets/images/element/element-11.png') }}" alt="element" loading="lazy" decoding="async">
             </div>
             <div class="banner-group-element-seven">
-                <img src="{{ asset('assets/images/element/element-12.png') }}" alt="element" loading="lazy" decoding="async">
+                <img width="75" height="79" src="{{ asset('assets/images/element/element-12.png') }}" alt="element" loading="lazy" decoding="async">
             </div>
             <div class="banner-group-element-eight">
-                <img src="{{ asset('assets/images/element/element-13.png') }}" alt="element" loading="lazy" decoding="async">
+                <img width="70" height="71" src="{{ asset('assets/images/element/element-13.png') }}" alt="element" loading="lazy" decoding="async">
             </div>
             <div class="banner-group-element-nine">
-                <img src="{{ asset('assets/images/element/element-14.png') }}" alt="element" loading="lazy" decoding="async">
+                <img width="59" height="56" src="{{ asset('assets/images/element/element-14.png') }}" alt="element" loading="lazy" decoding="async">
             </div>
             <div class="banner-group-element-ten">
-                <img src="{{ asset('assets/images/element/element-15.png') }}" alt="element" loading="lazy" decoding="async">
+                <img width="26" height="33" src="{{ asset('assets/images/element/element-15.png') }}" alt="element" loading="lazy" decoding="async">
             </div>
             <div class="banner-group-element-eleven">
-                <img src="{{ asset('assets/images/element/element-16.png') }}" alt="element" loading="lazy" decoding="async">
+                <img width="26" height="26" src="{{ asset('assets/images/element/element-16.png') }}" alt="element" loading="lazy" decoding="async">
             </div>
             <div class="banner-group-element-twelve">
-                <img src="{{ asset('assets/images/element/element-17.png') }}" alt="element" loading="lazy" decoding="async">
+                <img width="29" height="29" src="{{ asset('assets/images/element/element-17.png') }}" alt="element" loading="lazy" decoding="async">
             </div>
             <div class="banner-group-element-thirteen">
-                <img src="{{ asset('assets/images/element/element-18.png') }}" alt="element" loading="lazy" decoding="async">
+                <img width="94" height="85" src="{{ asset('assets/images/element/element-18.png') }}" alt="element" loading="lazy" decoding="async">
             </div>
             <div class="banner-group-element-fourteen">
-                <img src="{{ asset('assets/images/element/element-19.png') }}" alt="element" loading="lazy" decoding="async">
+                <img width="79" height="73" src="{{ asset('assets/images/element/element-19.png') }}" alt="element" loading="lazy" decoding="async">
             </div>
             <div class="banner-group-element-fifteen">
-                <img src="{{ asset('assets/images/element/element-20.png') }}" alt="element" loading="lazy" decoding="async">
+                <img width="67" height="75" src="{{ asset('assets/images/element/element-20.png') }}" alt="element" loading="lazy" decoding="async">
             </div>
             <div class="banner-group-element-sixteen">
-                <img src="{{ asset('assets/images/element/element-21.png') }}" alt="element" loading="lazy" decoding="async">
+                <img width="186" height="186" src="{{ asset('assets/images/element/element-21.png') }}" alt="element" loading="lazy" decoding="async">
             </div>
             <div class="banner-group-element-seventeen">
-                <img src="{{ asset('assets/images/element/element-22.png') }}" alt="element" loading="lazy" decoding="async">
+                <img width="110" height="110" src="{{ asset('assets/images/element/element-22.png') }}" alt="element" loading="lazy" decoding="async">
             </div>
         </div>
         <div class="container custom-container">
@@ -111,13 +111,13 @@
                             <i class="fas fa-chevron-down btn-icon"></i>
                         </button>
                         <div class="banner-arrow">
-                            <img src="{{ asset('assets/images/element/element-1.png') }}" alt="element" loading="lazy" decoding="async">
+                            <img width="64" height="43" src="{{ asset('assets/images/element/element-1.png') }}" alt="element" loading="lazy" decoding="async">
                         </div>
                         <div class="banner-widget">
                             <div class="banner-widget-wrapper">
                                 <div class="banner-widget-left">
                                     <div class="banner-widget-thumb">
-                                        <img src="{{ asset('assets/images/element/element-2.png') }}" alt="element" loading="lazy" decoding="async">
+                                        <img width="107" height="36" src="{{ asset('assets/images/element/element-2.png') }}" alt="element" loading="lazy" decoding="async">
                                     </div>
                                 </div>
                                 <div class="banner-widget-middle">
@@ -191,7 +191,7 @@
                     <div class="row align-items-center">
                         <div class="col-lg-6 mb-4 mb-lg-0">
                              <div class="service-image-container rounded-3 overflow-hidden shadow-sm">
-                                <img src="{{ asset('assets/images/services/Osama.png') }}" alt="Virtual Assistant Services" class="w-100 service-img" loading="lazy" decoding="async">
+                                <img width="864" height="1184" src="{{ asset('assets/images/services/Osama.png') }}" alt="Virtual Assistant Services" class="w-100 service-img" loading="lazy" decoding="async">
                             </div>
                         </div>
                         <div class="col-lg-6">
@@ -212,7 +212,7 @@
                     <div class="row align-items-center flex-row-reverse">
                         <div class="col-lg-6 mb-4 mb-lg-0">
                              <div class="service-image-container rounded-3 overflow-hidden shadow-sm">
-                                <img src="{{ asset('assets/images/services/tooba.png') }}" alt="Cold Calling Services" class="w-100 service-img" loading="lazy" decoding="async">
+                                <img width="928" height="1120" src="{{ asset('assets/images/services/tooba.png') }}" alt="Cold Calling Services" class="w-100 service-img" loading="lazy" decoding="async">
                             </div>
                         </div>
                         <div class="col-lg-6">
@@ -233,7 +233,7 @@
                     <div class="row align-items-center">
                         <div class="col-lg-6 mb-4 mb-lg-0">
                              <div class="service-image-container rounded-3 overflow-hidden shadow-sm">
-                                <img src="{{ asset('assets/images/services/arooba.png') }}" alt="Software Development" class="w-100 service-img" loading="lazy" decoding="async">
+                                <img width="864" height="1184" src="{{ asset('assets/images/services/arooba.png') }}" alt="Software Development" class="w-100 service-img" loading="lazy" decoding="async">
                             </div>
                         </div>
                         <div class="col-lg-6">
@@ -254,7 +254,7 @@
                     <div class="row align-items-center flex-row-reverse">
                         <div class="col-lg-6 mb-4 mb-lg-0">
                              <div class="service-image-container rounded-3 overflow-hidden shadow-sm">
-                                <img src="{{ asset('assets/images/services/shaheer.png') }}" alt="Lead Generation" class="w-100 service-img" loading="lazy" decoding="async">
+                                <img width="864" height="1184" src="{{ asset('assets/images/services/shaheer.png') }}" alt="Lead Generation" class="w-100 service-img" loading="lazy" decoding="async">
                             </div>
                         </div>
                         <div class="col-lg-6">
@@ -280,19 +280,19 @@
     <!--~~~~~~~~~~ Start Choose ~~~~~~~~-->
     <section class="choose-section pb-120">
         <div class="choose-element-one" data-aos="fade-left" data-aos-duration="1200">
-            <img src="{{ asset('assets/images/element/element-28.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="452" height="452" src="{{ asset('assets/images/element/element-28.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="choose-element-two">
-            <img src="{{ asset('assets/images/element/element-29.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="428" height="428" src="{{ asset('assets/images/element/element-29.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="choose-element-three">
-            <img src="{{ asset('assets/images/element/element-30.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="48" height="34" src="{{ asset('assets/images/element/element-30.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="choose-element-four">
-            <img src="{{ asset('assets/images/element/element-31.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="72" height="74" src="{{ asset('assets/images/element/element-31.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="choose-element-five">
-            <img src="{{ asset('assets/images/element/element-32.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="52" height="29" src="{{ asset('assets/images/element/element-32.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="container">
             <div class="choose-area">
@@ -317,7 +317,7 @@
                         <div class="tab-pane fade" id="software" role="tabpanel" aria-labelledby="software-tab">
                             <div class="choose-item">
                                 <div class="choose-thumb">
-                                    <img src="{{ asset('assets/images/element/element-27.png') }}" alt="element" loading="lazy" decoding="async">
+                                    <img width="356" height="298" src="{{ asset('assets/images/element/element-27.png') }}" alt="element" loading="lazy" decoding="async">
                                 </div>
                                 <div class="choose-content">
                                     <h4 class="title"><span class="text--base">About Zingo Assist</span> Website
@@ -377,7 +377,7 @@
                             aria-labelledby="company-tab">
                             <div class="choose-item">
                                 <div class="choose-thumb">
-                                    <img src="{{ asset('assets/images/element/element-77.png') }}" alt="element" loading="lazy" decoding="async">
+                                    <img width="832" height="657" src="{{ asset('assets/images/element/element-77.png') }}" alt="element" loading="lazy" decoding="async">
                                 </div>
                                 <div class="choose-content">
                                     <h4 class="title"><span class="text--base">About Zingo Assist</span> Digital
@@ -442,7 +442,7 @@
                         <div class="tab-pane fade" id="client" role="tabpanel" aria-labelledby="client-tab">
                             <div class="choose-item">
                                 <div class="choose-thumb">
-                                    <img src="{{ asset('assets/images/element/element-78.png') }}" alt="element" loading="lazy" decoding="async">
+                                    <img width="592" height="561" src="{{ asset('assets/images/element/element-78.png') }}" alt="element" loading="lazy" decoding="async">
                                 </div>
                                 <div class="choose-content">
                                     <h4 class="title"><span class="text--base">About Zingo Assist</span> Client
@@ -584,7 +584,7 @@
     <!--~~~~~~~~~ Start Call to action ~~~~~~~~~~-->
     <section class="call-to-action-section pb-120">
         <div class="call-to-action-element" data-aos="fade-left" data-aos-duration="1200">
-            <img src="{{ asset('assets/images/element/element-33.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="324" height="256" src="{{ asset('assets/images/element/element-33.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="wrapper demo-text">
             <div class="marquee">
@@ -619,19 +619,19 @@
     <!--~~~~~~~~~ Start About ~~~~~~~~~-->
     <section class="about-section pt-120">
         <div class="about-element-one">
-            <img src="{{ asset('assets/images/element/element-39.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="80" height="57" src="{{ asset('assets/images/element/element-39.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="about-element-two">
-            <img src="{{ asset('assets/images/element/element-40.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="56" height="32" src="{{ asset('assets/images/element/element-40.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="about-element-three">
-            <img src="{{ asset('assets/images/element/element-7.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="29" height="28" src="{{ asset('assets/images/element/element-7.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="about-element-four">
-            <img src="{{ asset('assets/images/element/element-41.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="25" height="24" src="{{ asset('assets/images/element/element-41.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="about-element-five">
-            <img src="{{ asset('assets/images/element/element-42.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="21" height="20" src="{{ asset('assets/images/element/element-42.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="container">
             <div class="about-area three">
@@ -641,29 +641,29 @@
                             <div class="box3"></div>
                             <div class="box1">
                                 <div class="box-element-one">
-                                    <img src="{{ asset('assets/images/element/element-14.png') }}" alt="element" loading="lazy" decoding="async">
+                                    <img width="59" height="56" src="{{ asset('assets/images/element/element-14.png') }}" alt="element" loading="lazy" decoding="async">
                                 </div>
                                 <div class="box-element-two">
-                                    <img src="{{ asset('assets/images/element/element-15.png') }}" alt="element" loading="lazy" decoding="async">
+                                    <img width="26" height="33" src="{{ asset('assets/images/element/element-15.png') }}" alt="element" loading="lazy" decoding="async">
                                 </div>
                                 <div class="box-element-three">
-                                    <img src="{{ asset('assets/images/element/element-13.png') }}" alt="element" loading="lazy" decoding="async">
+                                    <img width="70" height="71" src="{{ asset('assets/images/element/element-13.png') }}" alt="element" loading="lazy" decoding="async">
                                 </div>
                                 <div class="box-element-four">
-                                    <img src="{{ asset('assets/images/element/element-6.png') }}" alt="element" loading="lazy" decoding="async">
+                                    <img width="48" height="44" src="{{ asset('assets/images/element/element-6.png') }}" alt="element" loading="lazy" decoding="async">
                                 </div>
                             </div>
                             <div class="box2">
                                 <div class="box-element-five">
-                                    <img src="{{ asset('assets/images/element/element-16.png') }}" alt="element" loading="lazy" decoding="async">
+                                    <img width="26" height="26" src="{{ asset('assets/images/element/element-16.png') }}" alt="element" loading="lazy" decoding="async">
                                 </div>
                                 <div class="box-element-six">
-                                    <img src="{{ asset('assets/images/element/element-7.png') }}" alt="element" loading="lazy" decoding="async">
+                                    <img width="29" height="28" src="{{ asset('assets/images/element/element-7.png') }}" alt="element" loading="lazy" decoding="async">
                                 </div>
                             </div>
                         </div>
                         <div class="about-thumb">
-                            <img src="{{ asset('assets/images/element/element-38.png') }}" alt="element" loading="lazy" decoding="async">
+                            <img width="662" height="537" src="{{ asset('assets/images/element/element-38.png') }}" alt="element" loading="lazy" decoding="async">
                         </div>
                     </div>
                     <div class="col-xl-6 col-lg-6 mb-30">
@@ -858,15 +858,15 @@
                                                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <section class="subscribe-section" style="padding: 35px 0;">
         <div class="subscribe-element-one">
-            <img src="{{ asset('assets/images/element/element-51.png') }}" alt="element" loading="lazy" decoding="async">
+            <img width="377" height="378" src="{{ asset('assets/images/element/element-51.png') }}" alt="element" loading="lazy" decoding="async">
         </div>
         <div class="container">
             <div class="subscribe-area">
                 <div class="subscribe-element-two">
-                    <img src="{{ asset('assets/images/element/element-76.png') }}" alt="element" loading="lazy" decoding="async">
+                    <img width="741" height="612" src="{{ asset('assets/images/element/element-76.png') }}" alt="element" loading="lazy" decoding="async">
                 </div>
                 <div class="subscribe-element-three">
-                    <img src="{{ asset('assets/images/element/element-50.png') }}" alt="element" loading="lazy" decoding="async">
+                    <img width="636" height="440" src="{{ asset('assets/images/element/element-50.png') }}" alt="element" loading="lazy" decoding="async">
                 </div>
                 <div class="row justify-content-center">
                     <div class="col-xl-7 col-lg-8 offset-xl-5">

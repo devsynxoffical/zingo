@@ -56,7 +56,7 @@
                 <div class="col-xl-8 col-lg-10 mb-60">
                     <div class="blog-item details">
                         <div class="blog-thumb">
-                            <img src="{{ asset('assets/images/blog/Organizing Meetings and Appointments.jpg') }}" alt="Inside sales agent booking listing appointments from expired and FSBO calls" fetchpriority="high" decoding="async">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Organizing Meetings and Appointments.jpg') }}" alt="Inside sales agent booking listing appointments from expired and FSBO calls" fetchpriority="high" decoding="async">
                         </div>
                         <div class="blog-content">
                             <div class="blog-post-meta">
