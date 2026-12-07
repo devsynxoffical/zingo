@@ -230,6 +230,11 @@ class WebController extends Controller
         return view('blog.re_va_cost');
     }
 
+    public function isa_cost()
+    {
+        return view('blog.isa_cost');
+    }
+
     public function pm_va_tasks()
     {
         return view('blog.pm_va_tasks');
@@ -360,6 +365,7 @@ class WebController extends Controller
             'blog.re_va_cost' => ['blog.re_va_cost', '0.7', 'monthly'],
             'blog.pm_va_cost' => ['blog.pm_va_cost', '0.7', 'monthly'],
             'blog.pm_va_tasks' => ['blog.pm_va_tasks', '0.7', 'monthly'],
+            'blog.isa_cost' => ['blog.isa_cost', '0.7', 'monthly'],
             'blog.tc_fees' => ['blog.tc_fees', '0.7', 'monthly'],
             'blog.re_va_sop' => ['blog.re_va_sop', '0.7', 'monthly'],
             'blog.tc_checklist' => ['blog.tc_checklist', '0.7', 'monthly'],

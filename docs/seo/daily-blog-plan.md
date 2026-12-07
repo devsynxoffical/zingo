@@ -1,6 +1,6 @@
 # Daily blog, indexing and AEO/GEO plan (from 29 Nov 2026)
 
-> **PAUSED BY OWNER (30 Nov 2026).** All scheduled and automated SEO runs for this repository are stopped until the owner records a new decision in `docs/seo/owner-decisions.md`. Do not commit, push, deploy, publish blog posts or edit pages. If you are a scheduled task, end the run without changes.
+> **NOTE (updated 7 Dec 2026).** The old twice-daily automated SEO agent (commits as "devsynx", monitor runs) was paused by the owner on 30 Nov 2026 and must stay paused. Sessions the owner directs (Claude Code, Antigravity) may work on the site; read `docs/seo/HANDOFF.md` and follow `docs/seo/owner-decisions.md`.
 >
 > Before any future work: `main` was rewritten on 30 Nov 2026. Run `git fetch origin && git reset --hard origin/main` first; never merge the old history back in.
 
@@ -86,7 +86,7 @@ The evidence column cites the GSC query (and position) or the cluster gap. The f
 | 21 | 19 Dec | Tenant Communication Templates for Property Managers | tenant communication templates | PM | PM cluster |
 | 22 | 20 Dec | Fair Housing Basics for Property Management Assistants | fair housing PM assistant | PM | PM compliance section |
 | 23 | 21 Dec | Real Estate VA KPIs: What to Track Weekly | real estate VA KPIs | Hub | Hub cluster |
-| 24 | 22 Dec | How Much Does a Real Estate ISA Cost? | real estate ISA cost | ISA | "isa virtual assistant for realtors pricing" (29), "real estate isa virtual assistant pricing" (61) |
+| 24 | 22 Dec | How Much Does a Real Estate ISA Cost? | real estate ISA cost | ISA | "isa virtual assistant for realtors pricing" (29), "real estate isa virtual assistant pricing" (61) **Published 7 Dec** (/blog/real-estate-isa-cost) |
 | 25 | 23 Dec | Expired Listing Letter and Call Sequence | expired listing follow-up | Expired/FSBO | Cluster gap (scripts post exists, so this covers the sequence only) |
 | 26 | 24 Dec | Dispositions: How Investors Market Deals to a Buyers List | wholesale dispositions | Investor | Investor cluster |
 | 27 | 26 Dec | Lease Renewal Checklist for Property Managers | lease renewal checklist | PM | PM cluster |

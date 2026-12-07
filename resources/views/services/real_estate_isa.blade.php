@@ -88,7 +88,7 @@
                     ['Full-time ISA', '$8 – $15 / hr', '≈ $1,300 – $2,400 / month (160 hrs)', 'A dedicated caller working every new and aged lead in your CRM.', 'Most common'],
                     ['US-based ISA', '$25 – $45 / hr', '≈ $4,000 – $7,200 / month (160 hrs)', 'Native US caller for teams that want local accents on every call.'],
                 ],
-                'note' => 'Typical US market ranges in 2026, not a Zingo Assist price list. Strong spoken English and objection handling sit at the top of each range. Budget separately for a dialer seat and data (often $50 – $300 / month). We quote after a free consultation; see the <a href="' . route('blog.re_va_cost') . '">real estate VA cost guide</a>.',
+                'note' => 'Typical US market ranges in 2026, not a Zingo Assist price list. Strong spoken English and objection handling sit at the top of each range. Budget separately for a dialer seat and data (often $50 – $300 / month). We quote after a free consultation; see the full <a href="' . route('blog.isa_cost') . '">real estate ISA cost guide</a>.',
             ],
             'day' => [
                 'label' => 'A typical day',
