@@ -563,7 +563,7 @@
         </div>
         <div class="row" data-aos="fade-up" data-aos-delay="80">
             <div class="col-lg-10 offset-lg-1">
-                <p>Yes. Cold calling is legal when campaigns comply with the federal Telephone Consumer Protection Act (TCPA) and the National Do Not Call Registry. All lists we call are scrubbed against the DNC Registry before each session. State rules add further requirements that agents and their callers must follow.</p>
+                <p>Yes. Cold calling is legal when campaigns comply with the federal Telephone Consumer Protection Act (TCPA) and the National Do Not Call Registry. All lists we call are scrubbed against the DNC Registry before each session. State rules add further requirements that agents and their callers must follow. See our <a href="{{ route('blog.dnc_rules') }}">Do Not Call rules for real estate agents</a>.</p>
                 <div class="row mt-4">
                     <div class="col-md-6 mb-4">
                         <div class="sp-benefit" style="height:100%;">

@@ -71,10 +71,10 @@ The evidence column cites the GSC query (and position) or the cluster gap. The f
 | 6 | 4 Dec | Can a Virtual Assistant Access the MLS? Rules and Safe Setup | VA MLS access | Hub / rules | "MLS login credentials ... unlicensed assistant" (7 to 8.5) |
 | 7 | 5 Dec | Property Management Answering Service vs Virtual Assistant | PM answering service cost | PM | "cost of property management answering service" (40) |
 | 8 | 6 Dec | How to Hire a Real Estate Virtual Assistant (Interview Questions) | hire a real estate VA | Hub | Hub cluster gap; commercial intent **Published 7 Dec** (/blog/how-to-hire-a-real-estate-virtual-assistant) |
-| 9 | 7 Dec | Zillow Lead Follow-Up: ISA Scripts and Timing | Zillow lead follow-up | ISA | "isa virtual assistant for zillow leads" (54) |
-| 10 | 8 Dec | Do Not Call Rules for Real Estate Agents (National Guide) | real estate DNC rules | Cold calling | "do not call registry exemptions real estate" (61), "fine for calling DNC" (54) |
+| 9 | 7 Dec | Zillow Lead Follow-Up: ISA Scripts and Timing | Zillow lead follow-up | ISA | "isa virtual assistant for zillow leads" (54) **Published 7 Dec** (/blog/zillow-lead-follow-up) |
+| 10 | 8 Dec | Do Not Call Rules for Real Estate Agents (National Guide) | real estate DNC rules | Cold calling | "do not call registry exemptions real estate" (61), "fine for calling DNC" (54) **Published 7 Dec** (/blog/real-estate-do-not-call-rules) |
 | 11 | 9 Dec | How to Onboard a Real Estate VA in 7 Days | onboard real estate VA | Hub | 23 Nov plan; supports the SOP post |
-| 12 | 10 Dec | Wholesale Cold Calling Scripts for Motivated Sellers | wholesale cold calling script | Wholesale | "real estate cold calling services for wholesalers" (26 to 33) |
+| 12 | 10 Dec | Wholesale Cold Calling Scripts for Motivated Sellers | wholesale cold calling script | Wholesale | "real estate cold calling services for wholesalers" (26 to 33) **Published 7 Dec** (/blog/wholesale-cold-calling-scripts) |
 | 13 | 11 Dec | Skip Tracing for Real Estate Investors: How a VA Runs It | skip tracing VA | Investor | Investor page queries at 50 to 58 |
 | 14 | 12 Dec | Real Estate Lead Follow-Up Plan (Day 1 to Day 90) | real estate follow-up plan | ISA | "virtual assistant for lead follow up" (27) **Published 7 Dec** (/blog/real-estate-lead-follow-up-plan) |
 | 15 | 13 Dec | What Is an ISA in Real Estate? Duties, Pay and Metrics | what is an ISA | ISA | "virtual real estate isa" (55), "outsourced isa services" (38) **Skipped: covered by the ISA vs VA post and a new FAQ on the ISA page (7 Dec)** |

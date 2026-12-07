@@ -13,6 +13,8 @@ return [
         ['route' => 'blog.re_va_tasks_checklist', 'title' => "Real Estate Virtual Assistant Tasks Checklist (Free PDF)", 'image' => 'assets/images/blog/Feel Swamped With Work.jpg', 'topic' => 're'],
         ['route' => 'blog.re_va_sop', 'title' => "Real Estate Virtual Assistant SOP Template (8 Examples)", 'image' => 'assets/images/blog/Handling Administrative Tasks.jpg', 'topic' => 're'],
         ['route' => 'blog.zillow_follow_up', 'title' => "Zillow Lead Follow-Up: ISA Scripts and Timing", 'image' => 'assets/images/blog/Observing Industry News.jpg', 'topic' => 're'],
+        ['route' => 'blog.dnc_rules', 'title' => "Do Not Call Rules for Real Estate Agents (2026 Guide)", 'image' => 'assets/images/blog/Media management.jpg', 'topic' => 're'],
+        ['route' => 'blog.wholesale_scripts', 'title' => "Wholesale Cold Calling Scripts for Motivated Sellers", 'image' => 'assets/images/blog/Content Creation.jpg', 'topic' => 're'],
         ['route' => 'blog.lead_follow_up_plan', 'title' => "Real Estate Lead Follow-Up Plan: Day 1 to Day 90", 'image' => 'assets/images/blog/Managing Customer Relations.jpg', 'topic' => 're'],
         ['route' => 'blog.hire_re_va', 'title' => "How to Hire a Real Estate Virtual Assistant: 7 Steps", 'image' => 'assets/images/blog/Research.jpg', 'topic' => 're'],
         ['route' => 'blog.isa_cost', 'title' => "How Much Does a Real Estate ISA Cost? (2026 Pricing)", 'image' => 'assets/images/blog/Handling Email Communication.jpg', 'topic' => 're'],

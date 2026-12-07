@@ -74,6 +74,7 @@ Each check prints `LIVE OK` or `LIVE MISS` in the run log. Avoid `;` inside chec
 | 7 Dec | New buyer-intent post /blog/real-estate-isa-cost; weekly report `docs/seo/reports/weekly-2026-12-07.md` |
 | 7 Dec | Wholesale cold calling page: pricing section, typical day, tools, 'Services' in title; ISA page: 'What is an ISA in real estate?' FAQ; new post /blog/how-to-hire-a-real-estate-virtual-assistant |
 | 7 Dec | New post /blog/real-estate-lead-follow-up-plan (day 1 to day 90 cadence), linked from speed to lead and the ISA page |
+| 7 Dec | New posts /blog/zillow-lead-follow-up, /blog/wholesale-cold-calling-scripts, /blog/real-estate-do-not-call-rules, linked from the ISA, wholesale, cold calling and expired/FSBO pages |
 
 Results so far: impressions roughly doubled week on week (738 to 1,406), and clicks went from 6 to 15 (22 Nov to 5 Dec).
 
@@ -87,7 +88,7 @@ Results so far: impressions roughly doubled week on week (738 to 1,406), and cli
 5. Optional: a free PageSpeed API key for the live-audit workflow, real case studies with permission, and verified team facts for E-E-A-T.
 
 ### Code (next steps)
-1. One strong buyer-intent page per week (audit #11). "Cold calling for wholesalers pricing" and "what is an ISA" are now covered on the wholesale and ISA pages. Next ideas: Zillow lead follow-up scripts (row 9), wholesale cold calling scripts (row 12), Do Not Call rules for agents (row 10). A "virtual transaction coordinator for Florida agents" page needs owner confirmation first (state service pages are owner-gated). Also see `daily-blog-plan.md`.
+1. One strong buyer-intent page per week (audit #11). "Cold calling for wholesalers pricing" and "what is an ISA" are now covered on the wholesale and ISA pages. Next ideas from the calendar: listing coordinator checklist (row 5), onboarding a real estate VA in 7 days (row 11), TC vs listing coordinator (row 16). Prefer buyer-intent topics. A "virtual transaction coordinator for Florida agents" page needs owner confirmation first (state service pages are owner-gated). Also see `daily-blog-plan.md`.
 2. 4 Jan 2027: 30-day recheck in `docs/seo/audit-2026-12-06/ACTION-PLAN.md` (service queries in the top 20, non-brand clicks, third-party mentions, old Florida URLs gone from GSC).
 3. Watch the new pages: does /real-estate-answering-service take over "real estate answering service" from the hub (position 4.8 today)? Do the 3 to 4 Dec title changes lift CTR on Texas, Arizona and Colorado (page 1, 0 clicks)?
 4. Do not chase the head term "real estate virtual assistant". Do not buy links.
