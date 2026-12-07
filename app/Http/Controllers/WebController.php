@@ -230,6 +230,11 @@ class WebController extends Controller
         return view('blog.re_va_cost');
     }
 
+    public function zillow_follow_up()
+    {
+        return view('blog.zillow_follow_up');
+    }
+
     public function lead_follow_up_plan()
     {
         return view('blog.lead_follow_up_plan');
@@ -378,6 +383,7 @@ class WebController extends Controller
             'blog.isa_cost' => ['blog.isa_cost', '0.7', 'monthly'],
             'blog.hire_re_va' => ['blog.hire_re_va', '0.7', 'monthly'],
             'blog.lead_follow_up_plan' => ['blog.lead_follow_up_plan', '0.7', 'monthly'],
+            'blog.zillow_follow_up' => ['blog.zillow_follow_up', '0.7', 'monthly'],
             'blog.tc_fees' => ['blog.tc_fees', '0.7', 'monthly'],
             'blog.re_va_sop' => ['blog.re_va_sop', '0.7', 'monthly'],
             'blog.tc_checklist' => ['blog.tc_checklist', '0.7', 'monthly'],
