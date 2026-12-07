@@ -355,6 +355,60 @@
                 </div>
 
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+                    <a href="{{ route('blog.seller_update') }}" class="bp-post-card">
+                        <div class="bp-post-img">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Report Preparations and Presentations.jpg') }}" alt="Weekly Seller Update Template for Listing Agents" loading="lazy">
+                            <div class="bp-post-category">Real Estate</div>
+                        </div>
+                        <div class="bp-post-body">
+                            <div class="bp-post-meta-sm">
+                                <span><i class="fas fa-calendar"></i> Dec 8, 2026</span>
+                                <span><i class="fas fa-clock"></i> 6 min read</span>
+                            </div>
+                            <h3 class="bp-post-title">Weekly Seller Update Template for Listing Agents</h3>
+                            <p class="bp-post-excerpt">A copy-and-paste weekly seller update: showings, buyer feedback, online activity, market changes and next steps, plus a text version.</p>
+                            <span class="bp-post-link">Read More <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+                    <a href="{{ route('blog.open_house_follow_up') }}" class="bp-post-card">
+                        <div class="bp-post-img">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/10 Tasks to Outsource to a Virtual Assistant Today.jpg') }}" alt="Open House Follow-Up Scripts and Timeline" loading="lazy">
+                            <div class="bp-post-category">Real Estate</div>
+                        </div>
+                        <div class="bp-post-body">
+                            <div class="bp-post-meta-sm">
+                                <span><i class="fas fa-calendar"></i> Dec 8, 2026</span>
+                                <span><i class="fas fa-clock"></i> 6 min read</span>
+                            </div>
+                            <h3 class="bp-post-title">Open House Follow-Up Scripts and Timeline</h3>
+                            <p class="bp-post-excerpt">Same-day texts and emails, a next-day call script, neighbor scripts and a two-week follow-up timeline for open house visitors.</p>
+                            <span class="bp-post-link">Read More <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+                    <a href="{{ route('blog.crm_cleanup') }}" class="bp-post-card">
+                        <div class="bp-post-img">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Managing Customer Relations.jpg') }}" alt="Real Estate CRM Cleanup Checklist (25 Steps)" loading="lazy">
+                            <div class="bp-post-category">Real Estate</div>
+                        </div>
+                        <div class="bp-post-body">
+                            <div class="bp-post-meta-sm">
+                                <span><i class="fas fa-calendar"></i> Dec 8, 2026</span>
+                                <span><i class="fas fa-clock"></i> 7 min read</span>
+                            </div>
+                            <h3 class="bp-post-title">Real Estate CRM Cleanup Checklist (25 Steps)</h3>
+                            <p class="bp-post-excerpt">Back up, merge duplicates, fix fields, stages and source tags, re-engage stale leads, flag opt-outs and keep the CRM clean every week.</p>
+                            <span class="bp-post-link">Read More <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.lead_follow_up_plan') }}" class="bp-post-card">
                         <div class="bp-post-img">
                             <img width="2240" height="1260" src="{{ asset('assets/images/blog/Managing Customer Relations.jpg') }}" alt="Real Estate Lead Follow-Up Plan: Day 1 to Day 90" loading="lazy">

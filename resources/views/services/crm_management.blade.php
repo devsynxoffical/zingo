@@ -115,7 +115,7 @@
                 <div class="sp-card">
                     <div class="sp-card-icon"><i class="fas fa-database"></i></div>
                     <h3 class="sp-card-title">Data Migration and Management</h3>
-                    <p class="sp-card-text">Migrating data from legacy systems or spreadsheets can be challenging. Our CRM Managed Services include secure data migration, cleaning, and structuring to ensure accuracy and accessibility. Proper CRM data management is crucial for reliable reporting and operational efficiency.</p>
+                    <p class="sp-card-text">Migrating data from legacy systems or spreadsheets can be challenging. Our CRM Managed Services include secure data migration, cleaning, and structuring to ensure accuracy and accessibility. Proper CRM data management is crucial for reliable reporting and operational efficiency. See our <a href="{{ route('blog.crm_cleanup') }}">real estate CRM cleanup checklist</a>.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="160">

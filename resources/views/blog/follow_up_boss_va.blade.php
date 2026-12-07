@@ -121,7 +121,7 @@
                                     </tbody>
                                 </table>
                             </div>
-                            <p>If your assistant makes calls, follow Do Not Call and calling-hour rules and keep value and contract questions with a licensee. Our <a href="{{ route('blog.isa_scripts_expired_fsbo') }}">ISA scripts for expired and FSBO leads</a> show where that line sits.</p>
+                            <p>If your assistant makes calls, follow Do Not Call and calling-hour rules and keep value and contract questions with a licensee. Our <a href="{{ route('blog.isa_scripts_expired_fsbo') }}">ISA scripts for expired and FSBO leads</a> show where that line sits. Starting with a messy database? Use our <a href="{{ route('blog.crm_cleanup') }}">real estate CRM cleanup checklist</a> first.</p>
 
                             <h2>7. Report every day and every week</h2>
                             <ul class="guide-list">

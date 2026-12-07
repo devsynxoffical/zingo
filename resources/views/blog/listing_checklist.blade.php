@@ -123,7 +123,7 @@
                                 <li style="list-style:decimal;">Confirm showing requests according to the seller&#39;s rules.</li>
                                 <li style="list-style:decimal;">Request feedback from every showing agent within a day.</li>
                                 <li style="list-style:decimal;">Log feedback and showing activity in the listing file.</li>
-                                <li style="list-style:decimal;">Send the seller a weekly report: showings, feedback, online views and next steps.</li>
+                                <li style="list-style:decimal;">Send the seller a weekly report: showings, feedback, online views and next steps (see our <a href="{{ route('blog.seller_update') }}">weekly seller update template</a>).</li>
                                 <li style="list-style:decimal;">Schedule and promote open houses the agent plans.</li>
                                 <li style="list-style:decimal;">Prepare a price review packet (activity and new comparable listings) for the agent before price conversations.</li>
                                 <li style="list-style:decimal;">Update the MLS for price changes, new photos or status changes once the agent approves them.</li>

@@ -79,10 +79,10 @@ The evidence column cites the GSC query (and position) or the cluster gap. The f
 | 14 | 12 Dec | Real Estate Lead Follow-Up Plan (Day 1 to Day 90) | real estate follow-up plan | ISA | "virtual assistant for lead follow up" (27) **Published 7 Dec** (/blog/real-estate-lead-follow-up-plan) |
 | 15 | 13 Dec | What Is an ISA in Real Estate? Duties, Pay and Metrics | what is an ISA | ISA | "virtual real estate isa" (55), "outsourced isa services" (38) **Skipped: covered by the ISA vs VA post and a new FAQ on the ISA page (7 Dec)** |
 | 16 | 14 Dec | Transaction Coordinator vs Listing Coordinator | TC vs listing coordinator | Listing / TC | Cluster gap between two money pages |
-| 17 | 15 Dec | Weekly Seller Update Template for Listing Agents | seller update template | Listing coordinator | Cluster gap; reusable template |
-| 18 | 16 Dec | Open House Follow-Up Scripts and Timeline | open house follow-up | ISA | Cluster gap |
+| 17 | 15 Dec | Weekly Seller Update Template for Listing Agents | seller update template | Listing coordinator | Published 8 Dec: /blog/weekly-seller-update-template |
+| 18 | 16 Dec | Open House Follow-Up Scripts and Timeline | open house follow-up | ISA | Published 8 Dec: /blog/open-house-follow-up-scripts |
 | 19 | 17 Dec | Circle Prospecting Scripts for Agents | circle prospecting script | Cold calling | Cold calling page lead type |
-| 20 | 18 Dec | Real Estate CRM Cleanup Checklist | CRM cleanup | Hub | FUB post cluster |
+| 20 | 18 Dec | Real Estate CRM Cleanup Checklist | CRM cleanup | Hub | Published 8 Dec: /blog/real-estate-crm-cleanup-checklist |
 | 21 | 19 Dec | Tenant Communication Templates for Property Managers | tenant communication templates | PM | PM cluster |
 | 22 | 20 Dec | Fair Housing Basics for Property Management Assistants | fair housing PM assistant | PM | PM compliance section |
 | 23 | 21 Dec | Real Estate VA KPIs: What to Track Weekly | real estate VA KPIs | Hub | Hub cluster |

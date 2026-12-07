@@ -134,6 +134,7 @@
                 ['Speed to Lead Guide', route('blog.speed_to_lead')],
                 ['90-Day Lead Follow-Up Plan', route('blog.lead_follow_up_plan')],
                 ['Zillow Lead Follow-Up Scripts', route('blog.zillow_follow_up')],
+                ['Open House Follow-Up Scripts', route('blog.open_house_follow_up')],
                 ['Real Estate Answering Service', route('service.answering_service')],
                 ['ISA Scripts for Expired & FSBO', route('blog.isa_scripts_expired_fsbo')],
                 ['VA in Follow Up Boss', route('blog.follow_up_boss_va')],

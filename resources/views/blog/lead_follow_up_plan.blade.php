@@ -113,7 +113,7 @@
                                     </tbody>
                                 </table>
                             </div>
-                            <p>For expired and FSBO scripts, see our <a href="{{ route('blog.isa_scripts_expired_fsbo') }}">ISA scripts for expired and FSBO leads</a>. For portal leads, see <a href="{{ route('blog.zillow_follow_up') }}">Zillow lead follow-up scripts and timing</a>.</p>
+                            <p>For expired and FSBO scripts, see our <a href="{{ route('blog.isa_scripts_expired_fsbo') }}">ISA scripts for expired and FSBO leads</a>. For portal leads, see <a href="{{ route('blog.zillow_follow_up') }}">Zillow lead follow-up scripts and timing</a>, and for sign-ins see <a href="{{ route('blog.open_house_follow_up') }}">open house follow-up scripts</a>.</p>
 
                             <h2>How do you set this up in your CRM?</h2>
                             <ol class="guide-list" style="padding-left:20px;">

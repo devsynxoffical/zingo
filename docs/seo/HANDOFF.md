@@ -76,6 +76,7 @@ Each check prints `LIVE OK` or `LIVE MISS` in the run log. Avoid `;` inside chec
 | 7 Dec | New post /blog/real-estate-lead-follow-up-plan (day 1 to day 90 cadence), linked from speed to lead and the ISA page |
 | 7 Dec | New posts /blog/zillow-lead-follow-up, /blog/wholesale-cold-calling-scripts, /blog/real-estate-do-not-call-rules, linked from the ISA, wholesale, cold calling and expired/FSBO pages |
 | 8 Dec | New post /blog/listing-coordinator-checklist (34 steps), linked from the listing coordinator page, TC checklist tool and tasks checklist post |
+| 8 Dec | New posts /blog/weekly-seller-update-template, /blog/open-house-follow-up-scripts, /blog/real-estate-crm-cleanup-checklist (calendar rows 17, 18, 20), linked from the listing coordinator, ISA and CRM pages and related posts |
 
 Results so far: impressions roughly doubled week on week (738 to 1,406), and clicks went from 6 to 15 (22 Nov to 5 Dec).
 
@@ -84,12 +85,12 @@ Results so far: impressions roughly doubled week on week (738 to 1,406), and cli
 ### Owner (off-site, only the owner can do these)
 1. Free listings with an identical name, website and phone: Clutch (highest priority, plus 2 to 3 client reviews), GoodFirms, Crunchbase, BBB, Apple Business Connect, Bing Places.
 2. Send the outreach pitches in `docs/seo/outreach-pitches.md`, 3 to 5 a day, with one follow-up after 7 days. Send Clever last.
-3. Request indexing in Search Console (about 10 a day): /listing-coordinator-virtual-assistant (discovered, not indexed), /blog/real-estate-isa-cost.
+3. Request indexing in Search Console (about 10 a day): /listing-coordinator-virtual-assistant (discovered, not indexed), /blog/real-estate-isa-cost, /blog/how-to-hire-a-real-estate-virtual-assistant, /wholesale-real-estate-cold-calling, /blog/listing-coordinator-checklist, and the three 8 Dec posts.
 4. GA4 measurement ID, when available, so leads can be tracked (code is ready; set `GA4_MEASUREMENT_ID` in the server `.env` or `config/seo.php`).
 5. Optional: a free PageSpeed API key for the live-audit workflow, real case studies with permission, and verified team facts for E-E-A-T.
 
 ### Code (next steps)
-1. One strong buyer-intent page per week (audit #11). "Cold calling for wholesalers pricing" and "what is an ISA" are now covered on the wholesale and ISA pages. Next ideas from the calendar: weekly seller update template (row 17), open house follow-up scripts (row 18), real estate CRM cleanup checklist (row 20). Prefer buyer-intent topics. A "virtual transaction coordinator for Florida agents" page needs owner confirmation first (state service pages are owner-gated). Also see `daily-blog-plan.md`.
+1. One strong buyer-intent page per week (audit #11). "Cold calling for wholesalers pricing" and "what is an ISA" are now covered on the wholesale and ISA pages. Calendar rows 17, 18 and 20 are published; pick the next unpublished rows. Prefer buyer-intent topics. A "virtual transaction coordinator for Florida agents" page needs owner confirmation first (state service pages are owner-gated). Also see `daily-blog-plan.md`.
 2. 4 Jan 2027: 30-day recheck in `docs/seo/audit-2026-12-06/ACTION-PLAN.md` (service queries in the top 20, non-brand clicks, third-party mentions, old Florida URLs gone from GSC).
 3. Watch the new pages: does /real-estate-answering-service take over "real estate answering service" from the hub (position 4.8 today)? Do the 3 to 4 Dec title changes lift CTR on Texas, Arizona and Colorado (page 1, 0 clicks)?
 4. Do not chase the head term "real estate virtual assistant". Do not buy links.
