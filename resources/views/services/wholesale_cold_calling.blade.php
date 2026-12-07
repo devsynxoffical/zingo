@@ -7,7 +7,7 @@
             'No long onboarding: give us your script, lists and dialer, and start with a free 2-day trial.',
         ],
         'glance' => 'wholesale',
-        'updated' => 'November 2026',
+        'updated' => 'December 2026',
         'answer' => '<strong>Wholesale real estate cold calling</strong> means calling property owners from targeted lists, such as absentee owners, tired landlords, pre-foreclosures, probate and vacant properties, to find people motivated to sell off-market. A cold caller qualifies each seller on condition, motivation, timeline and asking price, then passes warm leads to the investor or acquisitions manager. Zingo Assist provides trained wholesale cold callers to US investors, with a free 2-day trial.',
         'overview' => [
             'image' => 'assets/images/services/lead_generation.jpg',
@@ -75,12 +75,52 @@
                 ['Free 2-day trial', 'Hear real calls on your own lists before you commit.'],
             ],
         ],
+        'extras' => [
+            'pricing' => [
+                'label' => 'Pricing',
+                'title' => 'Wholesale Cold Calling Pricing',
+                'desc' => 'What a cold caller for real estate wholesalers typically costs per hour and per month in 2026.',
+                'plans' => [
+                    ['Part-time caller', '$8 – $15 / hr', '≈ $640 – $1,200 / month (80 hrs)', 'One calling shift a day on your best lists.'],
+                    ['Full-time caller', '$8 – $15 / hr', '≈ $1,300 – $2,400 / month (160 hrs)', 'A dedicated caller working new lists and follow-up every day.', 'Most common'],
+                    ['US-based caller', '$25 – $45 / hr', '≈ $4,000 – $7,200 / month (160 hrs)', 'Native US caller for markets where accent matters to sellers.'],
+                ],
+                'note' => 'Typical US market ranges in 2026, not a Zingo Assist price list. Experienced callers with strong objection handling sit at the top of each range. Budget separately for lists, skip tracing and a dialer seat (often $50 – $300 / month). We quote after a free consultation; see the <a href="' . route('blog.re_va_cost') . '">real estate VA pricing guide</a>.',
+            ],
+            'day' => [
+                'label' => 'A typical day',
+                'title' => 'A Day With Your Wholesale Cold Caller',
+                'desc' => 'A sample shift for a full-time caller working an investor&#39;s lists.',
+                'items' => [
+                    ['9:00', '<strong>Prep:</strong> load today&#39;s scrubbed list into the dialer and review yesterday&#39;s callbacks.'],
+                    ['9:30', '<strong>Power dialing:</strong> first calling block on absentee owners and tired landlords.'],
+                    ['12:00', '<strong>Hot lead hand-off:</strong> send qualified sellers to your acquisitions manager with notes.'],
+                    ['1:00', '<strong>Follow-up:</strong> call back warm leads and aged conversations from your CRM.'],
+                    ['3:00', '<strong>Second block:</strong> pre-foreclosure, probate or vacant lists inside legal calling hours.'],
+                    ['5:00', '<strong>Report:</strong> dials, contacts, conversations and leads per list for the day.'],
+                ],
+            ],
+            'tools' => [
+                'label' => 'Tools',
+                'title' => 'Dialers and CRMs We Work In',
+                'items' => [
+                    ['BatchDialer', 'Power and multi-line dialing'],
+                    ['Mojo', 'Dialing and list management'],
+                    ['Readymode', 'Predictive dialing'],
+                    ['CallTools', 'Dialing and call recording'],
+                    ['REsimpli', 'Lead logging and follow-up'],
+                    ['Podio', 'Custom investor CRM'],
+                    ['InvestorFuse', 'Follow-up automations'],
+                    ['PropStream', 'Lists and property data'],
+                ],
+            ],
+        ],
         'faqs' => [
             ['What is wholesale real estate cold calling?', 'It is outbound calling to property owners on targeted lists to find motivated sellers who may sell off-market to an investor. Callers qualify the seller and pass warm leads to the investor or acquisitions manager.'],
             ['How many calls can a cold caller make per day?', 'It depends on the dialer. With a power or multi-line dialer a full-time caller can typically make several hundred dials per shift; with manual dialing it is much lower. We set targets with you based on your dialer and lists.'],
             ['Is cold calling for real estate investors legal?', 'Yes, when campaigns follow the federal TCPA, the National Do Not Call Registry, state laws such as Florida&#39;s Telephone Solicitation Act, calling-hour limits and opt-out requests. Our <a href="' . route('rules.state', 'florida') . '#cold-calling-laws' . '">Florida cold calling laws guide</a> explains the main rules. Speak with your attorney about your specific campaign.'],
             ['Do you provide the lists and dialer?', 'Most investors provide their own lists and dialer so they keep ownership of their data. We can advise on list types and work inside the tools you already pay for.'],
-            ['How much do wholesale cold calling services cost?', 'Most providers charge hourly or per calling shift; offshore callers commonly range from about $8 to $15 per hour. Zingo Assist quotes after a free consultation based on hours and targets. See our <a href="' . route('blog.re_va_cost') . '">virtual assistant cost guide</a>.'],
+            ['How much do wholesale cold calling services cost?', 'Most providers charge hourly or per calling shift. A managed offshore caller commonly costs about $8 to $15 per hour, roughly $640 to $1,200 a month part-time or $1,300 to $2,400 full-time, and a US-based caller about $25 to $45 per hour. Lists, skip tracing and a dialer seat are extra. Zingo Assist quotes after a free consultation based on hours and targets. See our <a href="' . route('blog.re_va_cost') . '">real estate VA pricing guide</a>.'],
             ['Can your callers also follow up with old leads?', 'Yes. Many clients use the same caller for follow-up on aged leads and past conversations, which often produces deals your team missed.'],
         ],
         'links' => [
@@ -102,7 +142,7 @@
 @endphp
 @extends('layout.main')
 
-@section('title', 'Wholesale Real Estate Cold Calling | Zingo Assist')
+@section('title', 'Wholesale Real Estate Cold Calling Services | Zingo Assist')
 @section('meta_description', 'Cold calling for real estate wholesalers and investors: trained callers find and qualify motivated sellers and log every lead in your CRM. Free trial.')
 
 @push('css')
