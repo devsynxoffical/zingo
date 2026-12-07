@@ -114,6 +114,7 @@
         'links' => [
             'title' => 'Related Services',
             'items' => [
+                ['Listing Coordinator Checklist', route('blog.listing_checklist')],
                 ['VA Tasks Checklist (PDF)', route('blog.re_va_tasks_checklist')],
                 ['Real Estate Virtual Assistant', route('service.real_estate_virtual_assistant')],
                 ['Transaction Coordinator', route('service.real_estate_transaction_coordinator')],

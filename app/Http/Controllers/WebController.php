@@ -245,6 +245,11 @@ class WebController extends Controller
         return view('blog.wholesale_scripts');
     }
 
+    public function listing_checklist()
+    {
+        return view('blog.listing_checklist');
+    }
+
     public function lead_follow_up_plan()
     {
         return view('blog.lead_follow_up_plan');
@@ -393,6 +398,7 @@ class WebController extends Controller
             'blog.isa_cost' => ['blog.isa_cost', '0.7', 'monthly'],
             'blog.hire_re_va' => ['blog.hire_re_va', '0.7', 'monthly'],
             'blog.lead_follow_up_plan' => ['blog.lead_follow_up_plan', '0.7', 'monthly'],
+            'blog.listing_checklist' => ['blog.listing_checklist', '0.7', 'monthly'],
             'blog.wholesale_scripts' => ['blog.wholesale_scripts', '0.7', 'monthly'],
             'blog.dnc_rules' => ['blog.dnc_rules', '0.7', 'monthly'],
             'blog.zillow_follow_up' => ['blog.zillow_follow_up', '0.7', 'monthly'],

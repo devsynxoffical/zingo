@@ -67,7 +67,7 @@ The evidence column cites the GSC query (and position) or the cluster gap. The f
 | 2 | 30 Nov | Real Estate ISA vs Virtual Assistant: Which Do You Need? | ISA vs VA | ISA | ISA page queries at 38 to 55; 23 Nov plan |
 | 3 | 1 Dec | Transaction Coordinator SOP and Workflow Template | TC SOP template | TC services | "transaction coordinator sop template" (36.5), "quality control checklist" (59) | **Skipped: the TC checklist tool now targets "SOP template"**
 | 4 | 2 Dec | 25 Tasks to Give a Property Management Virtual Assistant | PM VA tasks | PM | PM cost guide queries at 7 to 22; 23 Nov plan **Published 4 Dec** (/blog/property-management-virtual-assistant-tasks) |
-| 5 | 3 Dec | Listing Coordinator Checklist: From Signed Listing to Live | listing coordinator checklist | Listing coordinator | Listing coordinator page not indexed yet, needs supporting content and links |
+| 5 | 3 Dec | Listing Coordinator Checklist: From Signed Listing to Live | listing coordinator checklist | Listing coordinator | Listing coordinator page not indexed yet, needs supporting content and links **Published 8 Dec** (/blog/listing-coordinator-checklist) |
 | 6 | 4 Dec | Can a Virtual Assistant Access the MLS? Rules and Safe Setup | VA MLS access | Hub / rules | "MLS login credentials ... unlicensed assistant" (7 to 8.5) |
 | 7 | 5 Dec | Property Management Answering Service vs Virtual Assistant | PM answering service cost | PM | "cost of property management answering service" (40) |
 | 8 | 6 Dec | How to Hire a Real Estate Virtual Assistant (Interview Questions) | hire a real estate VA | Hub | Hub cluster gap; commercial intent **Published 7 Dec** (/blog/how-to-hire-a-real-estate-virtual-assistant) |

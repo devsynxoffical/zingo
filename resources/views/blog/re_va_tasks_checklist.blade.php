@@ -109,7 +109,7 @@
 
                             <h2>How to hand the checklist to your assistant</h2>
                             <ol class="guide-list" style="padding-left:20px;">
-                                <li style="list-style:decimal;"><strong>Tick what you will delegate</strong> and cross out what you will keep. Still hiring? See <a href="{{ route('blog.hire_re_va') }}">how to hire a real estate virtual assistant</a>.</li>
+                                <li style="list-style:decimal;"><strong>Tick what you will delegate</strong> and cross out what you will keep. Still hiring? See <a href="{{ route('blog.hire_re_va') }}">how to hire a real estate virtual assistant</a>. For listings, use the <a href="{{ route('blog.listing_checklist') }}">listing coordinator checklist</a>.</li>
                                 <li style="list-style:decimal;"><strong>Record a short screen video</strong> of how you do each ticked task today. That becomes the SOP; use our <a href="{{ route('blog.re_va_sop') }}">real estate VA SOP template with 8 examples</a>.</li>
                                 <li style="list-style:decimal;"><strong>Start with the daily list</strong> for two weeks, then add weekly, listing and transaction tasks.</li>
                                 <li style="list-style:decimal;"><strong>Agree on one report</strong>: five lines at the end of each day.</li>

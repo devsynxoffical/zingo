@@ -337,6 +337,24 @@
                 </div>
 
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+                    <a href="{{ route('blog.listing_checklist') }}" class="bp-post-card">
+                        <div class="bp-post-img">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/need a VA.jpg') }}" alt="Listing Coordinator Checklist: From Signed Listing to Live" loading="lazy">
+                            <div class="bp-post-category">Real Estate</div>
+                        </div>
+                        <div class="bp-post-body">
+                            <div class="bp-post-meta-sm">
+                                <span><i class="fas fa-calendar"></i> Dec 8, 2026</span>
+                                <span><i class="fas fa-clock"></i> 7 min read</span>
+                            </div>
+                            <h3 class="bp-post-title">Listing Coordinator Checklist: From Signed Listing to Live</h3>
+                            <p class="bp-post-excerpt">34 steps from signed agreement to accepted offer: documents, photos, MLS input, launch day, showings, seller updates and hand-off.</p>
+                            <span class="bp-post-link">Read More <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.lead_follow_up_plan') }}" class="bp-post-card">
                         <div class="bp-post-img">
                             <img width="2240" height="1260" src="{{ asset('assets/images/blog/Managing Customer Relations.jpg') }}" alt="Real Estate Lead Follow-Up Plan: Day 1 to Day 90" loading="lazy">

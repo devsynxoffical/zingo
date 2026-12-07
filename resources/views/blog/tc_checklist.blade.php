@@ -72,6 +72,8 @@
                                 <p>A <strong>transaction coordinator checklist</strong> turns every deal into the same {{ $total }} steps across six stages: <strong>contract accepted, inspection period, financing and appraisal, title and HOA, final week, and closing</strong>. The coordinator builds the deadline calendar from the executed contract, keeps every party updated and makes sure the file is complete for the broker.</p>
                             </div>
 
+                            <p style="font-size:15px;"><em>Before the contract: our <a href="{{ route('blog.listing_checklist') }}">listing coordinator checklist</a> covers signed listing to accepted offer.</em></p>
+
                             <p>Most deals that go wrong do not fall apart over price. They slip on a missed inspection deadline, an appraisal nobody chased or a wire sent to the wrong account. A checklist removes memory from the process. Use the one below for every file; tick the boxes as you go and your progress is saved in this browser.</p>
 
                             <div class="ck-download">

@@ -28,6 +28,7 @@ Route::controller(WebController::class)->group(function () {
     Route::get('/blog/real-estate-isa-cost', 'isa_cost')->name('blog.isa_cost');
     Route::get('/blog/how-to-hire-a-real-estate-virtual-assistant', 'hire_re_va')->name('blog.hire_re_va');
     Route::get('/blog/real-estate-lead-follow-up-plan', 'lead_follow_up_plan')->name('blog.lead_follow_up_plan');
+    Route::get('/blog/listing-coordinator-checklist', 'listing_checklist')->name('blog.listing_checklist');
     Route::get('/blog/wholesale-cold-calling-scripts', 'wholesale_scripts')->name('blog.wholesale_scripts');
     Route::get('/blog/real-estate-do-not-call-rules', 'dnc_rules')->name('blog.dnc_rules');
     Route::get('/blog/zillow-lead-follow-up', 'zillow_follow_up')->name('blog.zillow_follow_up');
