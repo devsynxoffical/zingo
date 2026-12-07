@@ -283,6 +283,24 @@
                 </div>
 
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+                    <a href="{{ route('blog.lead_follow_up_plan') }}" class="bp-post-card">
+                        <div class="bp-post-img">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Managing Customer Relations.jpg') }}" alt="Real Estate Lead Follow-Up Plan: Day 1 to Day 90" loading="lazy">
+                            <div class="bp-post-category">Real Estate</div>
+                        </div>
+                        <div class="bp-post-body">
+                            <div class="bp-post-meta-sm">
+                                <span><i class="fas fa-calendar"></i> Dec 7, 2026</span>
+                                <span><i class="fas fa-clock"></i> 7 min read</span>
+                            </div>
+                            <h3 class="bp-post-title">Real Estate Lead Follow-Up Plan: Day 1 to Day 90</h3>
+                            <p class="bp-post-excerpt">Call and text cadence, what to send each week, follow-up by lead type, CRM setup and the numbers to track.</p>
+                            <span class="bp-post-link">Read More <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.hire_re_va') }}" class="bp-post-card">
                         <div class="bp-post-img">
                             <img width="1600" height="900" src="{{ asset('assets/images/blog/Research.jpg') }}" alt="How to Hire a Real Estate Virtual Assistant: 7 Steps" loading="lazy">

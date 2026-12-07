@@ -76,7 +76,7 @@ The evidence column cites the GSC query (and position) or the cluster gap. The f
 | 11 | 9 Dec | How to Onboard a Real Estate VA in 7 Days | onboard real estate VA | Hub | 23 Nov plan; supports the SOP post |
 | 12 | 10 Dec | Wholesale Cold Calling Scripts for Motivated Sellers | wholesale cold calling script | Wholesale | "real estate cold calling services for wholesalers" (26 to 33) |
 | 13 | 11 Dec | Skip Tracing for Real Estate Investors: How a VA Runs It | skip tracing VA | Investor | Investor page queries at 50 to 58 |
-| 14 | 12 Dec | Real Estate Lead Follow-Up Plan (Day 1 to Day 90) | real estate follow-up plan | ISA | "virtual assistant for lead follow up" (27) |
+| 14 | 12 Dec | Real Estate Lead Follow-Up Plan (Day 1 to Day 90) | real estate follow-up plan | ISA | "virtual assistant for lead follow up" (27) **Published 7 Dec** (/blog/real-estate-lead-follow-up-plan) |
 | 15 | 13 Dec | What Is an ISA in Real Estate? Duties, Pay and Metrics | what is an ISA | ISA | "virtual real estate isa" (55), "outsourced isa services" (38) **Skipped: covered by the ISA vs VA post and a new FAQ on the ISA page (7 Dec)** |
 | 16 | 14 Dec | Transaction Coordinator vs Listing Coordinator | TC vs listing coordinator | Listing / TC | Cluster gap between two money pages |
 | 17 | 15 Dec | Weekly Seller Update Template for Listing Agents | seller update template | Listing coordinator | Cluster gap; reusable template |

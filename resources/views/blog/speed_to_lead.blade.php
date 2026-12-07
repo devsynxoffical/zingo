@@ -108,7 +108,7 @@
                                 <li><strong>Day 1:</strong> call within 5 minutes, text, second call later in the day.</li>
                                 <li><strong>Day 2:</strong> call at a different time of day; text with a helpful link (similar homes, a market snapshot).</li>
                                 <li><strong>Day 3–4:</strong> call and email.</li>
-                                <li><strong>Day 7:</strong> final call of the first week, then move to a nurture plan.</li>
+                                <li><strong>Day 7:</strong> final call of the first week, then move to a nurture plan. See our <a href="{{ route('blog.lead_follow_up_plan') }}">day 1 to day 90 lead follow-up plan</a>.</li>
                             </ul>
                             <p>Spread attempts across mornings, lunchtimes and early evenings, stay within legal calling hours and honor opt-outs immediately. In Florida that means 8 a.m. to 8 p.m. and no more than three calls in 24 hours on the same subject; see our <a href="{{ route('rules.state', 'florida') . '#cold-calling-laws' }}">Florida calling laws guide</a>. Who makes the call matters too: in Texas, only a license holder may call a lead to ask whether they want to buy, sell or lease (<a href="{{ route('rules.state', 'texas') }}">Texas assistant rules</a>), and California limits unlicensed callers to gauging general interest (<a href="{{ route('rules.state', 'california') }}">California assistant rules</a>).</p>
 
