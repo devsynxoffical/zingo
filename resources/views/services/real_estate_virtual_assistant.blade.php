@@ -152,6 +152,7 @@
             'items' => [
                 ['VA Tasks Checklist (PDF)', route('blog.re_va_tasks_checklist')],
                 ['VA SOP Template (8 Examples)', route('blog.re_va_sop')],
+                ['How to Hire a Real Estate VA', route('blog.hire_re_va')],
                 ['Real Estate ISA Services', route('service.real_estate_isa')],
                 ['Listing Coordinator', route('service.listing_coordinator')],
                 ['Expired & FSBO Calling', route('service.expired_fsbo_calling')],
