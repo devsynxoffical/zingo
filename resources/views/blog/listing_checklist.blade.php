@@ -109,7 +109,7 @@
 
                             <h2>What should you check on launch day? (steps 14 to 20)</h2>
                             <ol class="guide-list" style="padding-left:20px;" start="14">
-                                <li style="list-style:decimal;">Submit or activate the MLS listing once the agent approves it.</li>
+                                <li style="list-style:decimal;">Submit or activate the MLS listing once the agent approves it, using the coordinator&#39;s own MLS login (see <a href="{{ route('blog.va_mls_access') }}">can a virtual assistant access the MLS?</a>).</li>
                                 <li style="list-style:decimal;">Check every field, photo and the virtual tour link on the live MLS listing.</li>
                                 <li style="list-style:decimal;">Confirm syndication to the major portals and fix any errors.</li>
                                 <li style="list-style:decimal;">Post just-listed graphics on social media and the agent&#39;s website.</li>

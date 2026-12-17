@@ -409,6 +409,24 @@
                 </div>
 
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+                    <a href="{{ route('blog.va_mls_access') }}" class="bp-post-card">
+                        <div class="bp-post-img">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Organizing Meetings and Appointments.jpg') }}" alt="Can a Virtual Assistant Access the MLS? Rules and Safe Setup" loading="lazy">
+                            <div class="bp-post-category">Real Estate</div>
+                        </div>
+                        <div class="bp-post-body">
+                            <div class="bp-post-meta-sm">
+                                <span><i class="fas fa-calendar"></i> Dec 17, 2026</span>
+                                <span><i class="fas fa-clock"></i> 6 min read</span>
+                            </div>
+                            <h3 class="bp-post-title">Can a Virtual Assistant Access the MLS? Rules and Safe Setup</h3>
+                            <p class="bp-post-excerpt">Why sharing your MLS login breaks the rules, how assistant logins work, what an assistant may do in the MLS and a safe setup checklist.</p>
+                            <span class="bp-post-link">Read More <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.lead_follow_up_plan') }}" class="bp-post-card">
                         <div class="bp-post-img">
                             <img width="2240" height="1260" src="{{ asset('assets/images/blog/Managing Customer Relations.jpg') }}" alt="Real Estate Lead Follow-Up Plan: Day 1 to Day 90" loading="lazy">

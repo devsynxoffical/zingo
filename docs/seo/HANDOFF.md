@@ -77,6 +77,7 @@ Each check prints `LIVE OK` or `LIVE MISS` in the run log. Avoid `;` inside chec
 | 7 Dec | New posts /blog/zillow-lead-follow-up, /blog/wholesale-cold-calling-scripts, /blog/real-estate-do-not-call-rules, linked from the ISA, wholesale, cold calling and expired/FSBO pages |
 | 8 Dec | New post /blog/listing-coordinator-checklist (34 steps), linked from the listing coordinator page, TC checklist tool and tasks checklist post |
 | 8 Dec | New posts /blog/weekly-seller-update-template, /blog/open-house-follow-up-scripts, /blog/real-estate-crm-cleanup-checklist (calendar rows 17, 18, 20), linked from the listing coordinator, ISA and CRM pages and related posts |
+| 17 Dec | Weekly report `docs/seo/reports/weekly-2026-12-14.md`; new post /blog/virtual-assistant-mls-access (calendar row 6), linked from the Florida rules FAQ and the listing checklist |
 
 Results so far: impressions roughly doubled week on week (738 to 1,406), and clicks went from 6 to 15 (22 Nov to 5 Dec).
 

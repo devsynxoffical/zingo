@@ -19,6 +19,7 @@ return [
         ['route' => 'blog.seller_update', 'title' => "Weekly Seller Update Template for Listing Agents", 'image' => 'assets/images/blog/Report Preparations and Presentations.jpg', 'topic' => 're'],
         ['route' => 'blog.open_house_follow_up', 'title' => "Open House Follow-Up Scripts and Timeline", 'image' => 'assets/images/blog/10 Tasks to Outsource to a Virtual Assistant Today.jpg', 'topic' => 're'],
         ['route' => 'blog.crm_cleanup', 'title' => "Real Estate CRM Cleanup Checklist (25 Steps)", 'image' => 'assets/images/blog/Managing Customer Relations.jpg', 'topic' => 're'],
+        ['route' => 'blog.va_mls_access', 'title' => "Can a Virtual Assistant Access the MLS? Rules and Safe Setup", 'image' => 'assets/images/blog/Organizing Meetings and Appointments.jpg', 'topic' => 're'],
         ['route' => 'blog.lead_follow_up_plan', 'title' => "Real Estate Lead Follow-Up Plan: Day 1 to Day 90", 'image' => 'assets/images/blog/Managing Customer Relations.jpg', 'topic' => 're'],
         ['route' => 'blog.hire_re_va', 'title' => "How to Hire a Real Estate Virtual Assistant: 7 Steps", 'image' => 'assets/images/blog/Research.jpg', 'topic' => 're'],
         ['route' => 'blog.isa_cost', 'title' => "How Much Does a Real Estate ISA Cost? (2026 Pricing)", 'image' => 'assets/images/blog/Handling Email Communication.jpg', 'topic' => 're'],
