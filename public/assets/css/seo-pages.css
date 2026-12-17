@@ -358,3 +358,33 @@ html { overflow-x: hidden; }
 .rl-offer-btn { display: inline-block; background: #A52673; color: #fff !important; padding: 11px 24px; border-radius: 25px; font-weight: 600; text-decoration: none; margin-right: 12px; }
 .rl-offer-btn:hover { background: #8c1f61; }
 .rl-offer-note { display: inline-block; font-size: 14px; color: #555; margin-top: 8px; }
+
+/* Inner page header (blog posts, rules pages, FAQ): compact instead of the full-screen home hero.
+   hero-fix.css gives every .banner-section min-height: min(100vh, 850px), which pushed the post title below the fold. */
+.banner-section.two.inner {
+    min-height: 0 !important;
+    padding-top: 118px !important;
+    padding-bottom: 34px !important;
+    display: block;
+    background: linear-gradient(180deg, #F3F6FF 0%, #FBF4F8 100%);
+    border-bottom: 1px solid rgba(165, 38, 115, .10);
+}
+.banner-section.two.inner .container { display: block; }
+.banner-section.two.inner .row { margin-bottom: 0; min-height: 0 !important; }
+.banner-section.two.inner .row > [class*="col-"] { margin-bottom: 0; }
+.banner-section.two.inner .banner-content {
+    margin: 0 !important;
+    width: 100%;
+    text-align: center;
+}
+.banner-section.two.inner .banner-content-header .title {
+    font-size: clamp(26px, 2.6vw, 36px) !important;
+    line-height: 1.25 !important;
+    margin-bottom: 8px !important;
+}
+.banner-section.two.inner .breadcrumb { justify-content: center; margin-bottom: 0; }
+.banner-section.two.inner ~ .blog-section { margin-top: 0 !important; padding-top: 48px !important; }
+@media (max-width: 991px) {
+    .banner-section.two.inner { padding-top: 92px !important; padding-bottom: 26px !important; }
+    .banner-section.two.inner ~ .blog-section { padding-top: 28px !important; }
+}
