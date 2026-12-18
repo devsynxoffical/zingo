@@ -1,6 +1,7 @@
 @php
     $faqs = [
         ['Are real estate agents exempt from Do Not Call rules?', 'No. There is no general exemption for real estate agents. Calls to homeowners to offer listing or buying services, including calls to expired and FSBO sellers, are telemarketing calls, so numbers on the National Do Not Call Registry must be removed unless an exemption such as an established business relationship or written permission applies.'],
+        ['Can I call open house visitors who are on the Do Not Call list?', 'Usually for up to 3 months. Real estate licensing courses generally treat an open house sign-in as an inquiry, and the established business relationship exemption lets you call someone up to 3 months after their inquiry. After that, you need their written permission or a later inquiry or transaction. If they ask you to stop, stop right away.'],
         ['What is the established business relationship exemption?', 'Under the federal rules you may call a consumer on the registry for up to 18 months after their last purchase or transaction with you, or up to 3 months after they made an inquiry or application. If they ask you to stop calling, you must stop, even within those windows.'],
         ['How often do you have to scrub against the Do Not Call list?', 'At least every 31 days. Download the current registry data for the area codes you call and remove listed numbers before calling, and check your internal do-not-call list before every campaign.'],
         ['What are the penalties for calling numbers on the Do Not Call list?', 'The FTC can seek civil penalties of more than $50,000 per violating call. Under the TCPA, consumers can sue for $500 per violation, up to $1,500 if the violation was willful or knowing, and state laws can add their own penalties.'],
@@ -12,8 +13,8 @@
 
 @section('og_type', 'article')
 @section('og_image', asset('assets/images/blog/Media management.jpg'))
-@section('title', 'Do Not Call Rules for Real Estate Agents (2026 Guide)')
-@section('meta_description', 'Do Not Call rules for real estate agents: who you can call, exemptions, scrubbing every 31 days, calling hours, texts, penalties and state rules.')
+@section('title', 'Do Not Call Rules for Real Estate Agents: Exemptions (2026)')
+@section('meta_description', 'Can agents call numbers on the Do Not Call list? The exemptions (18 months, 3 months, open house sign-ins), scrubbing every 31 days, hours and penalties.')
 
 @push('schema')
     @include('partials.schema-page', [
@@ -22,6 +23,7 @@
         'description' => 'A plain-English guide to the National Do Not Call Registry for real estate agents: exemptions, scrubbing, calling hours, texts, internal do-not-call lists, penalties and state rules.',
         'breadcrumbs' => [['Blog', route('blog')]],
         'datePublished' => '2026-12-07',
+        'dateModified' => '2026-12-18',
         'image' => asset('assets/images/blog/Media management.jpg'),
         'faqs' => array_map(fn ($f) => [$f[0], html_entity_decode($f[1], ENT_QUOTES)], $faqs),
     ])
@@ -99,6 +101,7 @@
                                 <li><strong>Personal relationships:</strong> calls to friends, family and acquaintances are generally not covered, but do not stretch this to people you have never met.</li>
                             </ul>
                             <p>Even with an exemption, if someone asks you to stop calling, add them to your internal do-not-call list and stop.</p>
+                            <p><strong>Open house sign-ins:</strong> real estate licensing courses generally treat signing an open house register as an inquiry, so you may follow up for up to 3 months even if the visitor&#39;s number is on the registry. A consent line on the sign-in sheet gives you a clearer record. See our <a href="{{ route('blog.open_house_follow_up') }}">open house follow-up scripts</a>.</p>
 
                             <h2>How do you set up compliant cold calling?</h2>
                             <ol class="guide-list" style="padding-left:20px;">
@@ -146,7 +149,7 @@
                                 <li><a href="{{ route('rules.state', 'florida') }}">Zingo Assist: Florida rules (Telephone Solicitation Act)</a></li>
                             </ul>
 
-                            <p class="guide-note">General information, not legal advice. Telemarketing rules change; confirm your calling program with a lawyer. Last reviewed December 7, 2026.</p>
+                            <p class="guide-note">General information, not legal advice. Telemarketing rules change; confirm your calling program with a lawyer. Last reviewed December 18, 2026.</p>
                         </div>
                     </div>
                 </div>

@@ -122,7 +122,7 @@
                 <div class="sp-card">
                     <div class="sp-card-icon"><i class="fas fa-sync-alt"></i></div>
                     <h3 class="sp-card-title">Workflow Automation</h3>
-                    <p class="sp-card-text">Manual workflows consume time and reduce productivity. Zingo Assist CRM Management Services automate routine processes such as follow-up reminders, task assignments, lead scoring, and customer notifications. Automation ensures that your team can focus on high-value activities, increasing efficiency and reducing human error.</p>
+                    <p class="sp-card-text">Manual workflows consume time and reduce productivity. Zingo Assist CRM Management Services automate routine processes such as follow-up reminders, task assignments, lead scoring, and customer notifications. Automation ensures that your team can focus on high-value activities, increasing efficiency and reducing human error. For a ready-made cadence, see our <a href="{{ route('blog.lead_follow_up_plan') }}">real estate lead follow-up plan</a>.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">

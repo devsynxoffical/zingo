@@ -383,8 +383,10 @@ html { overflow-x: hidden; }
     margin-bottom: 8px !important;
 }
 .banner-section.two.inner .breadcrumb { justify-content: center; margin-bottom: 0; }
-.banner-section.two.inner ~ .blog-section { margin-top: 0 !important; padding-top: 48px !important; }
+.banner-section.two.inner ~ .blog-section,
+.banner-section.two.inner ~ .faq-section { margin-top: 0 !important; padding-top: 48px !important; }
 @media (max-width: 991px) {
     .banner-section.two.inner { padding-top: 92px !important; padding-bottom: 26px !important; }
-    .banner-section.two.inner ~ .blog-section { padding-top: 28px !important; }
+    .banner-section.two.inner ~ .blog-section,
+    .banner-section.two.inner ~ .faq-section { padding-top: 28px !important; }
 }

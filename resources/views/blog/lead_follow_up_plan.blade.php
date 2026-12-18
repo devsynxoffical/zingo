@@ -11,8 +11,8 @@
 
 @section('og_type', 'article')
 @section('og_image', asset('assets/images/blog/Managing Customer Relations.jpg'))
-@section('title', 'Real Estate Lead Follow-Up Plan: Day 1 to Day 90')
-@section('meta_description', 'A real estate lead follow-up plan from day 1 to day 90: call and text cadence, what to send each week, follow-up by lead type, CRM setup and KPIs.')
+@section('title', 'Real Estate Lead Follow-Up: A Day 1 to Day 90 Plan')
+@section('meta_description', 'Real estate lead follow-up from day 1 to day 90: call and text cadence, what to send each week, follow-up by lead source and type, CRM setup and KPIs.')
 
 @push('schema')
     @include('partials.schema-page', [
@@ -21,6 +21,7 @@
         'description' => 'A day 1 to day 90 follow-up plan for real estate leads: call and text cadence, what to send each week, follow-up by lead type, CRM setup, compliance and KPIs.',
         'breadcrumbs' => [['Blog', route('blog')]],
         'datePublished' => '2026-12-07',
+        'dateModified' => '2026-12-18',
         'image' => asset('assets/images/blog/Managing Customer Relations.jpg'),
         'faqs' => $faqs,
     ])
@@ -72,6 +73,9 @@
 
                             <p>Most leads are not ready to talk the day they register. Some are browsing, some are months from moving, and some already talked to another agent. The agent who still follows up in month three, with something useful each time, is often the one who gets the appointment. This plan gives you a cadence you, your team or an <a href="{{ route('service.real_estate_isa') }}">inside sales agent</a> can run for every new lead.</p>
 
+                            <h2>What is real estate lead follow-up?</h2>
+                            <p>Real estate lead follow-up is every contact you make with a buyer or seller lead after their first inquiry, until they book an appointment, buy or sell, or ask you to stop. It covers calls, texts, emails and useful updates such as matching homes or a home value review, all logged in your CRM so nothing slips.</p>
+
                             <h2>The 90-day follow-up plan at a glance</h2>
                             <div class="guide-table-wrap">
                                 <table class="guide-table">
@@ -113,6 +117,21 @@
                                     </tbody>
                                 </table>
                             </div>
+                            <h2>How should follow-up differ by lead source?</h2>
+                            <div class="guide-table-wrap">
+                                <table class="guide-table">
+                                    <thead><tr><th>Lead source</th><th>What the lead expects</th><th>First follow-up</th></tr></thead>
+                                    <tbody>
+                                        <tr><td>Zillow, Realtor.com and other portals</td><td>Information on the home they clicked, often from several agents at once</td><td>Call within minutes about that home, then text; offer a showing</td></tr>
+                                        <tr><td>Your website or IDX search</td><td>Listings that match their saved search</td><td>Call and confirm their search; set up listing alerts</td></tr>
+                                        <tr><td>Facebook, Instagram or Google ads</td><td>The offer in the ad (home value, guide, list of homes)</td><td>Deliver what the ad promised first, then ask one question</td></tr>
+                                        <tr><td>Sign call or text</td><td>Price and details of the home they drove by</td><td>Answer about the home, then ask what they are looking for</td></tr>
+                                        <tr><td>Open house sign-in</td><td>Answers about the home they visited</td><td>Same-day thank-you, next-day call</td></tr>
+                                        <tr><td>Referral</td><td>A trusted, personal contact</td><td>Personal call the same day; thank the referrer</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
                             <p>For expired and FSBO scripts, see our <a href="{{ route('blog.isa_scripts_expired_fsbo') }}">ISA scripts for expired and FSBO leads</a>. For portal leads, see <a href="{{ route('blog.zillow_follow_up') }}">Zillow lead follow-up scripts and timing</a>, and for sign-ins see <a href="{{ route('blog.open_house_follow_up') }}">open house follow-up scripts</a>.</p>
 
                             <h2>How do you set this up in your CRM?</h2>
@@ -156,7 +175,7 @@
                                 <li><a href="https://www.donotcall.gov/" target="_blank" rel="noopener">National Do Not Call Registry</a></li>
                             </ul>
 
-                            <p class="guide-note">General guidance for real estate teams, not legal advice. Confirm consent and calling rules with your broker or attorney. Last reviewed December 7, 2026.</p>
+                            <p class="guide-note">General guidance for real estate teams, not legal advice. Confirm consent and calling rules with your broker or attorney. Last reviewed December 18, 2026.</p>
                         </div>
                     </div>
                 </div>

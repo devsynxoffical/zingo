@@ -132,7 +132,7 @@
             'title' => 'Related Real Estate Services',
             'items' => [
                 ['Speed to Lead Guide', route('blog.speed_to_lead')],
-                ['90-Day Lead Follow-Up Plan', route('blog.lead_follow_up_plan')],
+                ['Real Estate Lead Follow-Up Plan', route('blog.lead_follow_up_plan')],
                 ['Zillow Lead Follow-Up Scripts', route('blog.zillow_follow_up')],
                 ['Open House Follow-Up Scripts', route('blog.open_house_follow_up')],
                 ['Real Estate Answering Service', route('service.answering_service')],

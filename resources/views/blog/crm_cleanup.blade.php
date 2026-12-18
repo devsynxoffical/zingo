@@ -143,7 +143,7 @@
                                     </tbody>
                                 </table>
                             </div>
-                            <p>Once the CRM is clean, plug new leads into a <a href="{{ route('blog.lead_follow_up_plan') }}">90-day lead follow-up plan</a> so nothing falls through again. If you use Follow Up Boss, see what a <a href="{{ route('blog.follow_up_boss_va') }}">Follow Up Boss virtual assistant</a> can handle each day.</p>
+                            <p>Once the CRM is clean, plug new leads into a <a href="{{ route('blog.lead_follow_up_plan') }}">90-day real estate lead follow-up plan</a> so nothing falls through again. If you use Follow Up Boss, see what a <a href="{{ route('blog.follow_up_boss_va') }}">Follow Up Boss virtual assistant</a> can handle each day.</p>
 
                             <h2>Which rules matter during a cleanup?</h2>
                             <p>Keep opt-out requests and consent records when you merge contacts, never re-add someone who asked not to be contacted, and scrub call lists before outreach. Our guide to <a href="{{ route('blog.dnc_rules') }}">Do Not Call rules for real estate agents</a> covers scrubbing, calling hours and texts.</p>
