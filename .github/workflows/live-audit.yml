@@ -28,7 +28,7 @@ jobs:
           printf '%s\n' "$CHECKS" | tr ';' '\n' | while IFS= read -r line; do
             [ -z "$line" ] && continue
             path="${line%%|*}"; text="${line#*|}"
-            curl -s -A "$UA" "https://zingoassist.us${path}?nocache=$(date +%s)" -o check.html
+            curl -sL -A "$UA" "https://zingoassist.us${path}?nocache=$(date +%s)" -o check.html
             if grep -qF -- "$text" check.html; then echo "LIVE OK   $path | $text"; else echo "LIVE MISS $path | $text"; echo miss >> misses.txt; fi
           done
           if [ -f misses.txt ]; then echo "Some live checks failed"; exit 1; fi
