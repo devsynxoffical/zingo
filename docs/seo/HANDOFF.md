@@ -79,6 +79,7 @@ Each check prints `LIVE OK` or `LIVE MISS` in the run log. Avoid `;` inside chec
 | 8 Dec | New posts /blog/weekly-seller-update-template, /blog/open-house-follow-up-scripts, /blog/real-estate-crm-cleanup-checklist (calendar rows 17, 18, 20), linked from the listing coordinator, ISA and CRM pages and related posts |
 | 17 Dec | Weekly report `docs/seo/reports/weekly-2026-12-14.md`; new post /blog/virtual-assistant-mls-access (calendar row 6), linked from the Florida rules FAQ and the listing checklist |
 | 18 Dec | Compact header on blog, rules and FAQ pages (was an 850px empty hero). DNC post title 'Exemptions (2026)' + open house sign-in FAQ. Lead follow-up plan: definition section, 'by lead source' table, exact-phrase anchors from speed to lead, ISA, CRM pages. Texas, Zillow and answering service left unchanged (queries are a competitor brand or too little data). |
+| 21 Dec | Weekly report `docs/seo/reports/weekly-2026-12-21.md`; new post /blog/virtual-leasing-assistant (from GSC query 'virtual leasing assistant'), linked from the PM page and PM tasks post |
 
 Results so far: impressions roughly doubled week on week (738 to 1,406), and clicks went from 6 to 15 (22 Nov to 5 Dec).
 

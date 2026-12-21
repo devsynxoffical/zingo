@@ -203,7 +203,7 @@
                 <div class="sp-card">
                     <div class="sp-card-icon"><i class="fas fa-bullhorn"></i></div>
                     <h3 class="sp-card-title">Leasing support</h3>
-                    <p class="sp-card-text">Write and post vacancy listings for your approval, answer listing inquiries and keep the showing calendar full.</p>
+                    <p class="sp-card-text">Write and post vacancy listings for your approval, answer listing inquiries and keep the showing calendar full. See <a href="{{ route('blog.leasing_va') }}">what a virtual leasing assistant does</a>.</p>
                 </div>
             </div>
         </div>

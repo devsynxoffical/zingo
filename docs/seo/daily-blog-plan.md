@@ -83,6 +83,7 @@ The evidence column cites the GSC query (and position) or the cluster gap. The f
 | 18 | 16 Dec | Open House Follow-Up Scripts and Timeline | open house follow-up | ISA | Published 8 Dec: /blog/open-house-follow-up-scripts |
 | 19 | 17 Dec | Circle Prospecting Scripts for Agents | circle prospecting script | Cold calling | Cold calling page lead type |
 | 20 | 18 Dec | Real Estate CRM Cleanup Checklist | CRM cleanup | Hub | Published 8 Dec: /blog/real-estate-crm-cleanup-checklist |
+| 21b | 21 Dec | What Does a Virtual Leasing Assistant Do? Tasks and Rules | virtual leasing assistant | PM | Published 21 Dec: /blog/virtual-leasing-assistant (GSC: "virtual leasing assistant" 14 impr at 51) |
 | 21 | 19 Dec | Tenant Communication Templates for Property Managers | tenant communication templates | PM | PM cluster |
 | 22 | 20 Dec | Fair Housing Basics for Property Management Assistants | fair housing PM assistant | PM | PM compliance section |
 | 23 | 21 Dec | Real Estate VA KPIs: What to Track Weekly | real estate VA KPIs | Hub | Hub cluster |

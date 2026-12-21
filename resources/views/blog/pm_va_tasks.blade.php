@@ -113,6 +113,7 @@
                                 <li style="list-style:decimal;"><strong>Book showings</strong> for your leasing agent or set up self-showing access, and send reminders.</li>
                                 <li style="list-style:decimal;"><strong>Process applications</strong>: collect documents, order screening reports and prepare the file for your decision.</li>
                             </ol>
+                            <p>More detail on this role: <a href="{{ route('blog.leasing_va') }}">what does a virtual leasing assistant do?</a></p>
 
                             <h2>Which rent and accounting tasks can a VA support?</h2>
                             <ol class="guide-list" style="padding-left:20px;" start="16">
