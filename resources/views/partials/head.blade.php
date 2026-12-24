@@ -42,12 +42,13 @@
     <meta name="twitter:description" content="{{ $seoDescription }}" />
     <meta name="twitter:image" content="{{ $seoImage }}" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="image" href="{{ asset('assets/images/zingo-assist-logo-sm.png') }}">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
-        rel="stylesheet">
+    <link rel="preload" as="image" href="{{ asset('assets/images/zingo-assist-logo-sm.webp') }}" type="image/webp">
+    {{-- Jost + Poppins are self-hosted (assets/css/fonts.css). The three faces used above the fold are
+         preloaded so text renders in the brand font at once instead of swapping later (layout shift). --}}
+    <link rel="preload" as="font" type="font/woff2" href="{{ asset('assets/fonts/jost-latin-35841f.woff2') }}" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="{{ asset('assets/fonts/poppins-latin-5a6413.woff2') }}" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="{{ asset('assets/fonts/poppins-latin-fd1924.woff2') }}" crossorigin>
+    <link rel="stylesheet" href="{{ $assetVersion('assets/css/fonts.css') }}">
     @stack('css_first')
     <!-- fontawesome css link -->
     <link rel="stylesheet" href="{{ asset('assets/css/fontawesome-all.min.css') }}">

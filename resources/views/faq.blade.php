@@ -1,29 +1,46 @@
 @php
-    $faqs = [
-        ['What services do your virtual assistants provide?', 'Our virtual assistants handle administrative support, email and calendar management, data entry, customer service, CRM management, cold calling, lead generation, bookkeeping, social media and content tasks. For real estate professionals we also provide <a href="' . route('service.real_estate_virtual_assistant') . '">real estate virtual assistants</a>, <a href="' . route('service.real_estate_transaction_coordinator') . '">transaction coordination</a> and <a href="' . route('service.virtual_property_management') . '">virtual property management</a>.'],
-        ['How do I know if a virtual assistant is right for my business?', 'If repetitive tasks such as inbox management, scheduling, follow-ups or data entry are taking hours away from revenue-generating work, a virtual assistant is usually a good fit. Our <a href="' . route('blog.ten_signs_need_virtual_assistant') . '">10 signs you need a virtual assistant</a> guide walks through the most common triggers.'],
-        ['Are your virtual assistants trained and experienced?', 'Yes. Every Zingo Assist virtual assistant is vetted and trained before being matched with a client, and is assigned based on the tools and industry experience your work requires.'],
-        ['Do you offer a free trial?', 'Yes. You can start with a free 2-day trial to see how a Zingo Assist virtual assistant fits your workflow before you commit. <a href="' . route('blog.free_va_trial') . '">See what to expect from the trial</a>.'],
-        ['How quickly can a virtual assistant start?', 'Once we understand your requirements and match you with an assistant, most clients can start within 24 to 48 hours.'],
-        ['How much does a virtual assistant cost?', 'Pricing depends on the number of hours, the type of work and whether you need a general or specialized assistant. We provide a quote after a free consultation. For market benchmarks, read our guide on <a href="' . route('blog.re_va_cost') . '">how much a real estate virtual assistant costs</a>.'],
-        ['Can I hire a virtual assistant for part-time or project-based work?', 'Yes. We offer part-time, full-time and project-based support, and you can scale hours up or down as your workload changes.'],
-        ['Do you provide virtual assistants for real estate agents and investors?', 'Yes. Real estate is our core specialty. Our assistants support agents, teams, brokers, wholesalers, investors and property managers with CRM updates, listing coordination, <a href="' . route('service.cold_calling') . '">cold calling</a>, appointment setting and transaction paperwork.'],
-        ['Is real estate cold calling legal?', 'Cold calling is legal in the United States when campaigns follow the federal TCPA, the National Do Not Call Registry and state rules such as Florida&#39;s Telephone Solicitation Act. Our <a href="' . route('rules.state', 'florida') . '#cold-calling-laws' . '">Florida cold calling laws guide</a> explains calling hours, DNC scrubbing and consent requirements.'],
-        ['How do I communicate with my virtual assistant?', 'You can work with your assistant by email, phone, video calls, Slack, WhatsApp or the project-management tool you already use. We set up a communication routine that matches your workflow.'],
-        ['How do you keep my business data secure?', 'Assistants work under confidentiality agreements and are trained in privacy best practices. We recommend giving assistants role-based access to tools such as your CRM and password managers instead of sharing personal logins.'],
-        ['Which time zones do your assistants work in?', 'We schedule your assistant around your US business hours, and our support team is available 24/7.'],
+    // Grouped FAQs. Prices are labelled 2026 market ranges, not a Zingo Assist price list.
+    $faqGroups = [
+        'Getting started' => [
+            ['What does Zingo Assist do?', 'Zingo Assist provides trained virtual assistants for US real estate professionals: agents, teams, brokers, investors, wholesalers and property managers. Our assistants handle CRM and lead follow-up, scheduling, <a href="' . route('service.listing_coordinator') . '">listing coordination</a>, <a href="' . route('service.real_estate_transaction_coordinator') . '">transaction coordination</a>, <a href="' . route('service.real_estate_isa') . '">inside sales</a>, <a href="' . route('service.cold_calling') . '">cold calling</a> and <a href="' . route('service.virtual_property_management') . '">property management admin</a>.'],
+            ['What does a real estate virtual assistant do?', 'A real estate virtual assistant works remotely on the administrative side of your business: updating your CRM, following up with leads, managing your inbox and calendar, scheduling showings and appointments, preparing listing paperwork and marketing drafts for your approval, and keeping transaction files organized. See the full list in our <a href="' . route('blog.re_va_tasks_checklist') . '">real estate virtual assistant tasks checklist</a>.'],
+            ['How do I know if a virtual assistant is right for me?', 'If inbox management, scheduling, follow-ups, CRM updates or paperwork are taking hours away from clients and new business, a virtual assistant is usually a good fit. Our <a href="' . route('blog.ten_signs_need_virtual_assistant') . '">10 signs you need a virtual assistant</a> guide walks through the most common triggers, and <a href="' . route('blog.hire_re_va') . '">how to hire a real estate virtual assistant</a> covers the hiring steps.'],
+            ['Do you offer a free trial?', 'Yes. You can start with a free 2-day trial to see how a Zingo Assist virtual assistant fits your workflow before you commit. <a href="' . route('blog.free_va_trial') . '">See what to expect from the trial</a>.'],
+            ['How quickly can a virtual assistant start?', 'Once we understand your requirements and match you with an assistant, most clients can start within 24 to 48 hours.'],
+            ['Are your virtual assistants trained and experienced?', 'Yes. Every Zingo Assist virtual assistant is vetted and trained before being matched with a client, and is assigned based on the tools and real estate work your business needs.'],
+        ],
+        'Cost and hours' => [
+            ['How much does a real estate virtual assistant cost?', 'Typical 2026 market ranges are about $8 to $15 per hour for a managed offshore assistant and $25 to $45 per hour for a US-based assistant. Part-time offshore support usually works out to about $640 to $1,200 a month and full-time to about $1,300 to $2,400 a month. These are market ranges, not a Zingo Assist price list; we quote after a free consultation. Details: <a href="' . route('blog.re_va_cost') . '">how much a real estate virtual assistant costs</a>.'],
+            ['How much does a transaction coordinator or ISA cost?', 'Transaction coordinators commonly charge about $300 to $600 per closed file, or you can use an hourly virtual coordinator at the ranges above. For inside sales agents, see our breakdown of <a href="' . route('blog.isa_cost') . '">real estate ISA cost</a> and <a href="' . route('blog.tc_fees') . '">transaction coordinator fees</a>.'],
+            ['Can I hire a virtual assistant part-time?', 'Yes. We offer part-time and full-time support, and you can scale hours up or down as your workload changes.'],
+            ['Which time zones do your assistants work in?', 'We schedule your assistant around your US business hours, and our support team is available 24/7.'],
+        ],
+        'Real estate rules' => [
+            ['Can a virtual assistant make cold calls for my real estate business?', 'It depends on your state and on whether the caller is licensed. Texas, for example, does not let unlicensed assistants call people to ask whether they want to buy, sell or lease, while California allows limited calls to gauge general interest. Every call must also follow the TCPA, the Do Not Call lists and state calling hours. Check your state in <a href="' . route('rules.hub') . '">real estate assistant rules by state</a> and our <a href="' . route('blog.dnc_rules') . '">Do Not Call rules for real estate agents</a>.'],
+            ['Can an unlicensed assistant show property?', 'In most states we cover, no: showing property is licensed activity in Florida, Texas, California, Arizona and New York. North Carolina allows unlicensed assistants to show rentals the broker manages, and Colorado allows showings and open houses if the seller or listing broker authorizes it. A virtual assistant works remotely, so showings stay with you either way. Details by state: <a href="' . route('rules.hub') . '">assistant rules by state</a>.'],
+            ['Can my virtual assistant access the MLS?', 'Not with your login: MLS rules typically prohibit sharing your user ID and password, even with your own assistant. Ask your MLS whether it offers a separate assistant or clerical login that you sponsor and supervise. Setup steps: <a href="' . route('blog.va_mls_access') . '">can a virtual assistant access the MLS?</a>'],
+            ['Can I pay my assistant a commission or a bonus per closing?', 'Avoid it. Several states, including Florida, Texas, California and New York, do not allow paying unlicensed assistants for licensed activity or sharing commissions with them. Pay hourly or a salary and confirm the setup with your broker.'],
+            ['Is real estate cold calling legal?', 'Cold calling is legal in the United States when campaigns follow the federal TCPA, the National Do Not Call Registry and state rules such as Florida&#39;s Telephone Solicitation Act. Our <a href="' . route('rules.state', 'florida') . '#cold-calling-laws' . '">Florida cold calling laws guide</a> explains calling hours, DNC scrubbing and consent requirements.'],
+        ],
+        'Working together' => [
+            ['What is the difference between a virtual assistant, an ISA and a transaction coordinator?', 'A virtual assistant handles general admin such as CRM, inbox, scheduling and marketing support. An inside sales agent (ISA) makes calls to qualify leads and book appointments. A transaction coordinator manages deals from contract to close. Compare them in <a href="' . route('blog.isa_vs_va') . '">ISA vs virtual assistant</a> and <a href="' . route('blog.tc_vs_va') . '">transaction coordinator vs virtual assistant</a>.'],
+            ['Which tools do your assistants use?', 'Our real estate assistants work in Follow Up Boss, kvCORE/BoldTrail, Lofty, dotloop, SkySlope, your MLS, dialers such as Mojo, BatchDialer, PhoneBurner and Vulcan7, and Google Workspace. They work inside your accounts, so your data stays in your systems.'],
+            ['How do I communicate with my virtual assistant?', 'You can work with your assistant by email, phone, video calls, Slack, WhatsApp or the project-management tool you already use. We set up a communication routine that matches your workflow.'],
+            ['How do you keep my business data secure?', 'Assistants work under confidentiality agreements and are trained in privacy best practices. We recommend giving assistants role-based access to tools such as your CRM and password managers instead of sharing personal logins, so you can remove access at any time.'],
+        ],
     ];
+    $faqs = array_merge(...array_values($faqGroups));
 @endphp
 @extends('layout.main')
 
-@section('title', 'Virtual Assistant FAQ: Pricing, Trial & Hiring | Zingo')
-@section('meta_description', 'Answers to common questions about hiring a Zingo Assist virtual assistant: services, pricing, the free 2-day trial, data security, time zones, onboarding.')
+@section('title', 'Real Estate Virtual Assistant FAQ: Cost, Trial and Rules')
+@section('meta_description', 'Answers about hiring a real estate virtual assistant: what they do, 2026 cost ranges, the free 2-day trial, state license rules, MLS access and security.')
 
 @push('schema')
     @include('partials.schema-page', [
         'type' => 'page',
         'name' => 'Frequently Asked Questions',
-        'description' => 'Answers to common questions about hiring a Zingo Assist virtual assistant.',
+        'description' => 'Answers to common questions about hiring a Zingo Assist real estate virtual assistant.',
         'faqs' => array_map(fn ($f) => [$f[0], html_entity_decode(strip_tags($f[1]), ENT_QUOTES)], $faqs),
     ])
 @endpush
@@ -36,6 +53,8 @@
         }
         
         /* FAQ Page Improvements */
+        .faq-group-title { font-size: 24px; margin: 36px 0 14px; color: #1f1235; }
+        .faq-group-title:first-child { margin-top: 0; }
         .faq-section {
             background: #f8f9fa;
         }
@@ -304,16 +323,20 @@
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-xl-8 col-lg-12">
+                    @php $n = 0; @endphp
+                    @foreach ($faqGroups as $group => $items)
+                    <h2 class="faq-group-title">{{ $group }}</h2>
                     <div class="faq-wrapper">
-                        @foreach ($faqs as $i => $faq)
-                        <div class="faq-item{{ $i === 0 ? ' active open' : '' }}">
-                            <h2 class="faq-title"><span class="title">{{ $faq[0] }}</span><span class="right-icon"></span></h2>
+                        @foreach ($items as $faq)
+                        <div class="faq-item{{ $n++ === 0 ? ' active open' : '' }}">
+                            <h3 class="faq-title"><span class="title">{{ $faq[0] }}</span><span class="right-icon"></span></h3>
                             <div class="faq-content">
                                 <p>{!! $faq[1] !!}</p>
                             </div>
                         </div>
                         @endforeach
                     </div>
+                    @endforeach
                 </div>
             </div>
         </div>

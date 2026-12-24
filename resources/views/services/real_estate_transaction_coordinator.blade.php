@@ -41,11 +41,23 @@
             ],
         ],
     ];
+    $tcFaqs = [
+        ['What is a virtual transaction coordinator?', 'A virtual transaction coordinator manages a real estate deal from accepted contract to closing while working remotely: building the deadline calendar, collecting signatures and documents, scheduling inspections and appraisals, and keeping clients, lender and title updated. They work inside your transaction platform and email under the supervision of the licensed agent.'],
+        ['How much does a virtual transaction coordinator cost?', 'Transaction coordinators commonly charge about $300 to $600 per closed file, while an hourly virtual transaction coordinator usually costs about $8 to $15 per hour offshore or $25 to $45 per hour in the US. Hourly support is usually cheaper once you close four or more deals a month. These are typical 2026 market ranges, not a Zingo Assist price list; we quote after a free consultation.'],
+        ['Is a virtual transaction coordinator worth it for a solo agent?', 'Usually yes once you have more than one or two files under contract at a time. A solo agent is the person who would otherwise track every deadline, chase every signature and answer every status question, so a coordinator gives back the hours that go to paperwork. With only an occasional deal, a per-file coordinator is often the simpler choice; with steady volume, an hourly coordinator who handles all files costs less per deal.'],
+        ['Does a virtual transaction coordinator need a real estate license?', 'It depends on the state and on what the coordinator does. Contract-to-close admin work is generally unlicensed support, but negotiating, giving advice or other licensed activity is not. Colorado names transaction coordinators in its rules for unlicensed administrative professionals, and Texas says coordinators are not defined in its rules but warns their work can blur into brokerage. Check your state in <a href="/real-estate-assistant-rules">real estate assistant rules by state</a> and confirm with your broker.'],
+        ['What is the difference between a virtual and an in-house transaction coordinator?', 'Both do the same contract-to-close work. An in-house coordinator sits in your office and is usually an employee, while a virtual coordinator works remotely through your transaction platform, email and phone, and is usually hired through a service on an hourly, monthly or per-file basis. Virtual coordinators cost less and scale with volume; in-house staff can also handle in-person tasks such as picking up documents.'],
+        ['Can a virtual transaction coordinator work from a shared inbox?', 'Yes, and it is the setup we recommend. Create a dedicated address such as tc@yourdomain.com, copy it on every contract, and give the coordinator access to it. Lenders, title and the other agent write to one place, the coordinator answers from it, and you can read every message without forwarding anything.'],
+        ['Which transaction platforms do your coordinators use?', 'Our coordinators work in dotloop, SkySlope, DocuSign, Lone Wolf Transactions (zipForm), Brokermint and Open to Close, plus Follow Up Boss and Google Workspace. We work inside your accounts, so your files stay in your system.'],
+        ['How long does it take to start?', 'Most clients get started within 24 to 48 hours, beginning with a free 2-day trial.'],
+        ['Can you handle files for investors and teams with many active deals?', 'Yes. One coordinator can run several active files for an agent, a team or an investor, with a single deadline calendar and a daily status report.'],
+        ['Are my files and client data kept confidential?', 'Yes. Coordinators work in your accounts with their own logins and only the access they need, and you can remove access at any time.'],
+    ];
 @endphp
 @extends('layout.main')
 
 @section('title', 'Virtual Transaction Coordinator Services | Zingo Assist')
-@section('meta_description', 'Virtual transaction coordinator services for agents: contract-to-close deadlines, documents, lender and title updates. Pricing, tools and free trial.')
+@section('meta_description', 'Virtual transaction coordinator for solo agents and teams: contract-to-close deadlines, documents, lender and title updates. Pricing and a free trial.')
 
 @push('schema')
     @include('partials.schema-page', [
@@ -54,19 +66,9 @@
         'serviceType' => 'Real estate transaction coordination',
         'description' => 'Virtual real estate transaction coordinator services: contract-to-close paperwork, deadline tracking and communication with clients, lenders and title.',
         'breadcrumbs' => [['Services', route('service')]],
-        'faqs' => [
-            ['How much does a virtual transaction coordinator cost?', 'Transaction coordinators commonly charge about $300 to $600 per closed file, while an hourly virtual transaction coordinator usually costs about $8 to $15 per hour offshore or $25 to $45 per hour in the US. Hourly support is usually cheaper once you close four or more deals a month. Zingo Assist quotes after a free consultation.'],
-            ['1. What are Real Estate Transaction Coordinator services?', 'They include managing paperwork, timelines, communication, and compliance from contract to close.'],
-            ['2. What do transaction coordinator companies do?', 'They manage disclosures, deadlines, client communication, and file preparation for agents and brokers.'],
-            ['3. Do you offer remote coordination support?', 'Yes. We provide virtual coordination for agents, brokers, and investors nationwide.'],
-            ['4. How do your transaction coordinator services work?', 'We organize documents, track deadlines, communicate with all parties, and manage the entire closing process.'],
-            ['5. Can these services help new agents?', 'Absolutely. New agents benefit from structured guidance and administrative support during each transaction.'],
-            ['6. How long does it take to start?', 'Most clients get started within 24 to 48 hours.'],
-            ['7. Is pricing customizable?', 'Yes. Pricing depends on transaction volume and the level of coordination required.'],
-            ['8. Can I use your service for multiple properties?', 'Yes. We support investors and agents handling multiple active files.'],
-            ['9. Are my files kept confidential?', 'All documents and client information are handled with full privacy and security.'],
-            ['10. How do you improve closing efficiency?', 'By tracking deadlines, managing documents, and providing consistent communication, our service eliminates delays and ensures smooth transactions.'],
-        ],
+        'faqs' => array_map(fn ($f) => [$f[0], html_entity_decode(strip_tags($f[1]), ENT_QUOTES)], $tcFaqs),
+        'datePublished' => '2026-11-17',
+        'dateModified' => '2026-12-24',
     ])
 @endpush
 @push('css')
@@ -87,13 +89,13 @@
             <h1 class="sp-hero-title" data-aos="fade-up" data-aos-duration="700">
                 Virtual Transaction <span class="sp-hero-title-highlight">Coordinator Services</span>
             </h1>
-            <p class="sp-hero-updated" data-aos="fade-up">Updated: November 2026</p>
+            <p class="sp-hero-updated" data-aos="fade-up">Updated: December 2026</p>
 
             <p class="sp-hero-desc" data-aos="fade-up" data-aos-delay="150" data-aos-duration="700">
-                Managing real estate paperwork, deadlines, and compliance can quickly overwhelm even the most experienced agents. ZingoAssist provides reliable Real Estate Transaction Coordinator services that streamline every step of the transaction process, from contract to close. Whether you are an agent, broker, or real estate investor, our team ensures every document, disclosure, and milestone is completed accurately and on time.
+                A virtual transaction coordinator from Zingo Assist runs your files from accepted contract to closing: the deadline calendar, signatures and disclosures, inspections and appraisal, and updates to your clients, lender and title. They work remotely inside your dotloop, SkySlope or other transaction platform, under your supervision, for solo agents, teams, brokers and investors.
             </p>
             <p class="sp-hero-desc" data-aos="fade-up" data-aos-delay="200" data-aos-duration="700">
-                With professional support, dedicated communication, and proven coordination systems, ZingoAssist helps you stay organized, reduce stress, and deliver a seamless closing experience to your clients.
+                You stay with clients and new business; the coordinator keeps every deadline, document and status update moving. Start with a free 2-day trial.
             </p>
 
             <div class="sp-hero-actions" data-aos="fade-up" data-aos-delay="300" data-aos-duration="700">
@@ -158,6 +160,42 @@
                 </div>
             </div>
         </div>
+    </div>
+</section>
+
+
+<!-- ===================== SOLO AGENTS + VIRTUAL VS IN-HOUSE ===================== -->
+<section class="sp-section sp-tc-solo">
+    <div class="container">
+        <div class="row justify-content-center"><div class="col-lg-10">
+            <span class="sp-label">For solo agents</span>
+            <h2 class="sp-section-title">How Does a Virtual Transaction Coordinator Work for a Solo Agent?</h2>
+            <p>As a solo agent you are the listing agent, the buyer&#39;s agent and the back office. A virtual transaction coordinator takes over the back office for every file under contract, so a busy month does not mean missed deadlines. A simple setup:</p>
+            <ol class="guide-list" style="padding-left:20px;">
+                <li style="list-style:decimal;"><strong>Shared inbox.</strong> Create tc@yourdomain.com (or similar), copy it on every contract and give your coordinator access. Lender, title and the other agent write to one address, and you can read every thread.</li>
+                <li style="list-style:decimal;"><strong>Platform access.</strong> Add the coordinator to dotloop, SkySlope or your broker&#39;s platform with their own login, not yours.</li>
+                <li style="list-style:decimal;"><strong>Intake on day one.</strong> Send the executed contract; the coordinator builds the deadline calendar, opens the file and sends introduction emails to all parties.</li>
+                <li style="list-style:decimal;"><strong>One daily report.</strong> Deadlines met, documents outstanding and anything that needs your decision, in one message.</li>
+                <li style="list-style:decimal;"><strong>You keep the licensed work.</strong> Negotiation, advice and anything your state reserves for licensees stay with you; see <a href="{{ route('rules.hub') }}">assistant rules by state</a>.</li>
+            </ol>
+            <p>For the full task list, use the free <a href="{{ route('blog.tc_checklist') }}">transaction coordinator checklist</a>. If you also want help before the contract, a <a href="{{ route('service.listing_coordinator') }}">listing coordinator</a> covers listing prep and launch.</p>
+
+            <h2 class="sp-section-title" style="font-size:1.6rem;margin-top:36px;">Virtual vs In-House Transaction Coordinator</h2>
+            <div class="guide-table-wrap">
+                <table class="guide-table">
+                    <thead><tr><th></th><th>Virtual transaction coordinator</th><th>In-house transaction coordinator</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>Where they work</strong></td><td>Remotely, in your transaction platform, email and phone</td><td>In your office</td></tr>
+                        <tr><td><strong>How you pay</strong></td><td>Per closed file or hourly/monthly through a service</td><td>Salary or hourly as your employee, plus payroll costs</td></tr>
+                        <tr><td><strong>Typical cost (2026 ranges)</strong></td><td>About $300 to $600 per file, or $8 to $15/hr offshore and $25 to $45/hr US-based</td><td>US wage plus taxes and overhead</td></tr>
+                        <tr><td><strong>Scaling</strong></td><td>Add hours in a busy month, reduce them in a slow one</td><td>Fixed hours whatever your volume</td></tr>
+                        <tr><td><strong>In-person tasks</strong></td><td>Not available (documents and signatures are electronic)</td><td>Can pick up and drop off documents</td></tr>
+                        <tr><td><strong>Best for</strong></td><td>Solo agents and growing teams</td><td>High-volume offices that want a full-time employee on site</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p style="font-size:14px;">Cost figures are typical US market ranges, not a Zingo Assist price list. Details: <a href="{{ route('blog.tc_fees') }}">transaction coordinator fees explained</a>.</p>
+        </div></div>
     </div>
 </section>
 
@@ -229,7 +267,7 @@
                     <div class="sp-choose-num">01</div>
                     <div>
                         <h4 class="sp-choose-title">Experienced Coordination Professionals</h4>
-                        <p class="sp-choose-text">Our team has coordinated hundreds of successful closings, including residential, commercial, and investment transactions.</p>
+                        <p class="sp-choose-text">Our coordinators are trained on contract-to-close workflows for residential and investment deals and on the transaction platforms listed on this page.</p>
                     </div>
                 </div>
             </div>
@@ -274,7 +312,7 @@
                     <div class="sp-choose-num">06</div>
                     <div>
                         <h4 class="sp-choose-title">Scalable Support for Growing Agencies</h4>
-                        <p class="sp-choose-text">Whether you close five deals per month or fifty, our team provides scalable solutions to support your goals.</p>
+                        <p class="sp-choose-text">Start with one coordinator for a handful of files and add hours or coordinators as your volume grows.</p>
                     </div>
                 </div>
             </div>
@@ -445,109 +483,20 @@
             <h2 class="sp-section-title">Transaction Coordinator FAQs</h2>
         </div>
         <div class="sp-faq-wrap" data-aos="fade-up" data-aos-delay="100">
+            @foreach ($tcFaqs as $f)
             <div class="sp-faq">
                 <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">How much does a virtual transaction coordinator cost?</h4>
+                    <h3 class="sp-faq-q">{{ $f[0] }}</h3>
                     <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
                 </div>
                 <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">Transaction coordinators commonly charge about $300 to $600 per closed file, while an hourly virtual transaction coordinator usually costs about $8 to $15 per hour offshore or $25 to $45 per hour in the US. Hourly support is usually cheaper once you close four or more deals a month. See <a href="#pricing">pricing</a> above or <a href="#lead-final">request your quote</a>.</div>
+                    <div class="sp-faq-body-inner">{!! $f[1] !!}</div>
                 </div>
             </div>
-            <div class="sp-faq">
-                <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">1. What are Real Estate Transaction Coordinator services?</h4>
-                    <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
-                </div>
-                <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">They include managing paperwork, timelines, communication, and compliance from contract to close.</div>
-                </div>
-            </div>
-            <div class="sp-faq">
-                <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">2. What do transaction coordinator companies do?</h4>
-                    <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
-                </div>
-                <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">They manage disclosures, deadlines, client communication, and file preparation for agents and brokers.</div>
-                </div>
-            </div>
-            <div class="sp-faq">
-                <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">3. Do you offer remote coordination support?</h4>
-                    <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
-                </div>
-                <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">Yes. We provide virtual coordination for agents, brokers, and investors nationwide.</div>
-                </div>
-            </div>
-            <div class="sp-faq">
-                <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">4. How do your transaction coordinator services work?</h4>
-                    <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
-                </div>
-                <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">We organize documents, track deadlines, communicate with all parties, and manage the entire closing process.</div>
-                </div>
-            </div>
-            <div class="sp-faq">
-                <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">5. Can these services help new agents?</h4>
-                    <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
-                </div>
-                <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">Absolutely. New agents benefit from structured guidance and administrative support during each transaction.</div>
-                </div>
-            </div>
-            <div class="sp-faq">
-                <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">6. How long does it take to start?</h4>
-                    <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
-                </div>
-                <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">Most clients get started within 24 to 48 hours.</div>
-                </div>
-            </div>
-            <div class="sp-faq">
-                <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">7. Is pricing customizable?</h4>
-                    <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
-                </div>
-                <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">Yes. Pricing depends on transaction volume and the level of coordination required.</div>
-                </div>
-            </div>
-            <div class="sp-faq">
-                <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">8. Can I use your service for multiple properties?</h4>
-                    <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
-                </div>
-                <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">Yes. We support investors and agents handling multiple active files.</div>
-                </div>
-            </div>
-            <div class="sp-faq">
-                <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">9. Are my files kept confidential?</h4>
-                    <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
-                </div>
-                <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">All documents and client information are handled with full privacy and security.</div>
-                </div>
-            </div>
-            <div class="sp-faq">
-                <div class="sp-faq-header">
-                    <h4 class="sp-faq-q">10. How do you improve closing efficiency?</h4>
-                    <span class="sp-faq-toggle"><i class="fas fa-plus"></i></span>
-                </div>
-                <div class="sp-faq-body">
-                    <div class="sp-faq-body-inner">By tracking deadlines, managing documents, and providing consistent communication, our service eliminates delays and ensures smooth transactions.</div>
-                </div>
-            </div>
+            @endforeach
         </div>
     </div>
 </section>
-
 @include('partials.lead-final', ['final' => ['title' => 'Close Every Deal On Time, Without the Paperwork', 'text' => 'Tell us how many files you close each month and which platform you use. We will set up a trained virtual transaction coordinator, starting with a free 2-day trial.', 'list' => ['Every deadline tracked', 'Documents collected and signed', 'Clients updated without you', 'A clean, compliant file']], 'formService' => 'Transaction Coordinator'])
 
 </div><!-- .sp-page -->

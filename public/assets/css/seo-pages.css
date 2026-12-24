@@ -390,3 +390,16 @@ html { overflow-x: hidden; }
     .banner-section.two.inner ~ .blog-section,
     .banner-section.two.inner ~ .faq-section { padding-top: 28px !important; }
 }
+
+/* Page speed (LCP): hero text is the largest element on most pages. Show it at once instead of
+   waiting for the AOS script and a fade-in; sections lower on the page keep their animations. */
+.banner-section [data-aos], .sp-hero [data-aos], .ap-hero [data-aos], .bp-hero [data-aos],
+.cp-hero [data-aos], .os-hero [data-aos], .legal-hero [data-aos] {
+    opacity: 1 !important; transform: none !important; transition: none !important;
+}
+
+/* State comparison table (rules pages): five verdict columns fit without sideways scrolling. */
+.rl-compare th, .rl-compare td { padding: 10px 8px !important; font-size: 14px; }
+.rl-compare .rl-badge { font-size: 11.5px; padding: 2px 7px; }
+/* TC page, solo-agent section: visible in-text links. */
+.sp-tc-solo p a, .sp-tc-solo li a { color: #A52673; text-decoration: underline; }
