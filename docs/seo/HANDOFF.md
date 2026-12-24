@@ -89,7 +89,8 @@ Results so far: impressions roughly doubled week on week (738 to 1,406), and cli
 ### Owner (off-site, only the owner can do these)
 1. Free listings with an identical name, website and phone: Clutch (highest priority, plus 2 to 3 client reviews), GoodFirms, Crunchbase, BBB, Apple Business Connect, Bing Places.
 2. Send the outreach pitches in `docs/seo/outreach-pitches.md`, 3 to 5 a day, with one follow-up after 7 days. Send Clever last.
-3. Request indexing in Search Console (about 10 a day): /listing-coordinator-virtual-assistant (discovered, not indexed), /blog/real-estate-isa-cost, /blog/how-to-hire-a-real-estate-virtual-assistant, /wholesale-real-estate-cold-calling, /blog/listing-coordinator-checklist, and the three 8 Dec posts.
+3. Indexing log: 24 Dec requested by owner: /real-estate-transaction-coordinator-services, /faq, /real-estate-assistant-rules/california (daily limit reached). Still to request: /real-estate-assistant-rules/arizona, /colorado, /georgia, /new-york, /north-carolina, then /blog/virtual-leasing-assistant, /blog/virtual-assistant-mls-access, /listing-coordinator-virtual-assistant.
+   Older list: request indexing in Search Console (about 10 a day): /listing-coordinator-virtual-assistant (discovered, not indexed), /blog/real-estate-isa-cost, /blog/how-to-hire-a-real-estate-virtual-assistant, /wholesale-real-estate-cold-calling, /blog/listing-coordinator-checklist, and the three 8 Dec posts.
 4. GA4 measurement ID, when available, so leads can be tracked (code is ready; set `GA4_MEASUREMENT_ID` in the server `.env` or `config/seo.php`).
 5. Optional: a free PageSpeed API key for the live-audit workflow, real case studies with permission, and verified team facts for E-E-A-T.
 
