@@ -8,6 +8,8 @@
         ['Discussing price, value, terms or a contract', 'No', 'Refer the caller to a license holder.'],
     ];
 @endphp
+<h2 id="call-leads">Can an unlicensed assistant call leads in Texas?</h2>
+                            <p><strong>No, not to qualify or prospect them.</strong> TREC says an unlicensed assistant may not call people to find out whether they want to buy, sell or lease, even when the person is already your lead and the only goal is to set an appointment with an agent. Those calls are solicitation, and only a license holder may make them. An unlicensed assistant <strong>may</strong> call to arrange a showing time for the license holder who will show the property, and may confirm the advertised size, price and terms of a listing after saying they are unlicensed.</p>
                             <h3>Which calls are allowed in Texas</h3>
                             <div class="guide-table-wrap">
                                 <table class="guide-table">

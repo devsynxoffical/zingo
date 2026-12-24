@@ -65,6 +65,12 @@
 
                             @include('rules.partials.offer', ['stateName' => $st['name']])
 
+                            @if (!empty($st['bodies_top']))
+                                @foreach ($st['bodies'] as $body)
+                                    @include($body)
+                                @endforeach
+                            @endif
+
                             <h2 id="tasks">Allowed and not allowed in {{ $st['name'] }}</h2>
                             <div class="guide-table-wrap">
                                 <table class="guide-table rl-table">
@@ -102,7 +108,7 @@
                             <p>Our <a href="{{ route('service.real_estate_virtual_assistant') }}">real estate virtual assistants</a> work under your supervision on the administrative side: CRM, scheduling, <a href="{{ route('service.listing_coordinator') }}">listing coordination</a>, transaction paperwork and marketing. For calling, see <a href="{{ route('service.cold_calling') }}">real estate cold calling services</a>.</p>
 
                             @include('rules.partials.compare')
-                            @foreach (($st['bodies'] ?? []) as $body)
+                            @foreach ((empty($st['bodies_top']) ? ($st['bodies'] ?? []) : []) as $body)
                                 @include($body)
                             @endforeach
 

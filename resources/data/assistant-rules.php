@@ -94,6 +94,7 @@ return [
                 'TREC says transaction coordinators are not defined in its rules and statutes. Their work is usually administrative, so a license is typically not required, but TREC warns their activities "might blur the line" into brokerage. A title does not change what an unlicensed person may do.',
             ],
             'bodies' => ['rules.bodies.texas_calls'],
+            'bodies_top' => true,
             'faqs' => [
                 
         ['Can an unlicensed assistant call leads in Texas?', 'Not to qualify or prospect them. TREC says an unlicensed assistant may not call people to find out whether they want to buy, sell or lease, even when the person is an existing lead and the goal is only to set an appointment with an agent. An unlicensed assistant may call to arrange a showing time for the license holder who will show the property, and may confirm the advertised size, price and terms of a property if they say they are unlicensed. Qualifying calls must be made by a license holder.'],
