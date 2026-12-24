@@ -8,6 +8,9 @@
         ['How much does a real estate virtual assistant make?', 'In the US, ZipRecruiter reports an average of about $24.40 per hour for virtual real estate assistants (May 2026), with most postings between about $20 and $30 per hour. That is the assistant\'s pay. An agency rate is higher than the pay of a comparable assistant because it also covers recruiting, training, management and backup cover.'],
         ['Is a real estate virtual assistant worth it?', 'For most active agents, yes. If an assistant frees 15 to 20 hours a week that you reinvest in prospecting, appointments and client service, closing even one additional transaction a quarter typically covers the cost many times over.'],
         ['Is it cheaper to hire a VA or an in-house assistant?', 'A VA is usually cheaper because you avoid payroll taxes, benefits, office space and equipment, and you pay only for the hours you need. An in-house assistant can make sense when the role requires being physically present in the office.'],
+        ['How do real estate virtual assistant packages work?', 'Most packages are a monthly block of hours with a dedicated assistant, for example about 80 hours (part-time) or about 160 hours (full-time). Some agencies also sell task-based packages, such as listing input or CRM cleanup, priced per task or project. Check whether the package includes a dedicated or shared assistant, backup cover, management and the software seats the assistant needs.'],
+        ['How much does a real estate VA cost for a team?', 'Teams usually share one or more assistants and split the cost. For example, three agents sharing a full-time managed offshore assistant at about $1,300 to $2,400 a month pay roughly $433 to $800 each. Larger teams often add a second assistant for a specialized role such as ISA or transaction coordination.'],
+        ['What is the difference between a real estate VA rate and a VA salary?', 'The rate is what you pay; the salary is what the assistant takes home. An agency rate covers the assistant&#39;s pay plus recruiting, training, management, backup and software. ZipRecruiter reports US virtual real estate assistants earn about $24.40 per hour on average (May 2026).'],
         ['How much does a transaction coordinator cost compared to a VA?', 'Transaction coordinators usually charge per file, commonly about $300 to $600 per closed transaction, while a virtual assistant is usually paid by the hour or month and covers a wider range of tasks.'],
     ];
 @endphp
@@ -15,8 +18,8 @@
 
 @section('og_type', 'article')
 @section('og_image', asset('assets/images/blog/need a VA.jpg'))
-@section('title', 'Real Estate Virtual Assistant Pricing & Cost in 2026')
-@section('meta_description', 'Real estate virtual assistant pricing in 2026: hourly rates, part-time and full-time monthly packages, offshore vs US, ISA pricing, hidden costs and ROI.')
+@section('title', 'Real Estate Virtual Assistant Pricing, Rates & Cost 2026')
+@section('meta_description', 'Real estate virtual assistant pricing in 2026: hourly rates, monthly packages, team pricing, offshore vs US, ISA and CRM VA costs, hidden costs and ROI.')
 
 
 @push('schema')
@@ -26,7 +29,7 @@
         'description' => 'Hourly and monthly rates for offshore and US-based real estate virtual assistants, what drives the price, hidden costs and how to calculate ROI.',
         'breadcrumbs' => [['Blog', route('blog')]],
         'datePublished' => '2026-11-17',
-        'dateModified' => '2026-12-03',
+        'dateModified' => '2026-12-24',
         'image' => asset('assets/images/blog/need a VA.jpg'),
         'faqs' => $faqs,
     ])
@@ -67,7 +70,7 @@
                         <div class="blog-content">
                             <div class="blog-post-meta">
                                 <span class="user">By : <a href="{{ route('editorial') }}">Zingo Assist Editorial Team</a></span>
-                                <span class="category two">Updated December 3, 2026</span>
+                                <span class="category two">Updated December 24, 2026</span>
                             </div>
                             <h1 class="title">How Much Does a Real Estate Virtual Assistant Cost in 2026?</h1>
 
@@ -107,6 +110,28 @@
                             </div>
                             <p class="guide-note" style="border:0;padding-top:0;margin-top:0;">Calculated from the market ranges above for budgeting, not a Zingo Assist price list. Many agents start part-time and add hours once the assistant knows their systems.</p>
 
+                            <h2 id="packages">Real estate virtual assistant packages: what you are paying for</h2>
+                            <p>When agencies talk about "packages", they usually mean one of three models. Compare like for like before you compare prices:</p>
+                            <div class="guide-table-wrap">
+                                <table class="guide-table">
+                                    <thead><tr><th>Package model</th><th>How it is priced</th><th>Good fit</th><th>Ask about</th></tr></thead>
+                                    <tbody>
+                                        <tr><td>Dedicated assistant, monthly hours</td><td>Block of hours a month (about 80 part-time, 160 full-time) at an hourly rate</td><td>Agents who want one person who learns their business</td><td>Unused hours, overtime rate, backup when the assistant is off</td></tr>
+                                        <tr><td>Shared or on-demand assistant</td><td>Smaller hour blocks or pay as you go</td><td>Light or irregular workloads</td><td>Response time and whether you get the same person each time</td></tr>
+                                        <tr><td>Task or project package</td><td>Per task or per project (for example listing input, CRM cleanup, transaction files)</td><td>One-off projects or a single repeated task</td><td>What counts as one task, and the price for extra revisions</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <p>Whatever the model, check what is included in the price: <strong>recruiting and vetting, training on your tools, a manager or point of contact, replacement if the assistant leaves, and any software seats</strong>. A lower hourly rate with none of these can cost more once you add your own time.</p>
+
+                            <h2 id="teams">Real estate VA pricing for teams</h2>
+                            <p>Teams rarely hire one assistant per agent. The common setups:</p>
+                            <ul class="guide-list">
+                                <li><strong>One shared admin assistant:</strong> three agents sharing a full-time managed offshore assistant at about $1,300 to $2,400 a month pay roughly <strong>$433 to $800 each</strong>.</li>
+                                <li><strong>Specialized roles:</strong> as the team grows, split the work into an admin VA, an <a href="{{ route('service.real_estate_isa') }}">ISA</a> for lead follow-up and a <a href="{{ route('service.real_estate_transaction_coordinator') }}">transaction coordinator</a>, each in the hourly ranges above (or per file for the coordinator).</li>
+                                <li><strong>Clear priorities:</strong> one team lead sets the task queue, so the assistant is not pulled between agents. A shared inbox and a CRM with task assignment make the split visible.</li>
+                            </ul>
+
                             <h2>Cost by role: admin VA, ISA and transaction coordinator</h2>
                             <p>The work you delegate matters as much as where the assistant lives. Specialized roles take longer to train and carry more responsibility, so they cost more.</p>
                             <ul class="guide-list">
@@ -114,7 +139,16 @@
                                 <li><strong>Inside sales agent (ISA) / cold caller:</strong> lead follow-up, appointment setting and prospecting calls. Expect a premium for strong spoken English and objection handling: a managed offshore ISA typically runs at the top of the $8 to $15 per hour range (about $1,300 to $2,400 a month full-time), and a US-based ISA $25 to $45 per hour. Budget $50 to $300 a month for a dialer and data. Full breakdown: <a href="{{ route('blog.isa_cost') }}">how much a real estate ISA costs</a>. See <a href="{{ route('service.real_estate_isa') }}">real estate ISA services</a>, <a href="{{ route('service.cold_calling') }}">real estate cold calling services</a> and our <a href="{{ route('blog.isa_vs_va') }}">ISA vs virtual assistant comparison</a>.</li>
                                 <li><strong>Transaction coordinator:</strong> often billed per file instead of per hour, commonly around $300 to $600 per closed transaction (see <a href="{{ route('blog.tc_fees') }}">transaction coordinator fees</a>). Compare the models in <a href="{{ route('blog.tc_vs_va') }}">transaction coordinator vs virtual assistant</a>.</li>
                                 <li><strong>Property management VA:</strong> tenant calls, work orders, leasing support and data entry, in the same hourly bands. See the <a href="{{ route('blog.pm_va_cost') }}">property management VA cost guide</a>.</li>
+                                <li><strong>CRM virtual assistant:</strong> data entry, lead tagging, pipeline updates and CRM cleanup, in the same hourly bands as an admin VA; a one-off cleanup can also be priced as a project. See the <a href="{{ route('blog.crm_cleanup') }}">real estate CRM cleanup checklist</a>.</li>
                                 <li><strong>Marketing VA:</strong> graphics, video edits, email newsletters and listing marketing. Rates rise with design and video skill.</li>
+                            </ul>
+
+                            <h2 id="rate-vs-salary">VA rates vs VA salary: why the two numbers differ</h2>
+                            <p>Searches for a "real estate virtual assistant salary" and "real estate VA rates" return different numbers because they measure different things:</p>
+                            <ul class="guide-list">
+                                <li><strong>Salary or pay</strong> is what the assistant earns. ZipRecruiter reports an average of about <strong>$24.40 per hour</strong> for US virtual real estate assistants (May 2026).</li>
+                                <li><strong>The rate</strong> is what you pay. A freelancer&#39;s rate is close to their pay. An agency rate adds recruiting, training, management, backup cover and often software.</li>
+                                <li><strong>Hiring an employee</strong> adds payroll taxes, benefits and equipment on top of salary, which is why the in-house row in the table above is higher than the hourly pay alone.</li>
                             </ul>
 
                             <h2>What drives the price of a real estate VA?</h2>
