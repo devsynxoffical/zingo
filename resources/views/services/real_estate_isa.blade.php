@@ -1,10 +1,10 @@
 @php
     $page = [
-        'updated' => 'November 2026',
+        'updated' => 'December 2026',
         'form_service' => 'Real Estate ISA',
         'h1' => ['Real Estate Inside Sales', 'Agent (ISA) Services'],
         'hero' => [
-            'Outsourced real estate inside sales agents (ISAs) who call your new leads fast, qualify buyers and sellers, nurture your database and book appointments straight into your calendar, so your agents spend their time in front of clients instead of on the phone.',
+            'Outsourced, virtual real estate inside sales agents (ISAs) who call your new leads fast, qualify buyers and sellers, nurture your database and book appointments straight into your calendar, so your agents spend their time in front of clients instead of on the phone.',
             'Zingo Assist ISAs work your CRM, your scripts and your lead sources. Start with a free 2-day trial.',
         ],
         'glance' => 'isa',
@@ -54,9 +54,18 @@
             'note' => 'Not sure which fits? Read <a href="' . route('blog.tc_vs_va') . '">transaction coordinator vs virtual assistant</a> or our <a href="' . route('blog.re_va_cost') . '">real estate VA cost guide</a>.',
         ],
         'prose' => [
-            'label' => 'Measuring Results',
-            'title' => 'ISA Metrics We Report On',
-            'html' => '<p>Appointment counts alone can hide problems, so we report on the full funnel and review it with you regularly:</p>
+            'label' => 'Virtual ISA for Teams',
+            'title' => 'How a Virtual ISA Works With Your Team',
+            'html' => '<p>A <strong>virtual ISA</strong> is an inside sales agent who works remotely in your systems: your CRM, your dialer, your scripts and your agents&#39; calendars. For a team, the set-up is simple:</p>
+<ul>
+<li><strong>One lead queue:</strong> new leads from Zillow, Realtor.com, your website, PPC and Facebook ads are routed to the ISA in the CRM, so nothing waits for an agent to be free.</li>
+<li><strong>Dialing support:</strong> the ISA works call sessions in your power dialer (Mojo, BatchDialer or PhoneBurner), with recordings you can review.</li>
+<li><strong>Live transfer or booked appointment:</strong> hot leads are warm-transferred to the agent on duty; the rest are booked into the right agent&#39;s calendar with notes.</li>
+<li><strong>Text and email follow-up:</strong> leads who do not answer get a text and, where they gave consent, an email, then a follow-up schedule from your <a href="' . route('blog.lead_follow_up_plan') . '">lead follow-up plan</a>.</li>
+<li><strong>Round-robin by agent:</strong> appointments are shared out by your routing rules, and each agent sees the full call history before they meet the client.</li>
+</ul>
+<h3>ISA Metrics We Report On</h3>
+<p>Appointment counts alone can hide problems, so we report on the full funnel and review it with you regularly:</p>
 <ul>
 <li><strong>Speed to lead:</strong> time from inquiry to first call attempt.</li>
 <li><strong>Contact rate:</strong> share of leads the ISA actually speaks with.</li>
@@ -121,6 +130,9 @@
         ],
         'faqs' => [
             ['What is an ISA in real estate?', 'ISA stands for inside sales agent: a team member, in-house or outsourced, whose job is to call and text leads, find out whether they are ready to buy or sell, and book appointments for the agents. The ISA works from the phone and the CRM, while agents handle showings, listing presentations and negotiation.'],
+            ['What is a virtual ISA in real estate?', 'A virtual ISA is a remote inside sales agent. They work your leads from your CRM and dialer, qualify buyers and sellers, and live-transfer or book appointments for your agents, without needing a desk in your office. Teams usually hire a virtual ISA through an agency and pay by the hour or month.'],
+            ['Can your ISA live-transfer leads to my agents?', 'Yes. Hot leads can be warm-transferred to the agent on duty during the hours you set, and leads who are not ready are booked into the right agent&#39;s calendar or moved into a nurture plan.'],
+            ['Do your ISAs work Zillow, PPC and Facebook leads?', 'Yes. Zillow and portal leads are called first about the home they asked about. PPC and Facebook leads usually have less intent, so the ISA confirms interest and timeline before booking. See our <a href="' . route('blog.zillow_follow_up') . '">Zillow lead follow-up scripts</a>.'],
             ['What does a real estate ISA do?', 'A real estate ISA (inside sales agent) calls and texts leads, qualifies buyers and sellers on timeline, motivation and financing, nurtures older leads, and books appointments for agents. ISAs focus on converting leads into appointments rather than on showing property or negotiating.'],
             ['Does a real estate ISA need a license?', 'It depends on the state and on what the ISA does. Setting appointments and sharing approved information usually does not require a license, but discussing terms, advising on value or showing property does. Check your state rules and brokerage policy; Florida teams can read our <a href="' . route('rules.state', 'florida') . '">Florida unlicensed assistant guide</a>. Texas and California are stricter: TREC does not let an unlicensed caller ask leads whether they want to buy, sell or lease (<a href="' . route('rules.state', 'texas') . '">Texas rules</a>), and California allows only limited contacts to gauge general interest (<a href="' . route('rules.state', 'california') . '">California rules</a>).'],
             ['How much does an outsourced real estate ISA cost?', 'Outsourced ISAs are usually billed hourly or monthly, while in-house ISAs are often paid a base salary plus commission or bonuses. Zingo Assist quotes after a free consultation; see our <a href="' . route('blog.re_va_cost') . '">real estate virtual assistant cost guide</a> for market ranges.'],
@@ -155,8 +167,8 @@
 @endphp
 @extends('layout.main')
 
-@section('title', 'Outsourced Real Estate ISA Services | Zingo Assist')
-@section('meta_description', 'Outsourced real estate ISA services: inside sales agents who call new leads fast, qualify buyers and sellers and book appointments. Free 2-day trial.')
+@section('title', 'Virtual Real Estate ISA Services for Teams | Zingo Assist')
+@section('meta_description', 'Virtual real estate ISA services for agents and teams: call Zillow, PPC and web leads fast, qualify, live-transfer or book appointments. Free 2-day trial.')
 
 @push('css')
 <link rel="stylesheet" href="{{ asset('assets/css/service-page.css') }}">

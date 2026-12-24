@@ -1,7 +1,7 @@
 @extends('layout.main')
 
-@section('title', 'Real Estate ISA vs Virtual Assistant: Which Do You Need?')
-@section('meta_description', 'ISA vs virtual assistant for real estate: compare duties, cost, speed-to-lead impact and when to hire each so you stop losing leads to slow follow-up.')
+@section('title', 'Real Estate Virtual ISA vs Virtual Assistant: Which to Hire')
+@section('meta_description', 'Virtual ISA vs virtual assistant for real estate: duties, cost, Zillow and PPC lead workflows, live transfers and when to hire each role.')
 
 @push('schema')
     @include('partials.schema-page', [
@@ -10,7 +10,7 @@
         'description'   => 'ISA vs virtual assistant for real estate: compare duties, cost, speed-to-lead impact and when to hire each so you stop losing leads to slow follow-up.',
         'breadcrumbs'   => [['Blog', route('blog')]],
         'datePublished' => '2026-11-30',
-        'dateModified'  => '2026-11-30',
+        'dateModified'  => '2026-12-24',
         'image'         => asset('assets/images/blog/Organizing Meetings and Appointments.jpg'),
         'faqs'          => [
             ['What is the difference between a real estate ISA and a virtual assistant?', 'An ISA (inside sales agent) focuses exclusively on calling leads, qualifying buyers and sellers, and booking appointments. A real estate virtual assistant covers broader admin, CRM, listing and marketing work and may make some calls but is not phone-first.'],
@@ -18,6 +18,9 @@
             ['Which should I hire first, an ISA or a VA?', 'Hire a virtual assistant first if your bottleneck is admin: paperwork, CRM cleanup, listing prep, inbox management. Hire an ISA first if you are buying online leads but agents cannot respond fast enough or consistently enough to convert them.'],
             ['How much does a real estate ISA cost compared to a VA?', 'Both outsourced ISAs and real estate VAs are typically billed at $8 to $15 per hour through a managed offshore agency (about $1,300 to $2,400 per month full-time) or $25 to $45 per hour for a US-based hire. ISA roles that require strong spoken English and objection handling often sit at the top of the hourly range.'],
             ['Can one person do both ISA and VA work?', 'Yes, but with trade-offs. Many teams use a general real estate VA who also does moderate calling. As lead volume grows, the calling load competes with admin tasks, and a split role becomes less effective than two dedicated people.'],
+            ['What is a virtual ISA in real estate?', 'A virtual ISA is an inside sales agent who works remotely instead of in your office. They call and text your leads from your dialer and CRM, qualify buyers and sellers, and book appointments or live-transfer hot leads to your agents. Most virtual ISAs are hired through an agency and billed hourly or monthly.'],
+            ['How does a virtual ISA handle Zillow, PPC and Facebook leads?', 'The lead is routed from your CRM to the ISA, who calls within minutes, sends a text if there is no answer, and keeps a follow-up schedule. Zillow and portal leads usually ask about a specific home, so the ISA starts there; PPC and Facebook leads often filled in a form with less intent, so the ISA confirms interest and timeline first.'],
+            ['Should a virtual ISA live-transfer leads or book appointments?', 'Both work. A live transfer passes a ready lead straight to the agent on duty while they are on the phone, which needs an agent available to answer. Booking an appointment into the agent\'s calendar works when no one is free. Many teams live-transfer hot leads and book the rest.'],
         ],
     ])
 @endpush
@@ -42,7 +45,7 @@
                     <div class="blog-content">
                         <div class="blog-post-meta mb-3">
                             <span class="user">By : <a href="{{ route('editorial') }}">Zingo Assist Editorial Team</a></span>
-                            <span class="category two">Last reviewed: November 30, 2026</span>
+                            <span class="category two">Last reviewed: December 24, 2026</span>
                         </div>
 
                         <h1 class="title">Real Estate ISA vs Virtual Assistant: Which Do You Need?</h1>
@@ -65,6 +68,32 @@
                         </ul>
 
                         <p>An ISA is <em>not</em> expected to write listing descriptions, manage your inbox, build social media graphics, or prepare transaction paperwork. That is a virtual assistant&rsquo;s work.</p>
+
+                        <h2 id="virtual-isa">What Is a Virtual ISA in Real Estate?</h2>
+                        <p>A <strong>virtual ISA</strong> does the same job as an in-house inside sales agent, but remotely. They log in to your dialer, CRM and calendars, work your leads during the hours you set, and hand qualified buyers and sellers to your agents. Most teams hire a virtual ISA through an agency, which handles recruiting, training and cover, and pay by the hour or month instead of salary plus commission.</p>
+
+                        <h3>How a virtual ISA works leads by source</h3>
+                        <ul>
+                            <li><strong>Zillow and portal leads:</strong> the lead usually asked about a specific home, so the ISA calls within minutes, starts with that property and qualifies timeline and financing. See our <a href="{{ route('blog.zillow_follow_up') }}">Zillow lead follow-up scripts</a>.</li>
+                            <li><strong>PPC and Facebook leads:</strong> these often came from a form with less intent, so the ISA confirms interest first, then timeline, and moves cold leads into a nurture plan instead of pushing for an appointment.</li>
+                            <li><strong>Website and IDX leads:</strong> the ISA checks which homes they viewed in the CRM before calling.</li>
+                            <li><strong>Aged database leads:</strong> scheduled call blocks with a reason to call, such as a market update or new listings.</li>
+                        </ul>
+
+                        <h3>Live transfer or booked appointment?</h3>
+                        <p>A <strong>live transfer</strong> passes a ready lead to the agent on duty while they are still on the phone; it converts well but needs an agent who answers. A <strong>booked appointment</strong> goes into the agent&rsquo;s calendar with notes and a confirmation. Most teams live-transfer hot leads during business hours and book everything else.</p>
+
+                        <h3>Calls, texts and email follow-up</h3>
+                        <p>A virtual ISA does more than dial. When a lead does not answer, the ISA sends a short text and, where the lead gave consent, an email, then follows the cadence in your <a href="{{ route('blog.lead_follow_up_plan') }}">lead follow-up plan</a>. Every attempt is logged in the CRM so the agent sees the full history before the appointment.</p>
+
+                        <h3>How to set up a virtual ISA</h3>
+                        <ol>
+                            <li>Route every new lead source into one CRM and give the ISA their own user and phone number.</li>
+                            <li>Write the qualification script: timeline, motivation, price range, financing and whether they already have an agent.</li>
+                            <li>Agree the hand-off: which leads are live-transferred, which are booked, and to which agent.</li>
+                            <li>Set calling hours in the lead&rsquo;s time zone and scrub outbound lists against Do Not Call rules (see <a href="{{ route('blog.dnc_rules') }}">Do Not Call rules for real estate</a>).</li>
+                            <li>Review recorded calls and the weekly scorecard: speed to lead, contacts, appointments set and kept.</li>
+                        </ol>
 
                         <h2>What Does a Real Estate Virtual Assistant Do?</h2>
                         <p>A real estate virtual assistant covers the administrative, marketing and transaction support work that does not require a license and does not need to happen in person. The role is wider than an ISA&rsquo;s but less specialized.</p>
@@ -247,6 +276,21 @@
                             <div class="sp-faq-item">
                                 <h3>Can one person do both ISA and VA work?</h3>
                                 <p>Yes, but with trade-offs. Many teams use a general real estate VA who also does moderate calling. As lead volume grows, the calling load competes with admin tasks, and a split role becomes less effective than two dedicated people.</p>
+                            </div>
+
+                            <div class="sp-faq-item">
+                                <h3>What is a virtual ISA in real estate?</h3>
+                                <p>A virtual ISA is an inside sales agent who works remotely instead of in your office. They call and text your leads from your dialer and CRM, qualify buyers and sellers, and book appointments or live-transfer hot leads to your agents. Most virtual ISAs are hired through an agency and billed hourly or monthly.</p>
+                            </div>
+
+                            <div class="sp-faq-item">
+                                <h3>How does a virtual ISA handle Zillow, PPC and Facebook leads?</h3>
+                                <p>The lead is routed from your CRM to the ISA, who calls within minutes, sends a text if there is no answer, and keeps a follow-up schedule. Zillow and portal leads usually ask about a specific home, so the ISA starts there; PPC and Facebook leads often filled in a form with less intent, so the ISA confirms interest and timeline first.</p>
+                            </div>
+
+                            <div class="sp-faq-item">
+                                <h3>Should a virtual ISA live-transfer leads or book appointments?</h3>
+                                <p>Both work. A live transfer passes a ready lead straight to the agent on duty while they are on the phone, which needs an agent available to answer. Booking an appointment into the agent&rsquo;s calendar works when no one is free. Many teams live-transfer hot leads and book the rest.</p>
                             </div>
 
                         </div>
