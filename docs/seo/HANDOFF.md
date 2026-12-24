@@ -85,6 +85,7 @@ Each check prints `LIVE OK` or `LIVE MISS` in the run log. Avoid `;` inside chec
 | 24 Dec | TC fees post: paid-at-closing models (with Colorado CP-20 RESPA note), per-file cost column for hourly plans, fee vs software section, pricing guide for coordinators, 2 FAQs. Request indexing for /blog/transaction-coordinator-fees |
 | 24 Dec | RE VA cost post: packages (3 models), team pricing, CRM VA role, rate vs salary, 3 FAQs; title adds 'Rates'. Request indexing for /blog/real-estate-virtual-assistant-cost |
 | 24 Dec | Virtual ISA: ISA vs VA post gets a virtual ISA section (lead-source workflows, live transfer vs booked, set-up steps, 3 FAQs, title 'Real Estate Virtual ISA vs Virtual Assistant'); ISA services page gets a team workflow section, 3 FAQs, title 'Virtual Real Estate ISA Services for Teams'. Request indexing for both |
+| 24 Dec | Texas rules page: 'Can an unlicensed assistant call leads in Texas?' now has its own H2 and direct answer right after the summary (was buried under the step-by-step H2). New `bodies_top` flag in assistant-rules.php; Florida unchanged. Request indexing for /real-estate-assistant-rules/texas |
 
 Results so far: impressions roughly doubled week on week (738 to 1,406), and clicks went from 6 to 15 (22 Nov to 5 Dec).
 
