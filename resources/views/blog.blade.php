@@ -114,7 +114,7 @@
                                 <span><i class="fas fa-clock"></i> 10 min read</span>
                             </div>
                             <h3 class="bp-post-title">The Benefits of Outsourcing Business Tasks</h3>
-                            <p class="bp-post-excerpt">Discover the real benefits of outsourcing business tasks—from cutting costs to scaling faster—and how smart delegation drives growth for US entrepreneurs.</p>
+                            <p class="bp-post-excerpt">Discover the real benefits of outsourcing business tasks, from cutting costs to scaling faster, and how smart delegation drives growth for US entrepreneurs.</p>
                             <span class="bp-post-link">Read More <i class="fas fa-arrow-right"></i></span>
                         </div>
                     </a>

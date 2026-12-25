@@ -4,6 +4,7 @@
         ['How many times should you contact a new real estate lead?', 'Front-load it: several calls and texts in the first week, two or three touches a week in weeks two to four, then weekly and finally monthly touches. Spread calls across different times of day and stop immediately when someone opts out.'],
         ['What should you say in a real estate follow-up text?', 'Keep it short, personal and useful: their name, the home or area they asked about, one helpful item such as new listings or a market snapshot, and a simple question they can answer in a word. Only text people who have given consent.'],
         ['Can a virtual assistant follow up with real estate leads?', 'Yes. An ISA or virtual assistant can call and text leads, log every touch in your CRM, send market updates and book appointments for your agents. In some states, such as Texas, calls that ask whether someone wants to buy or sell must be made by a license holder, so check your state rules.'],
+        ['What should a lead follow-up checklist include?', 'Who owns each new lead, how fast the first call happens, which action plan the lead goes on, what gets logged after every touch, when a stale lead is reassigned, and which numbers you review each week. Property managers also need written screening criteria applied the same way to every prospect, plus a step for showing confirmations and application follow-up.'],
         ['Which CRM is best for real estate lead follow-up?', 'The best CRM is the one your team actually uses every day. Follow Up Boss, kvCORE / BoldTrail and Lofty all support automated action plans, task reminders and lead stages. The plan matters more than the software.'],
     ];
 @endphp
@@ -11,17 +12,17 @@
 
 @section('og_type', 'article')
 @section('og_image', asset('assets/images/blog/Managing Customer Relations.jpg'))
-@section('title', 'Real Estate Lead Follow-Up: A Day 1 to Day 90 Plan')
-@section('meta_description', 'Real estate lead follow-up from day 1 to day 90: call and text cadence, what to send each week, follow-up by lead source and type, CRM setup and KPIs.')
+@section('title', 'Real Estate Lead Follow-Up Plan and Checklist: Day 1 to 90')
+@section('meta_description', 'Real estate lead follow-up from day 1 to day 90: call and text cadence, follow-up checklists for teams and property managers, CRM setup and KPIs.')
 
 @push('schema')
     @include('partials.schema-page', [
         'type' => 'article',
-        'name' => 'Real Estate Lead Follow-Up Plan: Day 1 to Day 90',
-        'description' => 'A day 1 to day 90 follow-up plan for real estate leads: call and text cadence, what to send each week, follow-up by lead type, CRM setup, compliance and KPIs.',
+        'name' => 'Real Estate Lead Follow-Up Plan and Checklists: Day 1 to Day 90',
+        'description' => 'A day 1 to day 90 follow-up plan for real estate leads: call and text cadence, follow-up checklists for real estate teams and property management companies, CRM setup, compliance and KPIs.',
         'breadcrumbs' => [['Blog', route('blog')]],
         'datePublished' => '2026-12-07',
-        'dateModified' => '2026-12-18',
+        'dateModified' => '2026-12-25',
         'image' => asset('assets/images/blog/Managing Customer Relations.jpg'),
         'faqs' => $faqs,
     ])
@@ -64,7 +65,7 @@
                                 <span class="user">By : <a href="{{ route('editorial') }}">Zingo Assist Editorial Team</a></span>
                                 <span class="category two">December 7, 2026</span>
                             </div>
-                            <h1 class="title">Real Estate Lead Follow-Up Plan: Day 1 to Day 90</h1>
+                            <h1 class="title">Real Estate Lead Follow-Up Plan and Checklists: Day 1 to Day 90</h1>
 
                             <div class="guide-summary">
                                 <h2>Quick answer</h2>
@@ -134,6 +135,42 @@
 
                             <p>For expired and FSBO scripts, see our <a href="{{ route('blog.isa_scripts_expired_fsbo') }}">ISA scripts for expired and FSBO leads</a>. For portal leads, see <a href="{{ route('blog.zillow_follow_up') }}">Zillow lead follow-up scripts and timing</a>, and for sign-ins see <a href="{{ route('blog.open_house_follow_up') }}">open house follow-up scripts</a>.</p>
 
+                            <h2>Lead follow-up checklists</h2>
+                            <p>The 90-day plan says when to reach out. A checklist makes sure it happens for every lead, whoever is on shift. Copy the one that fits your business into your CRM as a recurring task list or an action plan.</p>
+
+                            <h3>Checklist for following up with leads at a real estate team</h3>
+                            <ol class="guide-list" style="padding-left:20px;">
+                                <li style="list-style:decimal;"><strong>Routing rule:</strong> every new lead has an owner within minutes (by area, price band or round robin), and a backup agent or ISA takes it if nobody claims it within five minutes.</li>
+                                <li style="list-style:decimal;"><strong>First call:</strong> made within five minutes, followed by a text if there is no answer and a second call later the same day.</li>
+                                <li style="list-style:decimal;"><strong>Action plan:</strong> the lead is put on the right plan (buyer, seller, portal, open house or past client) the same day.</li>
+                                <li style="list-style:decimal;"><strong>Notes after every touch:</strong> timeline, area, price range, financing, motivation and the agreed next step.</li>
+                                <li style="list-style:decimal;"><strong>Daily list:</strong> each agent works a smart list of leads due today, top to bottom, before prospecting.</li>
+                                <li style="list-style:decimal;"><strong>Stale lead sweep:</strong> once a week, any lead with no touch in seven days is reassigned or moved to nurture.</li>
+                                <li style="list-style:decimal;"><strong>Clean hand-off:</strong> when an ISA books an appointment, the agent gets the notes and the lead&#39;s own words before the meeting.</li>
+                                <li style="list-style:decimal;"><strong>Opt-outs and consent:</strong> numbers are checked against your do-not-call list and opt-outs are logged the moment someone asks.</li>
+                                <li style="list-style:decimal;"><strong>Weekly review:</strong> response time, contact rate and appointments set, by agent and by lead source.</li>
+                            </ol>
+
+                            <h3>Checklist for following up with leads at a property management company</h3>
+                            <p>A property manager has two kinds of leads: <strong>rental prospects</strong> who want a unit, and <strong>property owners</strong> who want a manager. Each needs its own list.</p>
+                            <p><strong>Rental prospects</strong></p>
+                            <ol class="guide-list" style="padding-left:20px;">
+                                <li style="list-style:decimal;"><strong>Same-day reply</strong> to every inquiry from listing sites, your website and calls: answer the listing questions (rent, deposit, available date, pet policy, application fee) and offer a showing time.</li>
+                                <li style="list-style:decimal;"><strong>Pre-screen with written criteria</strong> (income, move-in date, occupants, pets) and ask every prospect the same questions, so you stay consistent with Fair Housing rules. Assistance animals are not pets under those rules, so pet fees and limits do not apply to them.</li>
+                                <li style="list-style:decimal;"><strong>Confirm showings</strong> by text the day before and again an hour before, and log no-shows.</li>
+                                <li style="list-style:decimal;"><strong>Follow up within 24 hours of the showing</strong> with the application link and the next step.</li>
+                                <li style="list-style:decimal;"><strong>One more touch</strong> if no application arrives within two days, then close the lead with a reason (rented elsewhere, price, timing).</li>
+                                <li style="list-style:decimal;"><strong>Log everything</strong> in your property management software or CRM so anyone on the team can answer the next call.</li>
+                            </ol>
+                            <p><strong>Owner leads (landlords looking for a manager)</strong></p>
+                            <ol class="guide-list" style="padding-left:20px;">
+                                <li style="list-style:decimal;"><strong>Call the same day</strong> and learn the property, the current situation (vacant, tenant in place, self-managing) and what made them reach out.</li>
+                                <li style="list-style:decimal;"><strong>Send what you promised</strong> within one business day: your management agreement summary, fee schedule and a rental price opinion if they asked for one.</li>
+                                <li style="list-style:decimal;"><strong>Book a walkthrough or call</strong> to answer questions about the agreement.</li>
+                                <li style="list-style:decimal;"><strong>Follow up weekly for a month</strong>, then monthly with something useful, such as a local rent update.</li>
+                            </ol>
+                            <p>Track lead-to-showing and showing-to-application rates for rentals, and inquiry-to-signed-agreement for owners. A <a href="{{ route('service.virtual_property_management') }}">property management virtual assistant</a> can answer inquiries, book and confirm showings and send application follow-ups, while showings and licensed leasing work stay with your licensed staff. See also <a href="{{ route('blog.leasing_va') }}">what a virtual leasing assistant does</a>.</p>
+
                             <h2>How do you set this up in your CRM?</h2>
                             <ol class="guide-list" style="padding-left:20px;">
                                 <li style="list-style:decimal;"><strong>Lead stages:</strong> new, attempted, contacted, nurture, appointment set, active client, closed.</li>
@@ -173,9 +210,10 @@
                                 <li><a href="https://hbr.org/2011/03/the-short-life-of-online-sales-leads" target="_blank" rel="noopener">Harvard Business Review: The Short Life of Online Sales Leads</a></li>
                                 <li><a href="https://www.fcc.gov/consumers/guides/stop-unwanted-robocalls-and-texts" target="_blank" rel="noopener">FCC: Stop unwanted robocalls and texts (TCPA)</a></li>
                                 <li><a href="https://www.donotcall.gov/" target="_blank" rel="noopener">National Do Not Call Registry</a></li>
+                                <li><a href="https://www.hud.gov/program_offices/fair_housing_equal_opp" target="_blank" rel="noopener">HUD: Fair Housing and Equal Opportunity</a></li>
                             </ul>
 
-                            <p class="guide-note">General guidance for real estate teams, not legal advice. Confirm consent and calling rules with your broker or attorney. Last reviewed December 18, 2026.</p>
+                            <p class="guide-note">General guidance for real estate teams, not legal advice. Confirm consent and calling rules with your broker or attorney. Last reviewed December 25, 2026.</p>
                         </div>
                     </div>
                 </div>

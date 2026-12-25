@@ -4,6 +4,7 @@
         ['How much is a property management VA per door?', 'Divide the monthly cost by your doors. For example, a $1,600 a month full-time assistant across a 200-door portfolio works out to $8 per door per month. The number of doors one assistant can cover depends on how many calls, work orders and leasing inquiries each property generates, so track hours per task in the first month.'],
         ['Is a property management VA cheaper than an in-house assistant?', 'Usually, yes. You avoid payroll taxes, benefits, office space and equipment and pay only for the hours you need. An in-house hire still makes sense for work that requires being on site, such as showings, inspections and key handoffs.'],
         ['Does after-hours tenant call coverage cost more?', 'Often it does. Night and weekend coverage needs either a second shift or a dedicated answering service, so expect it to be quoted separately from a standard daytime assistant.'],
+        ['How much does a virtual leasing assistant cost?', 'A virtual leasing assistant is usually billed like any other property management VA: about $8 to $15 per hour through a managed offshore agency or about $25 to $45 per hour US-based, in typical 2026 market ranges. Many managers add leasing to an existing assistant&#39;s hours during vacancy season instead of hiring a separate person. In-person showings are not included.'],
         ['What should a property management VA not do?', 'Anything your state reserves for licensees, such as negotiating leases or advising on terms, depending on the state. Assistants also must follow Fair Housing rules on every tenant and applicant conversation, so give them written screening criteria and scripts.'],
     ];
 @endphp
@@ -21,6 +22,7 @@
         'description' => 'Hourly and monthly rates for property management virtual assistants, cost per door, after-hours coverage, hidden costs and ROI.',
         'breadcrumbs' => [['Blog', route('blog')]],
         'datePublished' => '2026-11-25',
+        'dateModified' => '2026-12-25',
         'image' => asset('assets/images/blog/Managing Customer Relations.jpg'),
         'faqs' => $faqs,
     ])
@@ -107,6 +109,20 @@
                             </ol>
                             <p>Compare that with your management fee per door and with the manager hours the assistant frees. How many doors one assistant can cover varies widely with property type, tenant mix and how many calls and work orders each unit generates, so log the hours per task during the first month instead of relying on a rule of thumb.</p>
 
+                            <h2>Virtual assistant, leasing assistant or answering service: which fits your budget?</h2>
+                            <p>Property managers often compare three options for the same problem: too many calls and inquiries. They are priced differently, so compare them on your monthly call and inquiry volume, not on the headline rate.</p>
+                            <div class="guide-table-wrap">
+                                <table class="guide-table">
+                                    <thead><tr><th>Option</th><th>How it is usually billed</th><th>What it covers</th><th>Best when</th></tr></thead>
+                                    <tbody>
+                                        <tr><td>Property management VA</td><td>By the hour or a monthly block of hours (ranges above)</td><td>Calls and emails, work orders, rent reminders, leasing support, data entry in your software</td><td>You need daily back-office work done, not just calls answered</td></tr>
+                                        <tr><td>Virtual leasing assistant</td><td>The same hourly bands, often added to an assistant&#39;s hours during vacancy season</td><td>Listing inquiries, pre-screening with your criteria, booking and confirming showings, application follow-up</td><td>Vacancies and inquiry volume swing by season</td></tr>
+                                        <tr><td>Answering service</td><td>Usually per minute or per call bundle, quoted monthly</td><td>Answering, message taking and routing urgent maintenance calls; little or no work inside your software</td><td>You mainly need nights, weekends and overflow covered</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <p>Many portfolios combine them: a daytime assistant for the back office and leasing, plus after-hours coverage for emergency maintenance calls. Ask every provider for a quote at your real monthly call volume so the numbers are comparable. See what a <a href="{{ route('blog.leasing_va') }}">virtual leasing assistant</a> does and how our <a href="{{ route('service.answering_service') }}">answering service</a> handles calls.</p>
+
                             <h2>What drives the price up or down</h2>
                             <ul class="guide-list">
                                 <li><strong>Hours and commitment:</strong> full-time and longer agreements usually lower the hourly rate.</li>
@@ -157,7 +173,7 @@
                                 <li><a href="https://www.hud.gov/program_offices/fair_housing_equal_opp" target="_blank" rel="noopener">HUD: Fair Housing and Equal Opportunity</a></li>
                             </ul>
 
-                            <p class="guide-note">Rates are typical market ranges observed in 2026 and are provided for budgeting only. They are not a quote. Last reviewed November 25, 2026.</p>
+                            <p class="guide-note">Rates are typical market ranges observed in 2026 and are provided for budgeting only. They are not a quote. Last reviewed December 25, 2026.</p>
                         </div>
                     </div>
                 </div>

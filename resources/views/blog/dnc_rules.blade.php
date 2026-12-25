@@ -6,6 +6,7 @@
         ['How often do you have to scrub against the Do Not Call list?', 'At least every 31 days. Download the current registry data for the area codes you call and remove listed numbers before calling, and check your internal do-not-call list before every campaign.'],
         ['What are the penalties for calling numbers on the Do Not Call list?', 'The FTC can seek civil penalties of more than $50,000 per violating call. Under the TCPA, consumers can sue for $500 per violation, up to $1,500 if the violation was willful or knowing, and state laws can add their own penalties.'],
         ['Do Do Not Call rules apply to text messages?', 'Yes. The FCC treats texts like calls for these protections, and marketing texts to cell phones generally need the recipient&#39;s prior consent. Always include an easy way to opt out and honor it right away.'],
+        ['Does the CAN-SPAM Act apply to real estate emails?', 'Yes, to commercial emails such as new listing alerts, market updates and newsletters sent to promote your services. Each one needs accurate sender details, a subject line that is not misleading, your physical postal address and a working way to opt out, and opt-outs must be honored within 10 business days. Emails whose main purpose is an existing transaction, such as closing updates, are largely exempt but still cannot use false sender information.'],
         ['Can a virtual assistant make real estate cold calls?', 'A trained caller can dial for you if your lists are scrubbed and calls follow federal and state rules. Some states also limit what unlicensed callers may say; in Texas, calls asking whether someone wants to buy, sell or lease must be made by a license holder.'],
     ];
 @endphp
@@ -23,7 +24,7 @@
         'description' => 'A plain-English guide to the National Do Not Call Registry for real estate agents: exemptions, scrubbing, calling hours, texts, internal do-not-call lists, penalties and state rules.',
         'breadcrumbs' => [['Blog', route('blog')]],
         'datePublished' => '2026-12-07',
-        'dateModified' => '2026-12-18',
+        'dateModified' => '2026-12-25',
         'image' => asset('assets/images/blog/Media management.jpg'),
         'faqs' => array_map(fn ($f) => [$f[0], html_entity_decode($f[1], ENT_QUOTES)], $faqs),
     ])
@@ -116,6 +117,18 @@
                             <h2>Do Do Not Call rules apply to texts?</h2>
                             <p>Yes. The FCC treats text messages like calls for these protections. Marketing texts and calls made with an autodialer or prerecorded voice to cell phones generally need the recipient&#39;s prior consent, and every text should include a simple way to opt out, such as replying STOP. When in doubt, call by hand instead of texting.</p>
 
+                            <h2>Does the CAN-SPAM Act apply to real estate emails?</h2>
+                            <p>Yes. Do Not Call rules cover calls and texts; email is covered by the federal CAN-SPAM Act, which applies to any email whose main purpose is to promote a product or service, including listing alerts, market updates and newsletters. It has no exemption for real estate. According to the FTC, every commercial email must:</p>
+                            <ul class="guide-list">
+                                <li><strong>Use accurate sender information:</strong> the From, To and reply-to details must identify you or your brokerage.</li>
+                                <li><strong>Use an honest subject line</strong> that reflects what the email is about.</li>
+                                <li><strong>Identify the message as an advertisement</strong> where it is one.</li>
+                                <li><strong>Include your valid physical postal address.</strong></li>
+                                <li><strong>Explain how to opt out</strong> and honor opt-outs within 10 business days, without charging a fee or asking for more than an email address.</li>
+                                <li><strong>Watch what others send for you:</strong> you stay responsible when an assistant or vendor sends email on your behalf.</li>
+                            </ul>
+                            <p>Emails whose main purpose is an existing deal, such as closing timelines or document requests, are transactional and largely exempt, but they still may not use false sender details. Each email that breaks the rules can bring a separate civil penalty of tens of thousands of dollars, so build the address and unsubscribe link into your CRM templates once.</p>
+
                             <h2>What are the penalties?</h2>
                             <ul class="guide-list">
                                 <li><strong>FTC:</strong> civil penalties of more than $50,000 per violating call.</li>
@@ -146,10 +159,11 @@
                                 <li><a href="https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule" target="_blank" rel="noopener">FTC: Complying with the Telemarketing Sales Rule</a></li>
                                 <li><a href="https://telemarketing.donotcall.gov/" target="_blank" rel="noopener">National Do Not Call Registry for telemarketers</a></li>
                                 <li><a href="https://www.fcc.gov/consumers/guides/stop-unwanted-robocalls-and-texts" target="_blank" rel="noopener">FCC: Stop unwanted robocalls and texts (TCPA)</a></li>
+                                <li><a href="https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business" target="_blank" rel="noopener">FTC: CAN-SPAM Act compliance guide for business</a></li>
                                 <li><a href="{{ route('rules.state', 'florida') }}">Zingo Assist: Florida rules (Telephone Solicitation Act)</a></li>
                             </ul>
 
-                            <p class="guide-note">General information, not legal advice. Telemarketing rules change; confirm your calling program with a lawyer. Last reviewed December 18, 2026.</p>
+                            <p class="guide-note">General information, not legal advice. Telemarketing rules change; confirm your calling program with a lawyer. Last reviewed December 25, 2026.</p>
                         </div>
                     </div>
                 </div>

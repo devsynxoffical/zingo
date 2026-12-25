@@ -70,7 +70,7 @@
 
                             <div class="guide-summary">
                                 <h2>Quick answer</h2>
-                                <p>An <strong>unlicensed real estate assistant</strong> can do the administrative side of the business under a licensed agent&#39;s supervision: answering and forwarding calls, scheduling, CRM and MLS data entry, preparing documents and marketing for approval, and tracking deadlines. An unlicensed assistant generally <strong>cannot negotiate, give opinions on price, discuss contract terms or be paid a commission</strong>. Showings and prospecting calls are where states differ most, so check the rules for your state below.</p>
+                                <p>An <strong>unlicensed real estate assistant</strong> (also called a non-licensed assistant) can do the administrative side of the business under a licensed agent&#39;s supervision: answering and forwarding calls, scheduling, CRM and MLS data entry, preparing documents and marketing for approval, and tracking deadlines. An unlicensed assistant generally <strong>cannot negotiate, give opinions on price, discuss contract terms or be paid a commission</strong>. Showings and prospecting calls are where states differ most, so check the rules for your state below.</p>
                             </div>
 
                             @include('rules.partials.offer')
