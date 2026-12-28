@@ -427,6 +427,24 @@
                 </div>
 
                 <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+                    <a href="{{ route('blog.tc_vs_listing') }}" class="bp-post-card">
+                        <div class="bp-post-img">
+                            <img width="2240" height="1260" src="{{ asset('assets/images/blog/Organizing Meetings and Appointments.jpg') }}" alt="Transaction Coordinator vs Listing Coordinator" loading="lazy">
+                            <div class="bp-post-category">Real Estate</div>
+                        </div>
+                        <div class="bp-post-body">
+                            <div class="bp-post-meta-sm">
+                                <span><i class="fas fa-calendar"></i> Dec 28, 2026</span>
+                                <span><i class="fas fa-clock"></i> 7 min read</span>
+                            </div>
+                            <h3 class="bp-post-title">Transaction Coordinator vs Listing Coordinator</h3>
+                            <p class="bp-post-excerpt">Who does what from signed listing to closing, the hand-off checklist at the accepted contract and when one assistant can do both.</p>
+                            <span class="bp-post-link">Read More <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-4 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
                     <a href="{{ route('blog.pm_answering_service') }}" class="bp-post-card">
                         <div class="bp-post-img">
                             <img width="2240" height="1260" src="{{ asset('assets/images/blog/Feel Swamped With Work.jpg') }}" alt="Property Management Answering Service vs Virtual Assistant" loading="lazy">

@@ -25,6 +25,7 @@ return [
         ['route' => 'blog.hire_re_va', 'title' => "How to Hire a Real Estate Virtual Assistant: 7 Steps", 'image' => 'assets/images/blog/Research.jpg', 'topic' => 're'],
         ['route' => 'blog.isa_cost', 'title' => "How Much Does a Real Estate ISA Cost? (2026 Pricing)", 'image' => 'assets/images/blog/Handling Email Communication.jpg', 'topic' => 're'],
         ['route' => 'blog.pm_answering_service', 'title' => "Property Management Answering Service vs Virtual Assistant", 'image' => 'assets/images/blog/Feel Swamped With Work.jpg', 'topic' => 're'],
+        ['route' => 'blog.tc_vs_listing', 'title' => "Transaction Coordinator vs Listing Coordinator: Who Does What?", 'image' => 'assets/images/blog/Organizing Meetings and Appointments.jpg', 'topic' => 're'],
         ['route' => 'blog.re_va_kpis', 'title' => "Real Estate Virtual Assistant KPIs: What to Track Weekly", 'image' => 'assets/images/blog/Report Preparations and Presentations.jpg', 'topic' => 're'],
         ['route' => 'blog.pm_va_tasks', 'title' => "25 Tasks to Give a Property Management Virtual Assistant", 'image' => 'assets/images/blog/Organizing Meetings and Appointments.jpg', 'topic' => 're'],
         ['route' => 'blog.pm_va_cost', 'title' => "Property Management Virtual Assistant Cost in 2026", 'image' => 'assets/images/blog/Managing Customer Relations.jpg', 'topic' => 're'],

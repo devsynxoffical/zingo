@@ -102,7 +102,7 @@
                                     @elseif ($g['id'] === 'listing')
                                         <p>A dedicated <a href="{{ route('service.listing_coordinator') }}">listing coordinator</a> runs this list for every listing, so nothing depends on memory.</p>
                                     @elseif ($g['id'] === 'transaction')
-                                        <p>This is the work of a <a href="{{ route('service.real_estate_transaction_coordinator') }}">virtual transaction coordinator</a>. Compare the two roles in <a href="{{ route('blog.tc_vs_va') }}">transaction coordinator vs virtual assistant</a>.</p>
+                                        <p>This is the work of a <a href="{{ route('service.real_estate_transaction_coordinator') }}">virtual transaction coordinator</a>. Compare the two roles in <a href="{{ route('blog.tc_vs_va') }}">transaction coordinator vs virtual assistant</a>. To see where listing work ends and closing work starts, read <a href="{{ route('blog.tc_vs_listing') }}">transaction coordinator vs listing coordinator</a>.</p>
                                     @endif
                                 @endif
                             @endforeach

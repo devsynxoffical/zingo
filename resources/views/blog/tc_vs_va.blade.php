@@ -109,7 +109,7 @@
                                 <li>Social media, email newsletters and just-listed or just-sold marketing.</li>
                                 <li>Calendar and inbox management, research and CMA data pulls.</li>
                             </ul>
-                            <p>Learn more about our <a href="{{ route('service.real_estate_virtual_assistant') }}">real estate virtual assistant services</a>.</p>
+                            <p>Learn more about our <a href="{{ route('service.real_estate_virtual_assistant') }}">real estate virtual assistant services</a>. Splitting listing work from closing work? See <a href="{{ route('blog.tc_vs_listing') }}">transaction coordinator vs listing coordinator</a>.</p>
 
                             <h2>Licensing: what each role can legally do</h2>
                             <p>Both roles support the licensed agent; neither should negotiate, give opinions on value or interpret contract terms for clients. Whether a TC needs a license depends on your state and the exact tasks, and many brokerages set their own policy. Before you hire, confirm with your broker which activities an unlicensed assistant or TC may perform. Florida agents can check the FREC list in our guide to <a href="{{ route('rules.state', 'florida') }}">what an unlicensed real estate assistant can do in Florida</a>.</p>
