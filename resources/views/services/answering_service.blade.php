@@ -63,7 +63,7 @@
                 ['Inbound or outbound', 'Inbound', 'Inbound, plus admin between calls', 'Mostly outbound'],
                 ['Best for', 'Overflow and after-hours messages', 'Agents who want every call turned into an appointment', 'Teams with more leads than time'],
             ],
-            'note' => 'Many clients start with a virtual receptionist and add outbound follow-up later. See our <a href="' . route('service.real_estate_isa') . '">real estate ISA services</a>.',
+            'note' => 'Many clients start with a virtual receptionist and add outbound follow-up later. See our <a href="' . route('service.real_estate_isa') . '">real estate ISA services</a>. Property managers can compare a <a href="' . route('blog.pm_answering_service') . '">property management answering service vs a virtual assistant</a>.',
         ],
         'extras' => [
             'pricing' => [

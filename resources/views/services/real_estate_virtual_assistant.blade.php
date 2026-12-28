@@ -37,7 +37,7 @@
                 ['fa-calendar-check', 'Calendar & Inbox Management', 'Schedule showings and listing appointments, confirm meetings, triage your inbox and draft routine replies so nothing slips.'],
                 ['fa-hashtag', 'Social Media & Marketing', 'Create just-listed and just-sold graphics, schedule posts, send email newsletters and keep your Google Business Profile active.'],
                 ['fa-search-dollar', 'Market Research & CMAs', 'Pull comparable sales, prepare CMA drafts and pre-listing packets, and research expired and FSBO listings for prospecting.'],
-                ['fa-building', 'Property Management Support', 'Tenant communication, rent reminders, maintenance requests and vendor scheduling for rentals. See <a href="' . route('service.virtual_property_management') . '">virtual property management</a>.'],
+                ['fa-building', 'Property Management Support', 'Tenant communication, rent reminders, maintenance requests and vendor scheduling for rentals. See <a href="' . route('service.virtual_property_management') . '">virtual property management</a> or compare a <a href="' . route('blog.pm_answering_service') . '">PM answering service vs a VA</a>.'],
                 ['fa-calculator', 'Bookkeeping & Admin', 'Track commissions and expenses, reconcile accounts and prepare monthly reports with our bookkeeping services.'],
             ],
         ],

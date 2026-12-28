@@ -300,6 +300,11 @@ class WebController extends Controller
         return view('blog.re_va_kpis');
     }
 
+    public function pm_answering_service()
+    {
+        return view('blog.pm_answering_service');
+    }
+
     public function pm_va_cost()
     {
         return view('blog.pm_va_cost');
@@ -425,6 +430,7 @@ class WebController extends Controller
             'blog.pm_va_cost' => ['blog.pm_va_cost', '0.7', 'monthly'],
             'blog.pm_va_tasks' => ['blog.pm_va_tasks', '0.7', 'monthly'],
             'blog.re_va_kpis' => ['blog.re_va_kpis', '0.7', 'monthly'],
+            'blog.pm_answering_service' => ['blog.pm_answering_service', '0.7', 'monthly'],
             'blog.isa_cost' => ['blog.isa_cost', '0.7', 'monthly'],
             'blog.hire_re_va' => ['blog.hire_re_va', '0.7', 'monthly'],
             'blog.lead_follow_up_plan' => ['blog.lead_follow_up_plan', '0.7', 'monthly'],
