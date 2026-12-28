@@ -124,7 +124,7 @@
                                 <li style="list-style:decimal;"><strong>Access:</strong> give them their own user in your CRM and tools, with only the permissions they need.</li>
                                 <li style="list-style:decimal;"><strong>Processes:</strong> write each task down once. Our <a href="{{ route('blog.re_va_sop') }}">real estate VA SOP template</a> shows the format.</li>
                                 <li style="list-style:decimal;"><strong>Week one:</strong> start with two or three tasks and review the work daily.</li>
-                                <li style="list-style:decimal;"><strong>Week two onward:</strong> add tasks, move to a weekly review and track a few numbers: leads worked, follow-ups done, files on schedule.</li>
+                                <li style="list-style:decimal;"><strong>Week two onward:</strong> add tasks, move to a weekly review and track a few numbers: leads worked, follow-ups done, files on schedule. Our <a href="{{ route('blog.re_va_kpis') }}">real estate VA KPIs guide</a> has a weekly scorecard.</li>
                             </ol>
 
                             <h2>What red flags should you watch for?</h2>

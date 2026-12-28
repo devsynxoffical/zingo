@@ -86,7 +86,7 @@ The evidence column cites the GSC query (and position) or the cluster gap. The f
 | 21b | 21 Dec | What Does a Virtual Leasing Assistant Do? Tasks and Rules | virtual leasing assistant | PM | Published 21 Dec: /blog/virtual-leasing-assistant (GSC: "virtual leasing assistant" 14 impr at 51) |
 | 21 | 19 Dec | Tenant Communication Templates for Property Managers | tenant communication templates | PM | PM cluster |
 | 22 | 20 Dec | Fair Housing Basics for Property Management Assistants | fair housing PM assistant | PM | PM compliance section |
-| 23 | 21 Dec | Real Estate VA KPIs: What to Track Weekly | real estate VA KPIs | Hub | Hub cluster |
+| 23 | 21 Dec | Real Estate VA KPIs: What to Track Weekly | real estate VA KPIs | Hub | Hub cluster **Published 28 Dec** (/blog/real-estate-virtual-assistant-kpis) |
 | 24 | 22 Dec | How Much Does a Real Estate ISA Cost? | real estate ISA cost | ISA | "isa virtual assistant for realtors pricing" (29), "real estate isa virtual assistant pricing" (61) **Published 7 Dec** (/blog/real-estate-isa-cost) |
 | 25 | 23 Dec | Expired Listing Letter and Call Sequence | expired listing follow-up | Expired/FSBO | Cluster gap (scripts post exists, so this covers the sequence only) |
 | 26 | 24 Dec | Dispositions: How Investors Market Deals to a Buyers List | wholesale dispositions | Investor | Investor cluster |

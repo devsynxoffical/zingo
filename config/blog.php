@@ -24,6 +24,7 @@ return [
         ['route' => 'blog.lead_follow_up_plan', 'title' => "Real Estate Lead Follow-Up Plan and Checklists: Day 1 to Day 90", 'image' => 'assets/images/blog/Managing Customer Relations.jpg', 'topic' => 're'],
         ['route' => 'blog.hire_re_va', 'title' => "How to Hire a Real Estate Virtual Assistant: 7 Steps", 'image' => 'assets/images/blog/Research.jpg', 'topic' => 're'],
         ['route' => 'blog.isa_cost', 'title' => "How Much Does a Real Estate ISA Cost? (2026 Pricing)", 'image' => 'assets/images/blog/Handling Email Communication.jpg', 'topic' => 're'],
+        ['route' => 'blog.re_va_kpis', 'title' => "Real Estate Virtual Assistant KPIs: What to Track Weekly", 'image' => 'assets/images/blog/Report Preparations and Presentations.jpg', 'topic' => 're'],
         ['route' => 'blog.pm_va_tasks', 'title' => "25 Tasks to Give a Property Management Virtual Assistant", 'image' => 'assets/images/blog/Organizing Meetings and Appointments.jpg', 'topic' => 're'],
         ['route' => 'blog.pm_va_cost', 'title' => "Property Management Virtual Assistant Cost in 2026", 'image' => 'assets/images/blog/Managing Customer Relations.jpg', 'topic' => 're'],
         ['route' => 'blog.tc_fees', 'title' => "Transaction Coordinator Fees in 2026: What TCs Charge", 'image' => 'assets/images/blog/Report Preparations and Presentations.jpg', 'topic' => 're'],
