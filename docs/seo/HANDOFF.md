@@ -108,3 +108,8 @@ Results so far: impressions roughly doubled week on week (738 to 1,406), and cli
 ## 7. Scheduled task (Claude Code)
 
 A Claude Code scheduled task, "Zingo weekly SEO report + blog post", runs every Monday at 11:36 (Asia/Karachi). It writes a weekly report to `docs/seo/reports/` and publishes one blog post. **If Antigravity takes over publishing, pause that task (or limit it to the report) so two tools do not edit the site at the same time.**
+
+## Two tools work on this site (confirmed by owner 28 Dec 2026)
+- Claude Code commits as `ranarehan77736-hash` and logs work in this file.
+- Antigravity commits as `devsynx` and logs work as C-rows in docs/seo/2026-11-19-investigation.md (C32-C36 on 25 Dec: lead follow-up checklists, PM cost comparison table, CAN-SPAM section on the DNC post, "non-licensed assistant" synonym on the rules hub).
+- Before editing, run `git pull` and `git log --since="14 days ago" --format="%h %ad %an %s" --date=short`. Do not re-edit a page the other tool changed in the last 14 days unless the owner asks; otherwise results cannot be measured.
