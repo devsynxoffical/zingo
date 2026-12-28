@@ -76,6 +76,24 @@
                 ['Track the numbers weekly', 'Leads worked, follow-ups done, appointments set and deals marketed. Review daily in week one, weekly after that.'],
             ],
         ],
+        'prose' => [
+            'label' => 'Getting started',
+            'title' => 'Where to Find an Investor VA, and Your First 30 Days',
+            'html' => '<p>There are three common ways to find a <strong>virtual assistant for real estate investors</strong>. Compare them on how much of the hiring, training and cover you want to do yourself:</p>
+<ul>
+<li><strong>Freelance marketplaces:</strong> the widest choice and the lowest rates, but you screen, train and manage the assistant yourself, and you have no backup if they leave.</li>
+<li><strong>Managed VA agencies:</strong> the agency recruits and vets assistants, trains them on investor tools, covers sick days and replaces an assistant who is not a fit. The hourly rate is higher than a freelancer&#39;s; see the pricing below.</li>
+<li><strong>Referrals from other investors:</strong> a proven assistant, but usually only part-time, because they already work for someone else.</li>
+</ul>
+<h3>A 30-day plan for a new investor VA</h3>
+<ol>
+<li><strong>Week 1, set up:</strong> CRM and list-tool users for the assistant, your lead stages and tags, and a written checklist for the first two tasks (usually list cleaning and CRM follow-up). Review their work every day.</li>
+<li><strong>Week 2, first tasks live:</strong> the assistant runs list building, skip-trace uploads and follow-up tasks on their own and sends a short end-of-day report.</li>
+<li><strong>Week 3, add a task:</strong> comps for your review, buyer list updates for dispositions, or closing paperwork with the title company.</li>
+<li><strong>Week 4, review:</strong> leads worked, follow-ups completed, appointments set and deals marketed. Keep what works, fix the checklist where it does not, and move to a weekly check-in.</li>
+</ol>
+<p>Keep offers, negotiation and buying decisions with you or your acquisitions manager. If the assistant will call sellers, follow federal and state calling rules; see <a href="' . route('service.wholesale_cold_calling') . '">wholesale cold calling services</a> and <a href="' . route('rules.hub') . '">assistant rules by state</a>.</p>',
+        ],
         'why' => [
             'label' => 'What to look for',
             'title' => 'How to Choose the Best Virtual Assistant for Real Estate Investors',
@@ -134,6 +152,8 @@
             ['What is the best virtual assistant for real estate investors?', 'The best fit is an assistant who already knows investor tools such as REsimpli, Podio or PropStream, follows a clear lead process, respects calling rules and comes with backup if they are out. A managed agency usually beats a solo freelancer on backup and training. Test any provider on your real tasks first; Zingo Assist offers a free 2-day trial.'],
             ['Should I hire a VA or an acquisitions manager first?', 'Most investors hire a VA first. The VA takes over lists, CRM follow-up, comps and closing admin, which frees you to run seller appointments yourself. Add an acquisitions manager once you have more appointments than you can handle.'],
             ['Can a virtual assistant do skip tracing?', 'Yes. A VA can prepare lists, upload them to your skip tracing provider, clean the results, remove duplicates and Do Not Call numbers and import the records into your CRM. The data service itself is a separate cost.'],
+            ['Where can I find a virtual assistant for real estate investing?', 'Three common options: freelance marketplaces (lowest rates, but you screen, train and manage the assistant yourself), managed VA agencies (vetting, training on investor tools, backup cover and replacement included) and referrals from other investors (proven, but often only part-time).'],
+            ['What should a new investor VA do in the first week?', 'Start with two tasks, usually list cleaning and CRM follow-up. Give the assistant their own user in your CRM and list tools, a written checklist for each task and a short end-of-day report, and review their work daily until it is consistent.'],
             ['How fast can an investor VA start?', 'Most clients start within 24 to 48 hours of being matched, beginning with a free 2-day trial.'],
         ],
         'links' => [

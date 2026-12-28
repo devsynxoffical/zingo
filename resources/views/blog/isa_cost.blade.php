@@ -4,6 +4,8 @@
         ['Is it better to pay an ISA hourly or per appointment?', 'Hourly is simpler to budget and pays for every follow-up call, including long-term nurture that books appointments months later. Pay-per-appointment can work for small campaigns, but check exactly what counts as an appointment, who owns the lead data and whether nurture calls are included.'],
         ['What extra costs come with a real estate ISA?', 'Budget for a dialer seat and data, often about $50 to $300 a month, a CRM seat if your CRM charges per user, and the lead sources themselves. An in-house ISA also adds payroll taxes, benefits, equipment and management time.'],
         ['Is a real estate ISA worth the cost?', 'Usually, if you have more leads than you can call. The math is simple: compare the ISA&#39;s monthly cost with your average commission. If the extra appointments add even one closing every month or two, the ISA typically pays for itself. Use the ROI calculator with your own numbers.'],
+        ['How much does a virtual ISA cost for realtors?', 'A virtual ISA through a managed offshore agency typically costs about $8 to $15 per hour, roughly $640 to $1,200 a month part-time or $1,300 to $2,400 a month full-time, and a US-based virtual ISA about $25 to $45 per hour, in typical 2026 market ranges. Budget about $50 to $300 a month on top for a dialer and data.'],
+        ['How much should I pay a real estate lead caller?', 'It depends on how you hire. Through an agency you pay the agency&#39;s hourly or monthly rate, which covers the caller&#39;s pay, training, management and backup. A freelance caller sets their own hourly rate. An in-house caller is usually paid a base wage plus a bonus per appointment or closing, plus payroll taxes and benefits. Check your state&#39;s license rules before paying anyone per closing.'],
         ['Can an offshore ISA call leads in every state?', 'Not in the same way. In Texas, TREC says an unlicensed assistant may not call people to ask whether they want to buy, sell or lease, even just to set an appointment, so qualifying calls there need a license holder. California allows only limited contacts to gauge general interest. Check the rules for each state you call into.'],
     ];
 @endphp
@@ -11,8 +13,8 @@
 
 @section('og_type', 'article')
 @section('og_image', asset('assets/images/blog/Handling Email Communication.jpg'))
-@section('title', 'How Much Does a Real Estate ISA Cost? (2026 Pricing)')
-@section('meta_description', 'Real estate ISA cost in 2026: hourly and monthly rates for offshore and US-based ISAs, hourly vs pay-per-appointment, extra costs and how to work out ROI.')
+@section('title', 'Real Estate ISA Cost and Virtual ISA Pricing (2026)')
+@section('meta_description', 'Real estate ISA cost in 2026: virtual ISA pricing for realtors, hourly and monthly rates, what to pay a lead caller, hourly vs per appointment and ROI.')
 
 @push('schema')
     @include('partials.schema-page', [
@@ -21,6 +23,7 @@
         'description' => 'What a real estate inside sales agent costs in 2026: hourly and monthly rates, offshore vs US-based vs in-house, hourly vs pay-per-appointment, extra costs and ROI.',
         'breadcrumbs' => [['Blog', route('blog')]],
         'datePublished' => '2026-12-07',
+        'dateModified' => '2026-12-28',
         'image' => asset('assets/images/blog/Handling Email Communication.jpg'),
         'faqs' => array_map(fn ($f) => [$f[0], html_entity_decode($f[1], ENT_QUOTES)], $faqs),
     ])
@@ -99,6 +102,29 @@
                             </div>
                             <p>Part-time works when your leads arrive in predictable windows, for example evenings and weekends. Full-time makes sense once new leads, aged leads and nurture calls fill a whole day.</p>
 
+                            <h2 id="virtual-isa-pricing">Virtual ISA pricing for realtors: what the rate includes</h2>
+                            <p>A <strong>virtual ISA</strong> is a remote inside sales agent who works your leads from your CRM and dialer. When you compare virtual ISA pricing, check what each quote includes, not just the hourly rate:</p>
+                            <ul class="guide-list">
+                                <li><strong>Usually included in an agency rate:</strong> the caller&#39;s pay, recruiting and vetting, script and CRM training, a manager or point of contact, and a replacement if the ISA leaves.</li>
+                                <li><strong>Usually extra:</strong> the dialer seat, phone numbers, data and skip tracing, and a CRM seat if your CRM charges per user (often about $50 to $300 a month in total).</li>
+                                <li><strong>Ask about:</strong> minimum hours, whether unused hours roll over, after-hours or weekend coverage, live transfers to your agents and who owns the call recordings and lead data.</li>
+                            </ul>
+                            <p>See how a virtual ISA works day to day in our <a href="{{ route('blog.isa_vs_va') }}#virtual-isa">virtual ISA guide</a>.</p>
+
+                            <h2 id="lead-caller-pay">How much should you pay a real estate lead caller?</h2>
+                            <p>"What to pay" depends on who employs the caller:</p>
+                            <div class="guide-table-wrap">
+                                <table class="guide-table">
+                                    <thead><tr><th>How you hire</th><th>What you pay</th><th>What it covers</th></tr></thead>
+                                    <tbody>
+                                        <tr><td>Agency (offshore or US)</td><td>The agency&#39;s hourly or monthly rate (ranges above)</td><td>Caller&#39;s pay, training, management and backup</td></tr>
+                                        <tr><td>Freelance caller</td><td>The caller&#39;s own hourly rate</td><td>Their time only; you train and manage</td></tr>
+                                        <tr><td>In-house employee</td><td>Base wage plus a bonus per appointment or closing</td><td>Plus payroll taxes, benefits, equipment and your management time</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <p>Bonuses tied to closings can raise license questions for unlicensed callers in some states, so check with your broker first. Texas, for example, does not let an unlicensed assistant make calls to find out whether someone wants to buy, sell or lease; see the <a href="{{ route('rules.state', 'texas') }}">Texas rules</a>.</p>
+
                             <h2>Should you pay an ISA hourly or per appointment?</h2>
                             <div class="guide-table-wrap">
                                 <table class="guide-table">
@@ -163,7 +189,7 @@
                                 <li><a href="{{ route('rules.state', 'california') }}">Zingo Assist: California unlicensed assistant rules</a> (DRE guidelines)</li>
                             </ul>
 
-                            <p class="guide-note">Rates are typical market ranges observed in 2026 and are provided for budgeting only. They are not a quote and not legal advice. Last reviewed December 7, 2026.</p>
+                            <p class="guide-note">Rates are typical market ranges observed in 2026 and are provided for budgeting only. They are not a quote and not legal advice. Last reviewed December 28, 2026.</p>
                         </div>
                     </div>
                 </div>

@@ -1,6 +1,7 @@
 @extends('layout.main')
 
 @section('title', 'Video Editing Services for Business | Zingo Assist')
+@section('robots', 'noindex, follow')
 @section('meta_description', 'Video editing for marketing, social media, real estate listing tours and corporate content, with captions, motion graphics and fast turnaround.')
 
 @push('schema')

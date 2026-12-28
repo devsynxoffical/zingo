@@ -127,6 +127,7 @@
             'title' => 'Related Services',
             'items' => [
                 ['Wholesale Cold Calling Scripts', route('blog.wholesale_scripts')],
+                ['Virtual Assistant for Real Estate Investors', route('service.investor_va')],
                 ['Real Estate Virtual Assistant', route('service.real_estate_virtual_assistant')],
                 ['Cold Calling for Agents', route('service.cold_calling')],
                 ['Lead Generation', route('service.lead_generation')],

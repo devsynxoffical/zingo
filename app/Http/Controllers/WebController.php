@@ -411,7 +411,6 @@ class WebController extends Controller
             'service.digital_marketing' => ['services.digital_marketing', '0.8', 'monthly'],
             'service.search_seo' => ['services.search_seo', '0.8', 'monthly'],
             'service.web_development' => ['services.web_development', '0.8', 'monthly'],
-            'service.video_editing' => ['services.video_editing', '0.7', 'monthly'],
             'location.tampa_st_petersburg' => ['locations.tampa_st_petersburg', '0.8', 'monthly'],
             'about' => ['about', '0.6', 'monthly'],
             'contact' => ['contact', '0.6', 'yearly'],
